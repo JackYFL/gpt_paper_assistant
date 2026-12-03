@@ -1,260 +1,612 @@
 {
-    "2611.34698": {
+    "2612.03204": {
         "authors": [
-            "Yuhao Luo",
-            "Zihao Sheng",
-            "Zilin Huang",
-            "Zhengyang Wan",
-            "Boyue Wang",
-            "Ruolin Yang",
-            "Shuai Wang",
-            "Sikai Chen"
+            "Heekyung Lee",
+            "Zirui Wang",
+            "Fiona Ryan",
+            "David M. Chan",
+            "Trevor Darrell",
+            "Yutong Bai"
         ],
-        "title": "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models",
-        "abstract": "arXiv:2611.34698v1 Announce Type: new  Abstract: Pretrained vision-language-action (VLA) models rarely satisfy all behavioral requirements of a new platform, and teams without a large deployed fleet lack the data to address the resulting failures. We propose a failure-driven data flywheel for post-training such models. It constructs target scenarios absent from the available data by inserting task-relevant entities into reconstructed real-world scenes, and evaluates the model against each behavioral requirement of the target task. Failure rates form a failure map across task conditions and difficulty levels, which is re-evaluated after each round and assigns larger data generation quotas to conditions where the model still fails. We instantiate the framework in autonomous driving for occluded-pedestrian emergence and yielding at stop-sign-controlled intersections, and evaluate it on two VLA models and one non-VLA planner in simulation and on a real vehicle. For occluded-pedestrian emergence, five rounds of post-training improve the critical-phase collision-free rate on the sealed test set from 0.261 to 0.579 for AutoVLA and from 0.390 to 0.765 for ReCogDrive, while the unnecessary braking rate in paired control scenarios never exceeds 0.013. On a full-scale vehicle without real-world training, post-trained ReCogDrive achieves 4 of 5 safe passages, versus 1 of 5 for the base model. Fine-grained evaluation reveals a pattern obscured by the collision-free rate alone: both VLA models learn anticipatory deceleration before reaching the occluding vehicle, while braking after pedestrian emergence remains limited. For stop-sign yielding, the stop-before-line rate rises from 0.100 to 0.897 for AutoVLA and from 0.000 to 0.667 for ReCogDrive. With sequential training from the pedestrian-capability models, it reaches 0.599 and 0.358, respectively, while the pedestrian collision-free rate decreases by at most 0.032.",
-        "arxiv_id": "2611.34698",
-        "primary_category": "cs.AI",
+        "title": "Measuring Agentic Physical Reasoning",
+        "abstract": "arXiv:2612.03204v1 Announce Type: new  Abstract: Recent vision-language models (VLMs) are emerging both as high-level planners and low-level executors for robotics. Prior work has tackled benchmarking physical perception and end-to-end manipulation, but neither captures how physical perception translates into action. We introduce APRO, a unified simulator-grounded evaluation suite that evaluates agentic physical reasoning through three regimes: (1) Inferring physical properties, (2) Predicting from experience, and (3) Adapting through active physical interactions. APRO contains 480 items across 11 tasks in controlled simulators, designed to reflect agentic physical reasoning. Evaluations on 4 proprietary and 2 open-weight VLMs reveal that models benefit from physical evidence in prediction, but they struggle to generate actions to acquire it.",
+        "arxiv_id": "2612.03204",
+        "primary_category": "cs.CV",
         "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2611.34698",
-        "COMMENT": "Matches criterion 3 closely: an embodied AI / VLA method with a simulation-and-real-world post-training loop and a new failure-driven data generation framework.",
-        "RELEVANCE": 6,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Embodied AI",
-            "Vision-Language-Action Models",
-            "Data Flywheel",
-            "Simulation"
-        ]
-    },
-    "2611.33304": {
-        "authors": [
-            "Ross Murphy",
-            "Gabriel Brostow"
-        ],
-        "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-        "abstract": "arXiv:2611.33304v1 Announce Type: new  Abstract: The Platonic Representation Hypothesis (PRH) posits that AI models converge toward a shared representation of the world, even when trained on different data modalities. Previous work has found evidence for the PRH in the activations of vision and language models. In this work, we ask whether vision and language models also converge in how they act on these representations: precisely, in how these internal representations affect the models' output. At a chosen layer of a transformer, the Jacobian lens gives every word in the vocabulary (or class in an image classifier) a vector in the hidden state: the vector that most increases the model's tendency to generate that word, at that position or later, or to predict that class. Collectively, these vectors make up what is referred to as the model's J-space. We find evidence of the PRH in J-space across vision and language models, and furthermore, we find that J-spaces mostly converge up to a rotation. That is, a single rotation, fitted on a subset of words, approximately maps one model's J-space onto another's, and so applies to words and classes it was not fitted on. A word's vector, rotated from a text-only language model's J-space into the visual patch tokens of a vision-language model, changes the object the vision-language model says is in the image (and only in the image region where it is added). Rotated into an image generator's text conditioning, a word's vector changes the object in the generated image. Rotated into an ImageNet classifier (trained without text), it raises that object's class score above almost all others, and vice versa. This suggests that models converge not only in how they represent the world, but also in how they act on it.",
-        "arxiv_id": "2611.33304",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI",
-            "cs.CL",
-            "cs.CV"
-        ],
-        "ARXIVID": "2611.33304",
-        "COMMENT": "Matches criterion 4 closely: it studies shared representations across vision and language models and shows a rotation-based transfer phenomenon.",
-        "RELEVANCE": 5,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Vision Foundation Models",
-            "Representation Learning",
-            "Mechanistic Interpretability"
-        ]
-    },
-    "2611.33745": {
-        "authors": [
-            "Xu Yang",
-            "Kailai Sun",
-            "Qianchuan Zhao"
-        ],
-        "title": "WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation",
-        "abstract": "arXiv:2611.33745v1 Announce Type: new  Abstract: World models predict what happens under an action, but choosing between actions requires comparing their outcomes in the same physical situation. Factual transitions alone determine action-wise marginal futures and average effects, but not individual effects or the probability that switching actions causes harm. We introduce WhatIf, a counterfactual world model for manipulation that couples candidate futures through shared latent physics and transition noise inferred from factual history. Each candidate action induces a sparse object-factor causal graph describing the physical pathways it activates. Rolling out these graphs under the shared situation anchors predictions to observed outcomes and confines action contrasts to the objects each action reaches. Shared type-conditioned functions support varying numbers of objects, while a round-trip loss enforces action-invariant abduction without counterfactual labels. We show that replacing an individual effect with its conditional mean incurs mean-squared error equal to its conditional variance, motivating comparisons between coupled futures. Building on these comparisons, Counterfactual Advantage Planning (CAP) ranks plans by their advantage over an incumbent within shared situations and constrains the probability of harm. Paired advantages reduce estimator variance by a factor of $1-\\rho$, where $\\rho$ is the correlation between branch outcomes, and cancel model errors shared by both branches. Each executed transition provides hindsight advantages to update the physics posterior, the next plan, and an amortized policy without a learned critic. We further establish when observational transitions identify interventional dynamics. Paired simulator interventions evaluate counterfactual accuracy, graph recovery, compositional generalization, and decision quality.",
-        "arxiv_id": "2611.33745",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2611.33745",
-        "COMMENT": "Matches criterion 3 moderately: it proposes a new counterfactual world model and planning method for robotic manipulation.",
-        "RELEVANCE": 5,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Robotic Manipulation",
-            "World Models",
-            "Counterfactual Reasoning"
-        ]
-    },
-    "2611.34036": {
-        "authors": [
-            "Yusheng Zhao",
-            "Xiao Luo",
-            "Zhiping Xiao",
-            "Ming Zhang"
-        ],
-        "title": "Few-Shot Adaptation of Vision-Language Models via Agentic Model Editing",
-        "abstract": "arXiv:2611.34036v1 Announce Type: new  Abstract: Few-shot adaptation transfers pretrained Vision-Language Models (VLMs) to new domains using a small set of labeled images. Most methods fit prompts, representations, or classifiers within an adaptation procedure specified in advance. Yet the visual distinctions needed for recognition can differ substantially across domains, motivating the question: Can an LLM agent use few-shot examples and model observations to design the adaptation procedure itself? We propose Agentic Model Editing (AME), an agentic framework that jointly designs input transformations, encoder edits, feature computation, and classifier fitting as an executable, domain-customized adaptation program. The agent inspects images, class semantics, model parameters, intermediate representations, and activations to formulate hypotheses about the target task. It implements and tests candidate programs on the support set, with aggregate validation accuracy guiding refinement and selection. Each program fits a complete domain model that is fixed before testing. The agent and its tools are shared across domains, while each domain receives its own adaptation program. Across eleven datasets with CLIP ViT-B/16, AME achieves the highest average accuracies of 81.2% without back-propagation and 81.9% with back-propagation among the compared methods. Further experiments demonstrate applicability across VLM backbones and LLM agents.",
-        "arxiv_id": "2611.34036",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI",
-            "cs.LG"
-        ],
-        "ARXIVID": "2611.34036",
-        "COMMENT": "Matches criterion 2 closely, and also relates to criterion 4 through adaptation of a vision foundation model (CLIP) for downstream recognition.",
-        "RELEVANCE": 5,
-        "NOVELTY": 6,
-        "TAGS": [
-            "Vision-Language Models",
-            "Model Editing",
-            "Few-Shot Adaptation"
-        ]
-    },
-    "2611.33794": {
-        "authors": [
-            "Zilin Huang",
-            "Zhengyang Wan",
-            "Kangan Qian",
-            "Zihao Sheng",
-            "Sikai Chen"
-        ],
-        "title": "Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies",
-        "abstract": "arXiv:2611.33794v1 Announce Type: new  Abstract: Self-improvement is now a practical recipe for embodied policies: a policy collects experience, is retrained, and is kept when a judge rates it higher. However, the judge is usually trained or chosen inside the same loop, so its evidence is not independent of the policy. We introduce SealedLoop, an evaluation framework that adds a sealed judge: an evaluator outside the loop that the improver cannot see or optimize against. A new policy is kept only when a sequential test on the sealed judge confirms the gain, with a bounded probability of keeping a worse one. Running the same loop under each judge, we separate two sources of a false gain, which we call judge error (the loop's judge is wrong on its own data) and transfer gap (a real gain there does not carry over to unseen conditions). We evaluate on LIBERO manipulation, NAVSIM driving, and a full-scale real vehicle. In manipulation, a success classifier accepted 65 of 196 failures in one generation. In driving, policies that gain on the loop's own frames lose in an unseen city, so even an exact in-loop judge would keep 8/15 of them. When the sealed test decides, a driving loop built to improve ends with a better policy than under its own critic (0.674 against 0.649 PDMS, from 0.638), and on driving pairs with known sealed gain the test accepted 11 of 12 real gains and none of 59 losses. In a real-world field experiment on a published improvement step, the reinforced version drove further into a curve than the version it started from in all 6 blind pairs, though neither completed it. These results show that evidence from inside the loop, however accurate, is not enough to decide whether a policy has improved. SealedLoop offers a foundation for trustworthy self-improvement of embodied policies, in which progress is judged by evidence the improving system cannot influence.",
-        "arxiv_id": "2611.33794",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI",
             "cs.CV",
             "cs.RO"
         ],
-        "ARXIVID": "2611.33794",
-        "COMMENT": "Matches criterion 3 very closely: it is an embodied AI self-improvement/evaluation framework for VLA and end-to-end embodied policies with a new judge protocol.",
-        "RELEVANCE": 5,
-        "NOVELTY": 6,
+        "ARXIVID": "2612.03204",
+        "COMMENT": "Matches criterion 3 very closely: a simulator-grounded embodied AI benchmark for agentic physical reasoning, focusing on the gap between perception and action.",
+        "RELEVANCE": 9,
+        "NOVELTY": 8,
         "TAGS": [
             "Embodied AI",
-            "Policy Evaluation",
-            "Self-Improvement"
+            "Simulator Benchmark",
+            "Physical Reasoning"
         ]
     },
-    "2611.34249": {
+    "2612.02737": {
         "authors": [
-            "Xinyu Zhou",
-            "Weiren Cai",
-            "Yitong Chen",
-            "Shenghai Yuan",
-            "Zihang Mu",
-            "Boyu Ma",
-            "Jiahua Dong",
-            "Yanshuo Lu",
-            "Jiaqi Bai",
-            "Jianfei Yang"
+            "Raphi Kang",
+            "Junhwa Hur",
+            "Maks Ovsjanikov",
+            "Pietro Perona",
+            "Deqing Sun",
+            "Leonidas Guibas",
+            "Ming-Hsuan Yang"
         ],
-        "title": "Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation",
-        "abstract": "arXiv:2611.34249v1 Announce Type: new  Abstract: Vision-and-Language Navigation (VLN) with general-purpose multimodal large language models (MLLMs) offers a flexible alternative to task-specific navigation policies, while reliable long-horizon execution remains challenging. Agents must track navigation progress, detect discrepancies between commanded and actual motion, and recognize when movement has passed relevant landmarks or entrances. We present Navigent, an agentic VLN framework built around a frozen MLLM and a Geometry-Grounded Execution Critic (GEC). GEC performs two complementary checks: action-to-motion consistency, which evaluates measured displacement against commanded movement, and motion-to-landmark consistency, which tracks agent-selected visual anchors and entrance candidates in world coordinates. Detected discrepancies interrupt the remaining action sequence and trigger reobservation, local adjustment, or node-based recovery. Historical visual memory supports progress tracking across extended routes. An offline self-improvement procedure further analyzes successful and failed training trajectories to refine navigation prompts and GEC logic while keeping model weights fixed. On the R2R-CE validation-unseen split (1,839 episodes) and RxR-CE validation-unseen split(3,669 episodes), Navigent achieves 84.0%/86.0% SR and 72.9%/69.1% SPL, respectively, demonstrating the value of geometry-grounded execution verification for reliable agentic navigation. Project Page: https://marslab-navigent.github.io/navigent.github.io/ Code: https://github.com/MarsLab-Navigent/Navigent",
-        "arxiv_id": "2611.34249",
-        "primary_category": "cs.AI",
+        "title": "MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models",
+        "abstract": "arXiv:2612.02737v1 Announce Type: new  Abstract: Can vision-language models (VLMs) reason about 3D motion trajectories across viewpoints, or do they mainly rely on 2D image-plane cues and appearance shortcuts? To investigate this motion-geometry gap, we introduce MEANDER (Motion Equivalence under Appearance, Novel-view, Domain, Ego/exo, and Rendering shifts), a scalable pipeline rendering human trajectories from synchronized third-person, egocentric, and moving cameras across distinct environments. We construct MEANDER-bench (12K QA pairs across synthetic videos and real Ego-Exo4D videos) and MEANDER-data (120K labeled videos). Evaluating 19 open-source and proprietary VLMs reveals a stark divide: frontier models handle appearance shifts (>97% accuracy) yet drop sharply under camera and ego-exo viewpoint changes, while open models (4B-30B) fall to or below chance, and all models favor screen-space over egocentric descriptions. To bridge this motion-geometry understanding gap, we propose MapMaker, a modular front-end combining geometric vision tools and two lightweight probes to reconstruct ground-plane, image-plane, or camera ego-motion as structured text maps. Plugged zero-shot into nine frozen VLMs, MapMaker significantly improves average accuracy by 6.8p on MEANDER and 5.8p across six external motion, navigation, and driving benchmarks. LoRA finetuning further raises MEANDER accuracy by 6.8-12.7 points over zero-shot maps. Code and data will be shared upon release.",
+        "arxiv_id": "2612.02737",
+        "primary_category": "cs.CV",
         "categories": [
+            "cs.CV",
             "cs.AI"
         ],
-        "ARXIVID": "2611.34249",
-        "COMMENT": "Matches criterion 1 very closely: it proposes a geometry-grounded method for vision-language navigation with explicit execution checking and recovery.",
-        "RELEVANCE": 5,
-        "NOVELTY": 6,
+        "ARXIVID": "2612.02737",
+        "COMMENT": "Matches criterion 1 very closely: it diagnoses and improves motion-geometry reasoning in VLMs across ego/exo and viewpoint shifts, which is a spatial understanding problem.",
+        "RELEVANCE": 8,
+        "NOVELTY": 8,
         "TAGS": [
-            "Vision-Language Navigation",
+            "Vision-Language Reasoning",
+            "Spatial/3D Understanding",
+            "Benchmark & Evaluation"
+        ]
+    },
+    "2612.04116": {
+        "authors": [
+            "Qingchen Xie",
+            "Shengwen Zheng",
+            "Fan Yang",
+            "Yufei Guo"
+        ],
+        "title": "JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback",
+        "abstract": "arXiv:2612.04116v1 Announce Type: new  Abstract: Learning predictive world models in latent space has emerged as a prominent paradigm for physical reasoning and control. However, conventional future representation matching relies on largely uniform supervision: pointwise regression treats patches, timesteps, and feature dimensions indiscriminately, diluting learning signals across task-irrelevant variations while underemphasizing the physical interactions and task-relevant dynamics that determine embodied outcomes. We term this limitation the uniform supervision problem. To address it, we introduce JudgeJEPA, a framework that enables latent world models to learn from semantic judgments of their own predictions. A conditional flow-matching decoder generates diverse trajectory hypotheses from JEPA-predicted representations, which are rendered into interpretable visual outcomes for a multimodal large language model to assess their physical plausibility and task relevance. To transform these evaluative, potentially miscalibrated judgments into effective supervision while exploiting the informative contrasts offered by unsuccessful hypotheses, we further propose JudgeGRFO, which integrates semantic judgments and geometric feedback into group-relative preferences. These preferences guide reward-weighted flow matching toward higher-quality trajectories, propagating outcome-level feedback back into latent predictive learning. Extensive experiments on EgoDex, Physion, Maze, and MazeR demonstrate state-of-the-art or competitive performance in egocentric trajectory forecasting, physical reasoning, and visual planning, establishing outcome-aware predictive learning as a promising paradigm for advancing latent world models beyond conventional representation matching.",
+        "arxiv_id": "2612.04116",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.04116",
+        "COMMENT": "Matches criterion 1 closely: it learns latent world models for physical reasoning and control using outcome-aware feedback, which is directly about embodied predictive modeling.",
+        "RELEVANCE": 8,
+        "NOVELTY": 7,
+        "TAGS": [
+            "World Models",
             "Embodied AI",
-            "Geometry Reasoning"
+            "Physical Reasoning"
         ]
     },
-    "2611.34635": {
+    "2612.03578": {
         "authors": [
-            "Nikita Sorokin",
-            "Zoya Volovikova",
-            "Alexey Skrynnik",
-            "Aleksandr Panov"
+            "Zirui Wang",
+            "Weikai Huang",
+            "Jieyu Zhang",
+            "Xiang Li",
+            "James M. Rehg",
+            "Zhongzheng Ren"
         ],
-        "title": "ZeroHero: Training Small Language Agents from Scratch",
-        "abstract": "arXiv:2611.34635v1 Announce Type: new  Abstract: Large pretrained language models provide capable policies for interactive tasks, but how much model capacity is necessary for a specialized language agent? We introduce ZeroHero, a framework for training small language agents (SLAs) from scratch. In each environment, a large language model acts as the expert, and we collect its successful trajectories. We pretrain each SLA, which has fewer than 50 million parameters, to predict the expert's responses given the interaction history. We then post-train the agent on its own interactions using proximal policy optimization (PPO). During post-training, reasoning alignment supplements environment rewards with expert supervision on the language the agent generates alongside its actions. We evaluate the agents in three multistep environments where acting requires both understanding and generating language. In Crafter, agents interpret textual observations and generate reasoning before acting. In WebShop, they translate shopping instructions into search queries. In Alfworld-Dialogue, they ask clarifying questions and use the answers to guide household actions. The agents approach expert performance on WebShop and surpass their respective demonstration experts on Crafter training rollouts and held-out Alfworld-Dialogue tasks. An interactive demo is available at https://zoyav.github.io/-ZoyaV-zerohero-demo.",
-        "arxiv_id": "2611.34635",
-        "primary_category": "cs.AI",
+        "title": "Complete3D: Unified 3D Scene Reconstruction and Completion",
+        "abstract": "arXiv:2612.03578v1 Announce Type: new  Abstract: Robot simulation and embodied AI require complete, faithful 3D environments, yet occlusions and limited viewpoint coverage leave real-world captures incomplete. Reconstruction methods recover observed surfaces but offer limited completion, while completion methods risk altering observed geometry. We present Complete3D, a unified framework for reconstruction and completion from captured or image-predicted point clouds, with optional posed images and layout guidance. Complete3D combines three innovations. First, it integrates spatially aligned multimodal evidence to distinguish observed surfaces, observed free space, and unknown regions. Second, decoded-space preservation objectives constrain structure, geometry, and appearance generation in observation-supported regions while allowing learned priors to complete unknown space, without additional inference-time optimization. Third, privileged teacher-student adaptation uses predictions from richer observations to train on sparse real captures without treating incomplete scans as complete ground truth. Using image-predicted point clouds, Complete3D reduces observed-region Chamfer distance relative to GenRecon by 22.6% on ScanNet++ and 44.4% on Replica, while increasing unobserved-region recall by 7.1 and 7.2 percentage points, respectively. By enabling point-goal navigation in completed scenes, Complete3D turns incomplete captures into functional simulation environments for embodied AI.",
+        "arxiv_id": "2612.03578",
+        "primary_category": "cs.CV",
         "categories": [
-            "cs.AI"
+            "cs.CV",
+            "cs.RO"
         ],
-        "ARXIVID": "2611.34635",
-        "COMMENT": "Matches criterion 2 very closely: it introduces a new small language agent training framework with expert pretraining and PPO post-training.",
-        "RELEVANCE": 5,
-        "NOVELTY": 5,
+        "ARXIVID": "2612.03578",
+        "COMMENT": "Matches criterion 3 very closely: it builds a unified 3D reconstruction/completion framework specifically aimed at simulator and embodied AI environments.",
+        "RELEVANCE": 8,
+        "NOVELTY": 7,
         "TAGS": [
-            "LLM Agents",
-            "Reinforcement Learning",
-            "Interactive Decision Making"
+            "3D Reconstruction",
+            "Scene Completion",
+            "Embodied AI"
         ]
     },
-    "2611.33836": {
+    "2612.02686": {
         "authors": [
-            "Yixuan Duan",
-            "Kexin Geng",
-            "Hanwen Xu",
-            "Wei Qiu"
+            "An Yu",
+            "Ting Yu Tsai",
+            "Yu-Fan Lin",
+            "Zhenfei Zhang",
+            "Felix X. -F. Ye",
+            "Xin Li",
+            "Ming-Ching Chang"
         ],
-        "title": "Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?",
-        "abstract": "arXiv:2611.33836v1 Announce Type: new  Abstract: Multimodal large language models (MLLMs) are becoming general readers of medical images, yet they remain weak at locating small abnormalities. Brain metastases expose this gap: at 384 px a 0.1 mL lesion covers less than a quarter of one visual token, and at one false positive per scan frontier MLLMs find fewer than 30% of lesions of 0.1-1 mL. Fine-tuning on one dataset helps but transfers poorly, and improving it further is slow trial and error steered by a single score. We introduce LANTERN (Lesion-finding AgeNt Through Error-driven Recursive learNing), a framework in which an MLLM improves recursively from its own misses. LANTERN recasts model development as an error-driven loop: a failure census attributes every missed lesion to one of four causes, an LLM mentor revises one of four levels (evidence acquisition, visual representation, learning policy, decision aggregation) per round, and a rule frozen before the first round decides what is kept, without test data and with every tool call audited. Over 15 unattended rounds, LANTERN raises a fine-tuned 4B MLLM from finding 75% to 94% of lesions at one false positive per scan on BraTS-MET, and 91% of those of 0.1-1 mL, compared with at most 51% and 29% for five frontier MLLMs read under the starting protocol; the gains hold on an external cohort (89%) and on unseen meningiomas (77%). These results show that an MLLM's own misses, attributed to their causes, can drive its reliable recursive self-improvement.",
-        "arxiv_id": "2611.33836",
-        "primary_category": "cs.AI",
+        "title": "QUOTE: Query-Anchored Unbalanced Optimal Transport for Efficient Video Temporal Grounding",
+        "abstract": "arXiv:2612.02686v1 Announce Type: new  Abstract: Dense frame sampling improves temporal coverage for video temporal grounding, yet substantially increases the visual-token cost of video large language models, while query-agnostic compression risks diluting query-relevant evidence under tight budgets. We propose QUOTE, a parameter-free Query-Anchored Unbalanced Optimal Transport compressor integrated into standard projector and LoRA fine-tuning. Within each clip, QUOTE uses query similarity to initialize anchors and source priors, refines anchors with clip features, and merges source tokens via KL-unbalanced transport, whose relaxed marginals reduce the transported mass of poorly matched tokens. We evaluate QUOTE across three benchmarks on LLaVA-NeXT-Video, plus Charades-STA on LLaVA-OneVision and Qwen2.5-VL. On QVHighlights, compressing 128 frames to 576 tokens (3.13% retention) outperforms ToMe by 3.93 test R1-avg points at the same budget, and surpasses the uncompressed 16-frame baseline by 15.05 points using one-quarter as many visual tokens. On Charades-STA, compressing 32 frames to 288 tokens yields a 1.35$\\times$ speedup in time to first token and reduces peak GPU memory by 11\\% over the uncompressed input.",
+        "arxiv_id": "2612.02686",
+        "primary_category": "cs.CV",
         "categories": [
-            "cs.AI"
+            "cs.CV"
         ],
-        "ARXIVID": "2611.33836",
-        "COMMENT": "Matches criterion 2 loosely: it uses an MLLM self-improvement loop for medical image lesion finding, but the core contribution is domain-specific.",
-        "RELEVANCE": 4,
-        "NOVELTY": 5,
+        "ARXIVID": "2612.02686",
+        "COMMENT": "Matches criterion 2 very closely: a new efficiency method for video VLMs, using query-anchored optimal transport to compress visual tokens for temporal grounding.",
+        "RELEVANCE": 8,
+        "NOVELTY": 7,
         "TAGS": [
-            "Medical AI",
+            "Video VLMs",
+            "Temporal Grounding",
+            "Token Compression"
+        ]
+    },
+    "2612.04354": {
+        "authors": [
+            "Chaoyue Song",
+            "Tianshi Cao",
+            "Kangxue Yin",
+            "Shengyu Huang",
+            "Tianchang Shen",
+            "Zan Gojcic",
+            "Fayao Liu",
+            "Guosheng Lin",
+            "Jiawei Ren"
+        ],
+        "title": "Rover: Interaction-Preserving Video Reshooting",
+        "abstract": "arXiv:2612.04354v1 Announce Type: new  Abstract: Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for interaction-preserving video reshooting. Our approach distills interaction and dynamics priors from a pretrained video generator through ObjAlive, a collection of 13.5K filtered videos produced via image-to-video generation. The collection covers contact-rich manipulation, fluid motion, deformation, topology changes, articulation, and appearance changes. We combine it with synchronized multi-view and real single-view videos to fine-tune a video diffusion model conditioned on source videos and target-view warps. Blinded four-way human evaluation favors Rover, which receives 71.6% and 63.6% of interaction-fidelity votes on held-out human-object interaction and robotic manipulation videos, respectively. Among the compared methods, Rover also achieves the best source-output consistency (MEt3R) in both domains and the best hand-pose consistency (PA-MPJPE) on human-object videos. These results indicate generalization to robotic manipulation without robot-specific fine-tuning. A controlled, step-matched ablation demonstrates the benefit of ObjAlive for preserving contact and non-rigid dynamics.",
+        "arxiv_id": "2612.04354",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.04354",
+        "COMMENT": "Matches criterion 3 very closely: embodied/video reshooting for object interactions in simulator-like manipulation settings, with a novel focus on preserving contact and non-rigid dynamics.",
+        "RELEVANCE": 8,
+        "NOVELTY": 7,
+        "TAGS": [
+            "Embodied AI",
+            "Video Generation",
+            "Manipulation"
+        ]
+    },
+    "2612.03124": {
+        "authors": [
+            "Jing Xu",
+            "Lutao Yan",
+            "Zhihao Shuai",
+            "Yiyun Chen",
+            "Weikai Yang"
+        ],
+        "title": "ChartAlign: Decoder-Free Visual Adaptation for Pictorial Chart Understanding in Large MLLMs",
+        "abstract": "arXiv:2612.03124v1 Announce Type: new  Abstract: Despite significant advances in Multimodal Large Language Models (MLLMs) for standard chart understanding, existing models experience substantial performance degradation when presented with semantically equivalent variants of the standard chart, such as standard charts without numerical data labels or pictorial charts with complex visual elements. This suggests that existing MLLMs rely heavily on textual cues and standard shapes, motivating adaptation of their visual representations. To address this issue, we first introduce ChartPairs, a novel dataset consisting of pairs of standard charts and their visually diverse yet semantically equivalent variants. Leveraging this dataset, we propose ChartAlign, a lightweight instance-level alignment method that adapts the vision tower and projector without loading or fine-tuning the LLM backbone. Unlike QA-supervised fine-tuning, ChartAlign requires only paired images. It aligns spatial features between equivalent standard and pictorial charts, using the frozen original model as a reference for feature retention. Across eight MLLMs, ChartAlign improves pictorial chart QA accuracy by 9.3-22.7 percentage points while largely preserving standard-chart performance. The gains also extend to real-world pictorial charts and chart-to-table extraction. On Qwen3.5-9B, ChartAlign outperforms QA-supervised fine-tuning on unlabeled WildPictorials while reducing GPU-hours by a factor of 11.9.",
+        "arxiv_id": "2612.03124",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.03124",
+        "COMMENT": "Matches criterion 2 very closely: a new MLLM adaptation method for pictorial chart understanding, with a lightweight vision-tower/projector alignment approach.",
+        "RELEVANCE": 8,
+        "NOVELTY": 7,
+        "TAGS": [
             "Multimodal LLMs",
-            "Error-Driven Learning"
+            "Chart Understanding",
+            "Vision Adaptation"
         ]
     },
-    "2611.33764": {
+    "2612.03025": {
         "authors": [
-            "Xu Yang",
-            "Kailai Sun",
-            "Dianyu Zhong",
-            "Irfan Qaisar",
-            "Yu Yang",
-            "Qianchuan Zhao",
-            "Jian Kang"
+            "Charith Wickrema",
+            "Eliza Mace",
+            "Heidys Cabrera",
+            "Shivangi Sarkar",
+            "Sravya Kotamraju",
+            "Eric Hughes",
+            "Guido Zarrella"
         ],
-        "title": "Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning",
-        "abstract": "arXiv:2611.33764v1 Announce Type: new  Abstract: Optimizing indoor climate systems plays a critical role in achieving the United Nations' Sustainable Development Goals 11 and 13. However, indoor delayed thermodynamic responses and partial observability severely hinder existing reinforcement learning (RL) methods, which are primarily limited by implicit thermal inertia, occupancy dynamic prediction, and cumulative prediction errors during long-horizon rollouts. Thus, we propose a novel occupant-centric indoor climate control framework. It develops indoor environmental world models to predict future physical thermal baselines and dynamic occupancy, explicitly capturing latent thermal inertia. By formulating adaptive regulation as counterfactual advantage learning against future environments via a Branching Dueling Q-Network, and integrating a Held-Action TD-{\\lambda} target, it effectively mitigates delayed credit assignment. Additionally, a proposed physics-aligned smoothness regularization suppresses high-frequency actuator fluctuations, potentially extending equipment service life. Experiments on SemiBuildingSim and Sinergym demonstrate that our method achieves a superior multi-objective trade-off. Compared to the best-performing methods, it further reduces energy consumption by 11.2%, occupant discomfort by 44.2%, and action fluctuation by 47.3%, achieving better sample efficiency and cross-region effectiveness. This interdisciplinary study offers an energy-efficient, occupant-centric AI solution for control science, building science, and energy sustainability.",
-        "arxiv_id": "2611.33764",
-        "primary_category": "cs.AI",
+        "title": "Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing",
+        "abstract": "arXiv:2612.03025v1 Announce Type: new  Abstract: The rapid proliferation of Earth observation platforms has produced an unprecedented volume of unlabeled satellite imagery, creating new opportunities for self-supervised pretraining of remote sensing foundation models. In practice, however, training is increasingly constrained by compute rather than data availability. Ground sample distance and the uneven distribution of visual structure across the Earth's surface make training-content selection an important part of compute allocation. We present a compute-aware framework for remote sensing foundation model pretraining that combines scaling studies, dataset mixing, and interest-guided sampling to improve representation quality under constrained computational budgets. Our sampling approach precomputes lightweight interest sidecars for large raster scenes using GPU-based image statistics and uses offline epoch plans to prioritize structurally informative chips throughout training while remaining fully compatible with existing masked autoencoder pipelines. In the recorded campaign comparison, offline interest-guided pretraining reaches a validation-loss threshold of 0.15 using approximately 49% of the reported tokens required by conventional sampling. At the shared reported 5,000-step checkpoint, the interest-guided campaign achieves 13.00 percentage points higher EuroSAT classification accuracy and 11.50 points higher DIOR-R detection mAP. Together with our scaling and dataset-mixing studies, these results inform practical training decisions under constrained compute budgets.",
+        "arxiv_id": "2612.03025",
+        "primary_category": "cs.CV",
         "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.03025",
+        "COMMENT": "Matches criterion 4 very closely: a compute-efficient pretraining method for a vision foundation model in remote sensing, with interest-guided sampling and scaling studies.",
+        "RELEVANCE": 7,
+        "NOVELTY": 7,
+        "TAGS": [
+            "Vision Foundation Models",
+            "Remote Sensing",
+            "Self-Supervised Pretraining"
+        ]
+    },
+    "2612.03618": {
+        "authors": [
+            "Kun Wang",
+            "Yongkang Wong",
+            "Zongyao Li",
+            "Satoshi Yamazaki",
+            "Jianquan Liu",
+            "Mohan Kankanhalli"
+        ],
+        "title": "PILOT: Privileged-Information Learning Over Textual Simulation for Video Moment Retrieval",
+        "abstract": "arXiv:2612.03618v1 Announce Type: new  Abstract: Video moment retrieval aims to localize the specific temporal segment in an untrimmed video described by a natural-language query. While recent multimodal large language models (MLLMs) generate intermediate reasoning steps prior to answering, their training objectives primarily reward the final predicted moment, leaving the reasoning indirectly supervised, hard to control, and weakly coupled to the prediction. To supervise it directly, we turn to learning using privileged information (LUPI), which suggests an ideal teacher: the world model behind the video, which knows why each answer is right and how it would change. In practice, however, real videos rarely support this ideal, as their events are neither precisely observable nor controllable at will. We therefore propose Privileged-Information Learning Over Textual Simulation (PILOT), which trains MLLMs on simulated textual videos rendered from LLM-generated event timelines. Each timeline provides two forms of supervision: (1) knowledge transfer, which supervises the supporting evidence and rewards predictions grounded in the model's reasoning; and (2) similarity control, which edits the timeline and rewards predictions that shift or remain invariant accordingly. Without additional training on real videos, PILOT improves general-purpose and dedicated moment retrieval models across three benchmarks, especially on queries involving event relations. Further analysis suggests that PILOT encourages predictions to rely more on the model's internal reasoning. Project page: https://www.khylon.wang/paper/pilot",
+        "arxiv_id": "2612.03618",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.03618",
+        "COMMENT": "Matches criterion 2 very closely: it is an MLLM-based method for video moment retrieval with direct supervision of reasoning via textual simulation.",
+        "RELEVANCE": 7,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Multimodal LLMs",
+            "Video Moment Retrieval",
+            "Reasoning Supervision"
+        ]
+    },
+    "2612.03196": {
+        "authors": [
+            "Xujie Song",
+            "Haowei Sun",
+            "Jun Gao",
+            "Xintao Yan",
+            "Jiawei Wang",
+            "Henry X. Liu"
+        ],
+        "title": "LoopT$^3$: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction",
+        "abstract": "arXiv:2612.03196v1 Announce Type: new  Abstract: Feed-forward 3D Gaussian Splatting (3DGS) methods reconstruct scenes within seconds, but they predict the Gaussians in a single pass without feedback. As a result, they fall behind optimization-based methods in reconstruction quality with long input sequences. To this end, we propose LoopT$^3$, a linear-time feed-forward 3DGS method that uses a looped test-time training (TTT) network as a neural optimizer to refine the Gaussians iteratively. In each loop, it feeds the residuals between its renderings and the input views back into the same network to correct the Gaussians. To improve the quality at extrapolated views, LoopT$^3$ uses a unified optimization framework that treats views imagined by a video diffusion model as additional constraints and cross-checks them against the captured views. On DL3DV-140 and Tanks&Temples with 16 to 64 input views, LoopT$^3$ achieves the highest PSNR among all compared methods and outperforms the previous state-of-the-art linear-time method by up to 1.25 dB. To the best of our knowledge, it is the first linear-time feed-forward 3DGS method that surpasses optimization-based methods in PSNR with 64 input views, while running over 30$\\times$ faster. Adding the imagined views further improves PSNR at extrapolated views by up to 0.8 dB, and the final renderings even surpass the images produced by the diffusion model alone.",
+        "arxiv_id": "2612.03196",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
             "cs.AI"
         ],
-        "ARXIVID": "2611.33764",
-        "COMMENT": "Matches criterion 3 loosely: it uses world models and counterfactual learning for building energy control, but this is not a core embodied-AI/navigation benchmark or method.",
+        "ARXIVID": "2612.03196",
+        "COMMENT": "Matches criterion 3 moderately well: it is a 3D reconstruction method for 3DGS and uses imagined views to improve reconstruction, relevant to simulation environments.",
+        "RELEVANCE": 6,
+        "NOVELTY": 6,
+        "TAGS": [
+            "3D Gaussian Splatting",
+            "View Synthesis",
+            "Reconstruction"
+        ]
+    },
+    "2612.02690": {
+        "authors": [
+            "Pengyuan Li",
+            "Alexander Skula",
+            "Isaac Sanchez",
+            "Dhiraj Joshi",
+            "Jovana Kondic",
+            "Aude Oliva",
+            "Rogerio Feris"
+        ],
+        "title": "MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding",
+        "abstract": "arXiv:2612.02690v1 Announce Type: new  Abstract: Understanding multi-panel charts requires vision-language models (VLMs) to integrate information across related views and perform complex reasoning beyond individual chart interpretation. However, large-scale, grounded supervision aligned with cross-panel reasoning tasks remains limited. We introduce MultiChartNet, a large-scale dataset for multi-panel chart understanding, constructed from real-world tables through task-aware semantic view planning. Rather than generating charts independently, our planner selects and organizes source-table information into complementary views according to learning objectives. These views are rendered into coordinated multi-panel charts using executable plotting code, while inter-view semantic relationships and rationales guide QA generation, and source-cell references enable answer computation and verification. This framework supports scalable, verifiable supervision across five task families: reconstruction, summarization, comparison, compositional reasoning, and verification. MultiChartNet contains 2.4 million training examples derived from 292,341 real-world tables, with automated checks for numerical consistency and visual quality. Experiments across three VLM families demonstrate that both task-specific and joint training improve chart understanding, particularly cross-panel compositional reasoning. Compact models trained on MultiChartNet outperform substantially larger open-weight models on our test set and show promising transfer to public chart benchmarks. The dataset will be publicly available to the research community at: https://huggingface.co/datasets/ibm-granite/ChartNet/viewer/multichart.",
+        "arxiv_id": "2612.02690",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.AI"
+        ],
+        "ARXIVID": "2612.02690",
+        "COMMENT": "Matches criterion 4 closely: it is a vision-language dataset/application paper for multi-panel chart understanding, with large-scale supervision for VLMs on chart reasoning tasks.",
+        "RELEVANCE": 5,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Vision-Language Reasoning",
+            "Chart Understanding",
+            "Dataset & Benchmark"
+        ]
+    },
+    "2612.02732": {
+        "authors": [
+            "Yifan Li",
+            "Zheda Mai",
+            "Yu Kong"
+        ],
+        "title": "HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation",
+        "abstract": "arXiv:2612.02732v1 Announce Type: new  Abstract: Efficient audio-visual perception is essential for real-time multimodal understanding in resource-constrained applications. To this end, audio-visual adaptation offers a lightweight solution, yet they typically learn cross-modal interactions separately for each task. Meanwhile, multimodal large language models (MLLMs) offer rich priors but are costly to deploy. We propose Heterogeneous Audio-Visual Spatial-Temporal distillation (HAViST), which distills a frozen MLLM's spatial-temporal and semantic knowledge into lightweight adapters and LoRA on frozen unimodal encoders. Direct distillation is difficult because teacher and student tokens differ in context and granularity. We place one bottleneck adapter per encoder stage to model cross-modal spatial interactions and temporal dependencies. Learnable resamplers reconcile token granularity, while spatial, temporal, and fusion losses align token features, inter-segment relations, and joint clip representations. After distillation, the same pretrained student is adapted with task-specific heads, without the teacher or resamplers. HAViST achieves 83.0% accuracy on AVE with 3.5% trainable parameters. The same distilled initialization transfers to segmentation and question answering, suggesting that MLLM priors can be reused across tasks with different spatial and semantic demands.",
+        "arxiv_id": "2612.02732",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.02732",
+        "COMMENT": "Matches criterion 2: it distills a frozen MLLM into lightweight audio-visual adapters, i.e., an MLLM-to-small-model transfer method.",
+        "RELEVANCE": 6,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Audio-Visual Learning",
+            "MLLM Distillation",
+            "Efficient Adaptation"
+        ]
+    },
+    "2612.03792": {
+        "authors": [
+            "Enmin Zhong",
+            "Carlos R. del-Blanco",
+            "Fernando Jaureguizar",
+            "Narciso Garc\\'ia"
+        ],
+        "title": "Adaptive Query-Conditional Fusion for Egocentric Natural Language Query Grounding",
+        "abstract": "arXiv:2612.03792v1 Announce Type: new  Abstract: Egocentric Natural Language Query (NLQ) grounding aims to localize, within a long first-person video, the temporal interval that answers a free-form text query. Not all queries rely on the same visual evidence: a manipulation query is answered by hand kinematics, a social query by appearance, and a localization query by scene context. Existing systems, however, fuse auxiliary modalities uniformly across all query types and ignore the semantic structure that the queries themselves encode. We argue that fusion should instead be conditioned on the query, so that each evidence source contributes only when it is relevant. Building on this principle, we introduce hand trajectory as an auxiliary modality that complements video and text for NLQ grounding, particularly informative for manipulation-centric queries, and a Query-Conditional Fusion module that weights it according to query content. On Ego4D NLQ, our method attains the best overall performance and improves or matches uniform-fusion methods across all query categories.",
+        "arxiv_id": "2612.03792",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.03792",
+        "COMMENT": "Matches criterion 3 closely: embodied AI on egocentric NLQ grounding, with a new query-conditional fusion method and a novel auxiliary modality (hand trajectory) for manipulation-centric queries.",
+        "RELEVANCE": 5,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Embodied AI",
+            "Egocentric Video",
+            "Query Grounding"
+        ]
+    },
+    "2612.02831": {
+        "authors": [
+            "Shambhavi Joshi",
+            "Ashlyn Rairdin",
+            "Elizabeth Tranel",
+            "Talukder Jubery",
+            "Soumik Sarkar",
+            "Asheesh K. Singh",
+            "Arti Singh",
+            "Baskar Ganapathysubramanian",
+            "Adarsh Krishnamurthy"
+        ],
+        "title": "3D reconstruction and phenotyping of plants in field conditions using drone-based and 360-degree panoramic imaging",
+        "abstract": "arXiv:2612.02831v1 Announce Type: new  Abstract: Neural 3D reconstruction methods are usually compared by the quality of their rendered images rather than by the quality of the reconstructed geometry, from which plant traits are measured. Plant studies of neural reconstruction have also mostly been conducted indoors. We therefore compared the reconstructed geometry and canopy traits of field-grown soybean and mungbean plants across three imaging platforms and four neural reconstruction methods. The plants were imaged at three different time-points using a handheld smartphone, a drone, and a 360-degree camera on a ground robot, and were reconstructed using Nerfacto, Instant-NGP, 3D Gaussian Splatting (3DGS), and 2D Gaussian Splatting (2DGS). We used the close-range handheld reconstructions as a reference for the geometry of the drone and 360-degree reconstructions. We also measured the canopy height and projected canopy area of individual plants from the reconstructions. Rendered image quality was a poor indicator of geometric agreement and trait stability. The drone 3DGS reconstructions had high image quality but contained floating geometry above the canopy which affected trait measurements, whereas the Nerfacto reconstructions agreed best with the handheld reference despite their low image quality. The 360-degree robot gave canopy areas close to those from the drone, but not reliable heights. This study shows that neural reconstruction methods for plant phenotyping should therefore be compared by geometric agreement and trait reliability along with rendered image quality. Overall, we found that 2DGS combined high image quality with stable trait measurements, and that drone imaging with 2DGS or Nerfacto is a practical platform for measuring plant traits in the field.",
+        "arxiv_id": "2612.02831",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.GR"
+        ],
+        "ARXIVID": "2612.02831",
+        "COMMENT": "Matches criterion 4 very closely: vision foundation-style neural reconstruction methods applied to field plant phenotyping, with a strong empirical comparison of reconstruction quality versus geometric/trait reliability.",
+        "RELEVANCE": 5,
+        "NOVELTY": 4,
+        "TAGS": [
+            "3D Reconstruction",
+            "Vision Foundation Models",
+            "Phenotyping"
+        ]
+    },
+    "2612.03219": {
+        "authors": [
+            "Yu Zhang",
+            "Yuwang Wang",
+            "Zhiping Qiu",
+            "Jianhua Tao",
+            "Honglei Guo",
+            "Tao Yu"
+        ],
+        "title": "KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation",
+        "abstract": "arXiv:2612.03219v1 Announce Type: new  Abstract: Audio-driven co-speech avatar generation has achieved impressive visual quality, yet existing methods lack frame-level spatiotemporal control over body motion. In particular, text instructions cannot precisely specify fine-grained poses or align them with exact timestamps. To address this limitation, we introduce KFCAvatar, a training-free framework that enables timestamped keyframe control for existing audio-driven avatar models. Given a reference image and sparse keyframes, KFCAvatar first constructs a dense pseudo-video motion prior through pose interpolation and pose-conditioned video generation. It then employs Keyframe-Anchored Directional Sampling, which locally steers the model's denoising direction toward the prior around each target timestamp. This mechanism improves keyframe fidelity and temporal alignment while preserving smooth transitions, visual quality, and audio synchronization. This modular design allows KFCAvatar to combine different motion priors with existing avatar backbones without retraining. Experiments on a dedicated benchmark demonstrate that KFCAvatar substantially improves the keyframe controllability of existing audio-driven avatar models while maintaining high visual quality and accurate lip synchronization.",
+        "arxiv_id": "2612.03219",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.03219",
+        "COMMENT": "No very close match to criteria 1-4; this is a talking-avatar control method, which is adjacent to multimodal generation but not a requested VLLM/MLLM or embodied-AI benchmark/method.",
+        "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Talking Avatars",
+            "Motion Control",
+            "Audio-Visual Generation"
+        ]
+    },
+    "2612.03638": {
+        "authors": [
+            "Haoxiang Cao",
+            "Jiajiong Cao",
+            "Bao Tang",
+            "JiaHao Guo",
+            "Shenhui Zhang",
+            "Xuanpu Zhang",
+            "Changqian Yu",
+            "Chaoqun Wang"
+        ],
+        "title": "PaRDi: Learning to Preserve and Revise with Discrete Diffusion",
+        "abstract": "arXiv:2612.03638v1 Announce Type: new  Abstract: Existing discrete diffusion methods for image editing often encode the source as a reference sequence and generate a separate target from a fully masked canvas---a paradigm we call reference-based regeneration. This forces even content meant to remain unchanged to be generated again, potentially introducing unwanted drift, such as background changes during foreground edits or facial changes during clothing edits. We introduce PaRDi, a discrete diffusion framework that starts from the source canvas and models preservation and repeated revision within the same dynamics. Each token can retain its value or pass through MASK before taking a new value, and newly generated tokens remain eligible for further revision. These asynchronous updates produce partially revised canvases in which preserved source tokens and completed revisions jointly guide subsequent generation, supporting both local and image-wide edits. Endpoint-conditioned bridges, combined with constant paths at unchanged positions, analytically provide training-state distributions and transition targets, yielding training canvases and transition-matching objectives without hand-designed remasking trajectories.",
+        "arxiv_id": "2612.03638",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.AI"
+        ],
+        "ARXIVID": "2612.03638",
+        "COMMENT": "No very close match to criteria 1-4; it is an image editing method built on discrete diffusion rather than a VLLM/MLLM, embodied AI, or foundation-model paper.",
+        "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Image Editing",
+            "Discrete Diffusion",
+            "Generative Modeling"
+        ]
+    },
+    "2612.03438": {
+        "authors": [
+            "Xuan Lin",
+            "Qingshan Xu",
+            "Yuanyuan Liu",
+            "Yuhua Qian",
+            "Kun Sun"
+        ],
+        "title": "VoxelAtlas: Reconstructing Real-World Scenes as Parametric Surfaces",
+        "abstract": "arXiv:2612.03438v1 Announce Type: new  Abstract: Parametric surfaces provide continuous geometry and local coordinates for direct evaluation, differential queries, and flexible discretization. Reconstructing them from real images requires both accurate geometry and a valid network of patches. VoxelAtlas addresses general real scenes by first recovering a layout from unorganized MVS observations and then constructing shared parametric geometry on that layout. Geometric checks and local restriction yield an embedded, piecewise-regular network. On TNT, VoxelAtlas achieves an F-score of 56.00%, 11.01 percentage points above the strongest compared backend with the same MVS input. Its DTU mean bidirectional distance is 0.328 mm. Controlled experiments show that layout substantially affects accuracy. We demonstrate geometric queries, CAD operations, and cross-patch computation directly on the reconstructed surfaces.",
+        "arxiv_id": "2612.03438",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.03438",
+        "COMMENT": "No very close match to criteria 1-4; this is 3D reconstruction with parametric surfaces, relevant to vision but not the targeted embodied or VLM/foundation-model themes.",
+        "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "3D Reconstruction",
+            "Parametric Surfaces",
+            "Geometry"
+        ]
+    },
+    "2612.02632": {
+        "authors": [
+            "Daniel Gilo",
+            "Noam Rotstein",
+            "Or Litany"
+        ],
+        "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
+        "abstract": "arXiv:2612.02632v1 Announce Type: new  Abstract: Diffusion transformers (DiTs) dominate visual generation, yet they still rely on guidance to produce high-quality samples, which comes with its own drawbacks. We identify an overlooked bottleneck in the sampling process: each step computes rich internal features, yet consecutive steps communicate only through the much lower-dimensional sample space. We propose fwDiT, which forwards late-layer features from one sampling step to the next: a trainable projector maps them to forwarded features that are added to the model's input, and a LoRA adapter on the frozen pre-trained model learns to use them. Remarkably, about two epochs of fine-tuning suffice to reduce the unguided ImageNet 256x256 FID of SiT-XL/2 from 8.67 to 1.74 and that of REPA from 6.00 to 1.36, outperforming the pre-trained models with classifier-free guidance (CFG) at a matched sampling budget. Even shorter fine-tuning is effective: a single epoch allows SiT-L/2 to outperform the larger and longer-trained SiT-XL/2, and about half an hour on a single GPU more than halves the unguided FID of SiT-XL/2. Interestingly, we find that the forwarded features alone, without the adapter trained to process them, dramatically improve the pre-trained model. We further propose two inference-time knobs specific to our framework: adapter scaling, which controls the adapter's influence, and feature-space CFG (F-CFG), which amplifies the condition-specific component of the forwarded features. We study their behavior and use them to further improve results, e.g., to 1.30 FID on REPA. Beyond its strong performance and cheap adaptation, fwDiT opens the door to studying information pathways in feature space to further improve DiTs. Project page: https://danielgilo.github.io/fwdit/",
+        "arxiv_id": "2612.02632",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.LG"
+        ],
+        "ARXIVID": "2612.02632",
+        "COMMENT": "No very close match to criteria 1-4; this is a diffusion/generative modeling paper rather than embodied AI, VLLM/MLLM, or vision foundation model benchmarking.",
+        "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Diffusion Transformers",
+            "Generative Modeling",
+            "Sampling Efficiency"
+        ]
+    },
+    "2612.03960": {
+        "authors": [
+            "Yingxuan You",
+            "Lilian Welschinger",
+            "Ren Li",
+            "Federico Stella",
+            "Oliver Heinimann",
+            "Pascal Fua"
+        ],
+        "title": "DefO-Flow: Monocular 4D Garment Reconstruction with Shape and Deformation Flows",
+        "abstract": "arXiv:2612.03960v1 Announce Type: new  Abstract: Monocular 4D garment reconstruction aims to recover the 3D shape and motion of garments from a single video. Existing methods rely on garment templates or panel parameterizations that limit the range of supported designs. They also enforce temporal consistency either by tying garment motion to the body or through costly per-video optimization. We present DefO-Flow, a flow-matching framework that decouples garment shape from deformation. A shape flow first reconstructs the garment in a canonical A-pose, combining a pretrained 3D shape prior with normal maps fused across frames. A deformation flow then predicts per-frame vertex displacements by completing partial estimates from pixel-to-surface correspondences and depth, using image, geometric, and temporal guidance. Both flows operate on DefO-Voxel, a template-free mesh representation with fixed connectivity that preserves vertex correspondence across frames. To train our model, we introduce DefO-Garment, a synthetic dataset of 4,522 outfit sequences and 9.6M frames with paired canonical and posed meshes. Experiments show that DefO-Flow achieves state-of-the-art accuracy on synthetic data and generalizes to real videos at a fraction of the runtime of competing methods.",
+        "arxiv_id": "2612.03960",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.03960",
+        "COMMENT": "No very close match to the listed criteria; it is mainly a monocular 4D reconstruction method for garments, so it is only adjacent to the friend\u2019s general computer vision interests.",
         "RELEVANCE": 3,
         "NOVELTY": 5,
         "TAGS": [
-            "World Models",
-            "Control & RL",
-            "Building Energy"
+            "3D Reconstruction",
+            "Dynamic Humans",
+            "Flow Matching"
         ]
     },
-    "2611.33791": {
+    "2612.02816": {
         "authors": [
-            "Boyang Zhang",
-            "Justin Xu",
-            "Adrian Lyjak",
-            "Eli Stewart",
-            "Simon Suo"
+            "Si Tan",
+            "Zihan Yang",
+            "Nanjie Yu",
+            "Yuhang Wu",
+            "Zhoujia Li",
+            "Xi Cheng"
         ],
-        "title": "ExtractBench Pro: The Long Tail of Document Extraction",
-        "abstract": "arXiv:2611.33791v1 Announce Type: new  Abstract: We present ExtractBench Pro, a schema-guided document extraction benchmark that tests six challenging modes of extraction underrepresented in existing datasets. It is created following a framework for synthetic document generation, in which deterministic document generators assemble challenging components into documents that are designed to be difficult at a level calibrated for frontier systems. We synthesize 100 realistic documents spanning a diverse range of styles. On this data, we evaluate ten coding agents and eight extraction API configurations for accuracy, grounding, and their ability to perfectly extract documents. No extraction system extracts more than 61% of documents error-free. The strongest general-purpose coding agents, Claude Code Opus 5.5 and Codex GPT-6 Astra, outperform specialized extraction APIs on both perfect-document rate and Value F1, but at a higher cost per page. Among specialized extraction APIs, LlamaExtract spans the lower-cost frontier, with Agentic Plus Max Effort approaching the strongest coding agent on both perfect-document rate and Value F1 at lower cost per page. Our analysis of coding agent traces identifies intelligent image processing and programmatic reasoning, but also failures in applying document-specific definitions and recovering relationships from diagrams. We release ExtractBench Pro and these evaluation results as resources for the future development of improved frontier extraction systems.",
-        "arxiv_id": "2611.33791",
-        "primary_category": "cs.AI",
+        "title": "CuLaG-Net: An Ultra Fast, Physically Grounded Network for Joint Curb, Lane, and Ground Detection from LiDAR",
+        "abstract": "arXiv:2612.02816v1 Announce Type: new  Abstract: We present CuLaG-Net, a single network that detects curbs, lane markings, and drivable ground jointly from one LiDAR scan in a single forward pass. The three tasks are usually solved in isolation, each with a specialized network, yet they describe one interdependent physical configuration. We observe that the local evidence distinguishing these structures is a physical signal expressed across the azimuth direction, recoverable by a one-dimensional operator running along the orthogonal axis, provided the cross-azimuth structure is supplied as explicit gradient inputs. This motivates an asymmetric two-stage design: a decoder-less 1D encoder that extracts most of the discriminative signal from each line independently, followed by a compact refiner that reintroduces coarse cross-line context to group local candidates into coherent structures. On public benchmarks, CuLaG-Net matches or exceeds specialized single-task baselines on each task, reaching lane F1 0.8854 on K-Lane, curb F1 0.8358 on 3D-Curb, and road IoU 0.961 on SemanticKITTI, while running at 1.65~ms per frame when predicting all three outputs jointly on our own higher resolution dataset, a small fraction of the cost of running three separate networks. Controlled experiments that degrade the two sampling axes independently show that each structure's robustness to coarser resolution is governed by its physical scale and continuity, not by the architecture. This is evidence for the broader principle the design embodies: that the right operator for a detection task can be read off from the physical signature of the structure being detected, its characteristic scale and orientation.",
+        "arxiv_id": "2612.02816",
+        "primary_category": "cs.CV",
         "categories": [
+            "cs.CV",
             "cs.AI"
         ],
-        "ARXIVID": "2611.33791",
-        "COMMENT": "Matches criterion 3 only loosely: it is a new benchmark for document extraction, but not really embodied AI or spatial understanding.",
+        "ARXIVID": "2612.02816",
+        "COMMENT": "No close match to the listed criteria; it is a physically grounded LiDAR detection network, more about autonomous driving perception than embodied spatial intelligence or VLMs.",
+        "RELEVANCE": 3,
+        "NOVELTY": 5,
+        "TAGS": [
+            "LiDAR Perception",
+            "Autonomous Driving",
+            "Multi-Task Detection"
+        ]
+    },
+    "2612.02892": {
+        "authors": [
+            "Cheng Wan",
+            "Chenjun Li",
+            "Haomiao Chen",
+            "Rachit Saluja",
+            "Fengbei Liu",
+            "Johannes C. Paetzold",
+            "Qingyu Zhao"
+        ],
+        "title": "AdaOPD: Mitigating Language-Style Gap in On-Policy Distillation for Medical VLM Post-Training",
+        "abstract": "arXiv:2612.02892v1 Announce Type: new  Abstract: Distilling specialist medical vision-language models (VLMs) can transfer radiology report generation and visual question answering (VQA) to a single compact model. On-policy distillation (OPD) gives the student token-level feedback on its own responses. For a specialist teacher, this feedback mixes the effect of visual evidence with a mismatch in the writing style between the student and teacher. When distilling a radiology report generator into a small general-purpose VLM, standard OPD collapses into repetition within a few steps and produces lower-quality reports than offline distillation. We score the same student-generated tokens with and without the image. The change in the teacher's score measures the image's contribution, while the difference that remains under image-free teacher scoring defines the language-style gap. For the report teacher this distance is 3.05 nats per token and dominates the signal. With such a gap, repeating earlier text results in smaller penalties, and the OPD loss falls even when the report degenerates. We propose AdaOPD, which adaptively weights OPD and supervised fine-tuning (SFT) on teacher outputs. One additional image-free teacher pass estimates the language-style gap on student rollouts. AdaOPD gives supervised training on teacher-generated reports more weight when the gap is large and shifts weight toward OPD as the gap narrows. On chest X-ray report generation, AdaOPD achieves the best 1/RadCliQ on MIMIC-CXR and IU X-ray among evaluated methods, including standard OPD, GKD, offline distillation, and fixed-schedule mixtures. In joint training for radiology report generation and VQA, AdaOPD uses only the report teacher's outputs for SFT and achieves the highest report score among evaluated methods while preserving VQA accuracy. It also adds report generation capability to a VQA-trained student in a setting where standard OPD collapses.",
+        "arxiv_id": "2612.02892",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.AI"
+        ],
+        "ARXIVID": "2612.02892",
+        "COMMENT": "No close match to the criteria; it is medical VLM post-training rather than a new general MLLM or embodied/3D method.",
+        "RELEVANCE": 3,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Medical VLMs",
+            "Knowledge Distillation",
+            "Report Generation"
+        ]
+    },
+    "2612.03433": {
+        "authors": [
+            "Xuan Lin",
+            "Qingshan Xu",
+            "Yuexin Ma",
+            "Chang Tang",
+            "Kun Sun"
+        ],
+        "title": "SplatAtlas: A Reusable State-Level Benchmark for Gaussian Splatting",
+        "abstract": "arXiv:2612.03433v1 Announce Type: new  Abstract: Different Gaussian splatting methods often achieve similar novel-view synthesis (NVS) quality under common evaluation. Their trained Gaussian representations, however, can differ substantially. We build SplatAtlas, comparing 30 methods on 31 common scenes across four datasets and linking 930 trained states to saved training histories, rendering records, and measurements. We find that these representation differences show method-specific patterns that recur across scenes, despite similar image quality. SplatAtlas provides reusable states and records for studying these cross-scene patterns beyond image scores.",
+        "arxiv_id": "2612.03433",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.03433",
+        "COMMENT": "No very close match to criteria 1-4; it is a benchmark/resource paper for Gaussian splatting states, which is useful for vision research but not one of the requested categories.",
+        "RELEVANCE": 3,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Gaussian Splatting",
+            "Benchmark & Evaluation",
+            "3D Reconstruction"
+        ]
+    },
+    "2612.03783": {
+        "authors": [
+            "Jianfeng Ding",
+            "Linfeng Tang",
+            "Hao Zhang",
+            "Xunpeng Yi",
+            "Muhang Cheng",
+            "Huabing Zhou",
+            "Zhongyuan Wang",
+            "Jiayi Ma"
+        ],
+        "title": "MELD: Efficient Semantic-Aware Multi-Exposure Fusion via Large-Model Distillation",
+        "abstract": "arXiv:2612.03783v1 Announce Type: new  Abstract: Existing multi-exposure image fusion (MEF) datasets derive their references from prior algorithms and manual processing, so their quality is bounded by the candidate algorithms and their scale is hard to expand. Meanwhile, current methods struggle to balance fusion quality and runtime efficiency. Large image-generation models produce appealing exposure, tone, and color, but they may hallucinate details and are expensive to run. We propose MELD, which decouples the appearance and content of fused images. A large-model teacher makes the appearance decisions, while local affine rendering helps preserve source structures and details. Specifically, Large-Model Teacher Projection projects the teacher reference onto a joint-exposure grid space and re-renders it at native resolution, yielding pixel-aligned supervision without per-scene manual selection or refinement. Joint-Exposure Grid Fusion predicts the grids from a thumbnail with a Semantic-Aware Grid Predictor, queries them with the luminance of both exposures, and applies local affine transforms at native resolution to fuse exposures while adjusting color and tone. The teacher is used only to build supervision. Experiments on three benchmarks show that MELD inherits the natural appearance of the large model without hallucinated details and ranks first on most perceptual, aesthetic, and fusion metrics. MELD also runs in real time at over 100 FPS for images with a long side of 1024 pixels on a single RTX 3090 GPU, substantially faster than all compared methods.",
+        "arxiv_id": "2612.03783",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.03783",
+        "COMMENT": "No very close match to the requested criteria; it is mainly an image fusion method with large-model distillation, only loosely related to vision foundation models.",
         "RELEVANCE": 3,
         "NOVELTY": 4,
         "TAGS": [
-            "Benchmark & Evaluation",
-            "Document Understanding",
-            "Information Extraction"
+            "Image Fusion",
+            "Large-Model Distillation",
+            "Low-Light/Exposure"
         ]
     }
 }
