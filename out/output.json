@@ -1,187 +1,427 @@
 {
-    "2612.05939": {
+    "2612.07941": {
         "authors": [
-            "Ziwei Yan",
-            "Yunkai Dang",
-            "Tianyu Ding",
-            "Qi Fan",
-            "Wenbin Li",
-            "Yang Gao"
+            "Dongwon Kim",
+            "Yeho Gwon",
+            "Gawon Seo",
+            "Ying Wang",
+            "Gaoyue Zhou",
+            "Jeany Son",
+            "Suha Kwak"
         ],
-        "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
-        "abstract": "arXiv:2612.05939v1 Announce Type: new  Abstract: Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. In recent years, multimodal large language models (MLLMs) have approached human visual reasoning ability, but processing high-resolution images remains challenging. Existing agent methods enhance the visual perception ability of MLLMs, and multi-agent systems further improve complex reasoning by splitting tasks and assigning them to specialized roles. However, as multi-agent interactions increase, the shared history grows longer without clear links between visual findings and reasoning conclusions. Inspired by cognitive science, we propose ESTA-Mem, an Event-Sourced, Typed, and Auditable Memory system that integrates interaction history into an evolving task state. Linked structures explicitly bind candidate answers to corresponding observations and verification records, while a memory agent proposes updates. Each agent receives these relations through a view tailored to its role, avoiding repeated reconstruction from mixed histories. This clarifies the current task state and next steps for each agent, making memory an active driver of multi-agent visual reasoning. We test our method on five high-resolution benchmarks. ESTA-Mem improves the baseline by 2.6 and 4.2 percentage points on V$^\\star$ and TreeBench, respectively, and outperforms the compared memory methods. Results show that memory organization itself matters, improving visual reasoning without stronger models or longer reasoning.",
-        "arxiv_id": "2612.05939",
-        "primary_category": "cs.AI",
+        "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+        "abstract": "arXiv:2612.07941v1 Announce Type: new  Abstract: World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. On real-world driving and navigation, DPC improves over a frozen representation and deterministic prediction. DPC-WAM, our World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters.",
+        "arxiv_id": "2612.07941",
+        "primary_category": "cs.CV",
         "categories": [
-            "cs.AI"
+            "cs.CV",
+            "cs.AI",
+            "cs.RO"
         ],
-        "ARXIVID": "2612.05939",
-        "COMMENT": "Strong match to criteria 2 and 4: it proposes an MLLM-oriented memory system for high-resolution visual reasoning and uses a new multi-agent memory design on vision benchmarks.",
-        "RELEVANCE": 7,
-        "NOVELTY": 7,
+        "ARXIVID": "2612.07941",
+        "COMMENT": "Matches criterion 1 and 3 very closely: a new world-model method for embodied navigation/driving that learns representations end-to-end for planning and action.",
+        "RELEVANCE": 9,
+        "NOVELTY": 8,
         "TAGS": [
-            "Multimodal Reasoning",
-            "Memory Systems",
-            "High-Resolution Vision"
+            "World Models",
+            "Embodied AI",
+            "Generative Modeling"
         ]
     },
-    "2612.06066": {
+    "2612.07933": {
         "authors": [
-            "Mohammad H. Abbasi",
-            "Gustavo Chau Loo Kung",
-            "Ehsan Adeli"
+            "Han Liu",
+            "Bogdan Georgescu",
+            "Pranjal Sahu",
+            "Michael Baumgartner",
+            "Ramona Muecke",
+            "Ankith Guruprasad",
+            "Eli Gibson",
+            "Ingo Schmuecking",
+            "Sasa Grbic",
+            "Dorin Comaniciu"
         ],
-        "title": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
-        "abstract": "arXiv:2612.06066v1 Announce Type: new  Abstract: Strong multimodal models often struggle to answer difficult neuroimaging questions directly from MRI. We show that these failures are not simply explained by a lack of predictive signal: on the same controlled task, an end-to-end CNN reaches 0.962 balanced accuracy and a Qwen2.5-VL post-projector linear probe reaches 0.897, while direct generation is at chance (0.333) and rises only to 0.743 after language-side fine-tuning. We then evaluate nine frontier and open-weight multimodal models with and without quantitative measurement tools. On the hardest questions (L3), Tool-OFF accuracy ranges from 36.4% to 56.4%; four frontier models improve significantly with tools, reaching 75.6% to 80.0%, while other models improve little or degrade, showing that tool access alone is insufficient. We introduce EVA-Reason, a framework for learning adaptive evidence acquisition in neuroimaging. We construct multi-step evidence-seeking trajectories using Claude Sonnet 4.6 and Gemini 2.5 Pro and use them to fine-tune a 3B VLM. On held-out questions drawn from NeuroQA, under normalized exact-match scoring, EVA-Reason achieves 96.4% overall accuracy and 89.3% L3 accuracy. A matched static control supplied upfront with a prespecified relevant-evidence set reaches 94.6/88.9%; EVA-Reason reaches the same L3 accuracy without any prespecified mapping, exceeds a trained one-shot selector by 6.7 L3 points, and transfers without retraining to question forms absent from training (71.3% vs. 39.6% for answer-only supervision). Under zero-shot exact match, EVA-Reason reaches 89.3% L3 versus 80.0/79.6/79.1% for Sonnet 5/Gemini 2.5 Pro/GPT-5.5; with three demonstrations and option-prefix scoring, the gaps to Sonnet 5 and GPT-5.5 are not significant. EVA-Reason requires no frontier-model calls at inference and runs locally on a single GPU.",
-        "arxiv_id": "2612.06066",
-        "primary_category": "cs.AI",
+        "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+        "abstract": "arXiv:2612.07933v1 Announce Type: new  Abstract: Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We propose a compositional clinical ontology that organizes varied report descriptions into structured clinical knowledge at multiple levels of granularity. The ontology defines shared clinical categories that provide consistent targets for vision-language pretraining. We introduce an ontology agent that constructs this ontology from bottom-up report observations and top-down clinical knowledge and guidelines. Report observations establish the range of clinical properties covered by the reports, while clinical knowledge guides their definitions and category boundaries. The ontology then guides joint alignment of image features with reports, anatomy, findings and attributes to learn a unified image representation. We present a chest CT FM pretrained on about 250K CT images with supervision from 1.7M findings, 1.8M attributes and 12.7M anatomical structures. We evaluate the model on three in-house benchmarks comprising about 41K CT images from lung cancer screening and diagnostic cohorts at multiple institutions, with radiologist annotations and report-derived labels. Our model substantially outperforms existing CT FMs in finding detection and clinical characterization. It also leads the public CT-RATE benchmark under frozen-encoder probing. These results highlight the value of principled ontology design for learning from routine reports and its potential to build medical FMs at scale.",
+        "arxiv_id": "2612.07933",
+        "primary_category": "cs.CV",
         "categories": [
-            "cs.AI"
+            "cs.CV"
         ],
-        "ARXIVID": "2612.06066",
-        "COMMENT": "Strong match to criterion 2: this is a new MLLM/VLM method for neuroimaging reasoning with adaptive evidence acquisition, plus surprising empirical results about tool use.",
+        "ARXIVID": "2612.07933",
+        "COMMENT": "Matches criterion 4 very closely: a medical vision-language foundation model for chest CT with large-scale report supervision and ontology-guided representation learning.",
+        "RELEVANCE": 8,
+        "NOVELTY": 7,
+        "TAGS": [
+            "Vision Foundation Model",
+            "Medical AI",
+            "Vision-Language Pretraining"
+        ]
+    },
+    "2612.07511": {
+        "authors": [
+            "You Li",
+            "Kaiwen Duan",
+            "Lingxi Xie",
+            "Pengfei Chen",
+            "Xinyue Huo",
+            "Jiannan Ge",
+            "Sida He",
+            "Honggang Qi",
+            "Qi Tian"
+        ],
+        "title": "SpatialMem: Object-Level 3D Memory Boosts Spatial Understanding from Monocular Videos",
+        "abstract": "arXiv:2612.07511v1 Announce Type: new  Abstract: Monocular reconstruction can fuse adjacent objects into one 3D candidate or fragment a single object into several candidates. We introduce SpatialMem, which uses cross-view visual evidence to resolve these identity errors and organize objects and their geometric support into a reusable 3D memory. Cross-view refinement separates connected objects and consolidates fragmented instances for explicit spatial programs and learned question answering. A trainable readout integrates object attributes and pooled appearance into a frozen vision-language model. Using up to 300 sampled RGB frames per video, SpatialMem achieves a seven-task average of 65.3% on ReVSI and leads the compared methods in counting, absolute distance, relative distance, and room area. With fixed query programs, the complete refinement pipeline improves counting MRA by 20.9 percentage points over the candidate baseline. Learned readout improves Qwen3-VL-8B exact match by 5.4 and 2.3 percentage points on SQA3D and ScanQA, respectively.",
+        "arxiv_id": "2612.07511",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.07511",
+        "COMMENT": "Matches criterion 1 very closely: it directly targets spatial understanding from monocular videos using object-level 3D memory for embodied spatial reasoning.",
+        "RELEVANCE": 9,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Spatial Understanding",
+            "3D Memory",
+            "Embodied Question Answering"
+        ]
+    },
+    "2612.07812": {
+        "authors": [
+            "Xuefeng Jiang",
+            "Zibin Geng",
+            "Yuan Ma",
+            "Jia Li",
+            "Peijin Jia",
+            "Sheng Sun",
+            "Wenke Huang",
+            "Guoping Pan",
+            "Yi Cheng",
+            "Yuheng Wang",
+            "Liujiang Yan",
+            "Ke Wang"
+        ],
+        "title": "Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies",
+        "abstract": "arXiv:2612.07812v1 Announce Type: new  Abstract: Visual Geometry Grounded Transformer (VGGT) delivers strong Performance across multi-view 3D geometric perception tasks, yet its quadratic global attention overhead hinders efficient inference especially for long sequences. Most of existing training-free methods mitigate this concern by pruning or merging image patch tokens, inevitably losing dense spatial cues and also overlooking the role of pretrained register tokens. Through a fine-grained layer-wise analysis, we unveil a critical insight: The pretrained register tokens of VGGT inherently serve as compact cross-frame proxies, enabling inter-frame information aggregation without dense patch-to-patch interactions. Motivated by this finding, we present VGGT-R, a training-free framework that repurposes register tokens to reduce the global attention overhead of VGGT while preserving its geometric performance. We split the network into an early geometric front-end and a geometric back-end with two tailored strategies. The front-end adopts restricted attention to route cross-frame communication solely via registers, eliminating patch-to-patch interactions and cutting attention computation by about 99%; the back-end uses register-guided token selection to pick informative patch keys and values, retaining all queries and spatial cues for dense prediction. Without explicit token pruning or merging, VGGT-R remains competitive performance against its counterparts over comprehensive geometric tasks across multiple datasets. Specifically, on 7-Scenes, it improves depth estimation and point-cloud reconstruction metrics by up to 16.7% and 28.1%, and also achieves a 3.2x speedup over VGGT given 1,000 input frames. Our code is released at: https://gezbww.github.io/VGGT-R/.",
+        "arxiv_id": "2612.07812",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.07812",
+        "COMMENT": "Matches criterion 1 very closely: it targets multi-view 3D geometric perception with a new efficiency method that preserves spatial/geometric understanding.",
+        "RELEVANCE": 8,
+        "NOVELTY": 6,
+        "TAGS": [
+            "3D Geometry",
+            "Spatial Perception",
+            "Efficient Transformers"
+        ]
+    },
+    "2612.07627": {
+        "authors": [
+            "Kyungrae Kang",
+            "Hyunuk Shin",
+            "Dongwon Kim",
+            "Suha Kwak"
+        ],
+        "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+        "abstract": "arXiv:2612.07627v1 Announce Type: new  Abstract: A key question in visual world modeling is how to represent objects to predict their motion and interactions. Many object-centric world models encode geometry implicitly in learned slots or estimate explicit geometric attributes with learned encoders. We introduce MaskWM, an object-centric world model that constructs one state for each tracked object from the masks of a frozen segmentation model. Each state combines explicit 5D geometry computed from the moments of the object's mask, capturing center, size, orientation, and elongation, with appearance features pooled within the same mask from a frozen visual encoder. A causal tracker maintains object correspondence across frames, and a Transformer-based dynamics predictor, trained without image reconstruction, autoregressively forecasts per-step changes in geometry and appearance. Compared with the evaluated object-centric world models, MaskWM reduces object-center trajectory error on synthetic and real-world videos, improves foreground mask overlap in future frames, and achieves higher accuracy on predictive questions in physical reasoning benchmarks. Ablations show that mask-derived geometry substantially reduces trajectory error and complements appearance features in physical reasoning.",
+        "arxiv_id": "2612.07627",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.07627",
+        "COMMENT": "Matches criterion 3 closely: it is a new object-centric world-modeling method, which is squarely in embodied AI / simulator-style predictive modeling.",
+        "RELEVANCE": 8,
+        "NOVELTY": 6,
+        "TAGS": [
+            "World Models",
+            "Object-Centric Learning",
+            "Physical Reasoning"
+        ]
+    },
+    "2612.06439": {
+        "authors": [
+            "Onkar Susladkar",
+            "Tushar Prakash",
+            "Kiet A. Nguyen",
+            "Adheesh Sunil Juvekar",
+            "Tianjiao Yu",
+            "Yifan Shen",
+            "Sparsh Mittal",
+            "Inderjit S Dhillon",
+            "Xiaochen Zhao",
+            "Ismini Lourentzou"
+        ],
+        "title": "Flux Learns to Write",
+        "abstract": "arXiv:2612.06439v1 Announce Type: new  Abstract: Multimodal Diffusion Transformers (MM-DiTs) jointly attend to image and text tokens, introducing image-to-text feedback and implicit visually grounded semantics, making them promising for unified understanding and generation. However, existing approaches largely expose this capability only through pixel-level grounding and editing, while their reliance on full-sequence text denoising limits coherent long-range reasoning over jointly grounded visual and textual information. Moreover, weak cross-modal coupling limits visual feedback to textual reasoning, leading to semantic misalignment. We propose UniFlux, which adapts a pretrained MM-DiT for multimodal understanding using block-wise discrete flow matching, for long and coherent multimodal reasoning while preserving its generation prior. We further introduce X-GRPO, a cross-modal reinforcement-learning objective that couples separately normalized text- and image-side advantages through positive-gated multiplicative credit, assigning positive rollout credit only when both reasoning quality and image-regeneration fidelity exceed their respective group baselines. Across eleven understanding and generation benchmarks, UniFlux achieves strong performance, with leading results on multiple benchmarks among the evaluated unified models.",
+        "arxiv_id": "2612.06439",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.06439",
+        "COMMENT": "Matches criterion 2 moderately well: it proposes a unified multimodal diffusion transformer for combined understanding and generation, i.e. a new MLLM-style model.",
         "RELEVANCE": 6,
         "NOVELTY": 7,
         "TAGS": [
-            "Multimodal LLMs",
-            "Medical VQA",
-            "Tool-Using Reasoning"
+            "Multimodal LLM",
+            "Diffusion Transformer",
+            "Unified Understanding & Generation"
         ]
     },
-    "2612.06285": {
+    "2612.06771": {
         "authors": [
-            "Amir Jalalirad",
-            "Tribhuvanesh Orekondy",
-            "Aleix Torres-Camps",
-            "Alex Batlle Casellas",
-            "Aleksandr Ermolov",
-            "Arnau Padres Masdemont",
-            "Motasem Alfarra",
-            "Dharmesh Tailor",
-            "Corrado Rainone",
-            "Davide Belli",
-            "Suparna S Nair",
-            "Christos Louizos",
-            "Jordi Ros-Giralt",
-            "Ork de Rooij",
-            "Arash Behboodi",
-            "Bence Major"
+            "Haidong Wang",
+            "Weipeng Hu",
+            "Hengxing Cai",
+            "Junzhou Chen",
+            "Kaifeng Lin",
+            "Xiying Li",
+            "Xiaogang Xiong",
+            "Renxin Zhong"
         ],
-        "title": "FireAnt: Efficient on-device agentic phone control",
-        "abstract": "arXiv:2612.06285v1 Announce Type: new  Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available agents for that interface are large vision-language models (LVMs). Attempts at increasing system efficiency start from LVMs as starting point, rather than as a property of the system as a whole. We argue efficiency is instead an end-to-end property of the environment and the agent together, and should be designed for jointly from the outset. We instantiate this view with an API-first framework for agentic phone control, called FireAnt: target applications are mocked as lightweight FastAPI servers rather than full GUI stacks, giving a cheap, scalable substrate for data generation and training; the agent plans and acts exclusively over these structured APIs, never over pixels; and a Portable Action Layer reconciles the interface differences between this mocked training-time environment and the real, on-device target environment, so the same policy deploys to either without retraining. Our harness is also flexible and enables different common agentic functionalities (like context management or safety). Training with the mock environments and the Portable Action Layer, the resulting policy Pareto-dominates the GUI-grounded and frontier general-purpose baselines in success rate versus efficiency on both MobileWorld and MobileGym++, and we show it enables efficient control of real phone applications under the memory and latency constraints of on-device deployment.",
-        "arxiv_id": "2612.06285",
-        "primary_category": "cs.AI",
+        "title": "EVHW: An RGB-Event Dataset and Benchmark for Roadside Highway Perception Across Lighting Conditions",
+        "abstract": "arXiv:2612.06771v1 Announce Type: new  Abstract: Roadside highway vehicle perception requires continuous monitoring across daytime and nighttime conditions. When road lighting is absent, poorly visible vehicle bodies, severe headlight glare, and high-speed motion challenge conventional RGB-based vehicle detection. While event cameras offer high dynamic range and microsecond temporal resolution, existing traffic datasets primarily focus on vehicle-mounted perception or urban roadside monitoring. Real-world benchmarks combining paired RGB-Event sensing, fixed highway viewpoints, and coverage of both lit and unlit nighttime conditions remain limited. To bridge this gap, we present EVHW, a paired roadside RGB-Event dataset and benchmark, collected on two highways in urban and mountainous environments. EVHW covers five operating conditions, including daytime, dusk, and nighttime with and without road lighting. Extensive evaluations across RGB, Event, and multimodal baselines show that while conventional detectors degrade severely in unlit scenes, event-based models achieve remarkable accuracy and cross-site transferability by capturing clean, motion-focused dynamics. The evaluated RGB-Event fusion baselines exhibit wide performance variance across architectures and have yet to consistently surpass the strongest uni-modal models, indicating that further architectural advances are needed to fully unlock dual-modality complementarity. EVHW establishes a testbed for studying illumination robustness, cross-site generalization, and reliable multimodal fusion for roadside highway perception. Dataset is avaliable at: https://haidongwang96.github.io/evhw/",
+        "arxiv_id": "2612.06771",
+        "primary_category": "cs.CV",
         "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2612.06285",
-        "COMMENT": "Matches criterion 3 strongly: it proposes an embodied agentic phone-control framework with a new API-first simulator/mock environment and deployment method for real on-device control.",
-        "RELEVANCE": 5,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Embodied AI",
-            "Mobile Agent Benchmark",
-            "Simulated Environment"
-        ]
-    },
-    "2612.05351": {
-        "authors": [
-            "Tianyi Chen",
-            "Christina Huang",
-            "Jiachen Sun",
-            "Anil Ramakrishna",
-            "Daqi Sun",
-            "Kevin Huang",
-            "Zhou Fang",
-            "Baekjin Kim",
-            "Mingfu Liang",
-            "Feng Qi",
-            "Zaiwei Zhang",
-            "Yanhui Guo",
-            "Dian Yu",
-            "Yufei Li",
-            "Yavuz Yetim",
-            "Gaoxiang Liu",
-            "Jean-Pascal Billaud",
-            "Sandeep Pandey",
-            "Frank Shyu",
-            "Xi Liu",
-            "Luke Simon"
-        ],
-        "title": "PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost",
-        "abstract": "arXiv:2612.05351v1 Announce Type: new  Abstract: Elastic Matryoshka inference allows a single deep neural network to activate subnetworks of different widths in a nested manner to accommodate varying serving budgets. However, constructing such nested networks typically requires costly specialized training. We introduce Post-Training Matryoshka Optimization (PTMO), a framework that reparameterizes pretrained neural networks into Matryoshka-friendly representations without additional training. PTMO comprises three dedicated algorithmic components: (i) identifying and partitioning the network variables into groups that admit function-preserving permutations or orthogonal transformations (MPIGs); (ii) applying composed importance-based transformation to MPIGs; and (iii) allocating heterogeneous widths across MPIGs via budget orchestration to construct nested subnetworks for multiple serving budgets. PTMO supports two complementary use cases. When the resulting subnetworks have meet the desired quality targets, they can be used directly for nested-width inference. When further adaptation is needed, PTMO provides a favorable initialization to accelerate the convergence of Matryoshka-aware training (MAT). Evaluations of convolutional networks, vision-language models, large language models, and diffusion language models across diverse applications, including generative recommendation, image classification, and common-sense reasoning, demonstrate the generality and efficacy of PTMO.",
-        "arxiv_id": "2612.05351",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2612.05351",
-        "COMMENT": "Matches criterion 4 moderately well: it targets vision-language models among other model types, but the core contribution is a post-training efficiency method rather than a new vision foundation model itself.",
-        "RELEVANCE": 4,
-        "NOVELTY": 6,
-        "TAGS": [
-            "Model Compression",
-            "Vision-Language Models",
-            "Efficient Inference"
-        ]
-    },
-    "2612.04464": {
-        "authors": [
-            "Yingpeng Ma",
-            "Yifei Leng",
-            "Yixin Huang",
-            "Yurun Chen",
-            "Chiyu Song",
-            "Shudong Liu",
-            "Jianing Zhao",
-            "Pu Shi",
-            "Xinyi Yang",
-            "Yafu Li",
-            "Jianhao Yan",
-            "Yun Luo",
-            "Dehan Kong",
-            "Derek F. Wong"
-        ],
-        "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-        "abstract": "arXiv:2612.04464v1 Announce Type: new  Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%. These results reveal a substantial gap between current frontier agents and the reliability required to carry out organizational work autonomously.",
-        "arxiv_id": "2612.04464",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI",
-            "cs.CL"
-        ],
-        "ARXIVID": "2612.04464",
-        "COMMENT": "Partial match to criterion 3: it is a new benchmark with simulated company environments and multi-agent tasks, but it is not embodied AI in the spatial/robotic sense.",
-        "RELEVANCE": 4,
-        "NOVELTY": 6,
-        "TAGS": [
-            "Agent Benchmark",
-            "Simulated Environment",
-            "Multi-Agent Systems"
-        ]
-    },
-    "2612.05792": {
-        "authors": [
-            "Shreyoshi Ghosh",
-            "Brayden Abo",
-            "Samantha Kleinberg"
-        ],
-        "title": "Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis",
-        "abstract": "arXiv:2612.05792v1 Announce Type: new  Abstract: Accurately recording dietary intake is vital for consumer health and nutritional epidemiology. Studies often use surveys or recalls to track dietary intake, but image-based logs are popular among consumers due to their low user burden. However, food photos have a fundamental limitation that has not been addressed: many nutritionally important details are not visible in images, such as sweeteners added to coffee, ingredients blended into smoothies, or customizations like gluten-free bread. To address this, we introduce Plato, an interactive multimodal meal-logging chatbot that leverages follow-up questions to clarify items (e.g., type of cheese), identify additions (e.g., sweetener), and describe hidden ingredients (e.g., condiments). Plato's conversational approach overcomes the key limitation of image-based dietary logs, and the system outputs item names and codes, quantities, energy, and macronutrients plus confidence for each output. We evaluated Plato on a large real-world dataset with 12,115 meal images and 2,102 unique items. Follow-up questions improved recognition of items (increasing F1 from 0.86 to 0.98), estimates of nutrients (decreasing mean absolute error for energy from 132 to 121 kcal), and mapping of items to food codes (decreasing distance from 3.32 to 1.99). Conversational meal logs can enable scalable yet low-burden dietary tracking that could advance nutritional epidemiology.",
-        "arxiv_id": "2612.05792",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI",
             "cs.CV"
         ],
-        "ARXIVID": "2612.05792",
-        "COMMENT": "Matches criterion 2 loosely: it is a conversational multimodal chatbot, but the abstract is about meal logging and nutrition analysis rather than a new VLLM/MLLM method.",
-        "RELEVANCE": 3,
-        "NOVELTY": 3,
+        "ARXIVID": "2612.06771",
+        "COMMENT": "Matches criterion 3 in a benchmark-building sense: it introduces a new RGB-Event roadside highway perception dataset and evaluation setup with novel lighting conditions.",
+        "RELEVANCE": 7,
+        "NOVELTY": 6,
         "TAGS": [
-            "Multimodal Chatbot",
+            "Benchmark & Dataset",
+            "Event Camera",
+            "Roadside Perception"
+        ]
+    },
+    "2612.07869": {
+        "authors": [
+            "Sameer Ambekar",
+            "Gexin Huang",
+            "Myeongkyun Kang",
+            "Beidi Zhao",
+            "Zu-hua Gao",
+            "Daniel M. Lang",
+            "Julia A. Schnabel",
+            "Xiaoxiao Li"
+        ],
+        "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+        "abstract": "arXiv:2612.07869v1 Announce Type: new  Abstract: Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering. We find that existing models often mislocalize relevant regions and retain substantial question-answering performance even without the image. Increasing decoder capacity offers limited improvement, suggesting that visual learning remains an important bottleneck. To address both failures, we propose PathoVERA, a perception-centered approach to learning and using visual evidence in pathology. First, we adapt the vision encoder with region-level supervised fine-tuning, so that its representations capture both the morphology and the location of the evidence a query refers to. Second, we introduce perception-based reinforcement learning with pathology-specific rewards that also shape how the model reasons about the evidence before answering. Finally, at inference, PathoVERA selects a consensus box across rotated and reflected views for grounding and reasons before answering for VQA, with no labels or parameter updates. Across public pathology grounding and question-answering benchmarks, PathoVERA improves grounding over baselines and shows greater performance gains from the presence of the image in our image-dependence comparisons. Extensive comparisons show that strengthening visual learning improves grounding more than increasing the decoder's capacity. The improvements also transfer to out-of-distribution datasets, supporting the value of learning visual evidence for generalizable pathology reasoning.",
+        "arxiv_id": "2612.07869",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.AI",
+            "cs.LG"
+        ],
+        "ARXIVID": "2612.07869",
+        "COMMENT": "Matches criterion 4 very closely: a vision-language model paper focused on learning visual evidence and grounding for pathology, with clear applications of vision foundation models.",
+        "RELEVANCE": 6,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Medical VLMs",
+            "Grounding & Evidence Localization",
+            "Pathology AI"
+        ]
+    },
+    "2612.07441": {
+        "authors": [
+            "Jongmok Kim",
+            "Junmo Koo",
+            "Haemoon Kim",
+            "Taehee Kim",
+            "Nojun Kwak"
+        ],
+        "title": "When the Crop View Becomes Privileged: Length-Routed Teachers for High-Resolution Visual Self-Distillation",
+        "abstract": "arXiv:2612.07441v1 Announce Type: new  Abstract: On-policy self-distillation (OPSD) trains a vision-language model (VLM) without rewards, by letting the same model score the student's rollouts token by token from a privileged view of the input. For high-resolution images, a crop of the queried region is a natural privileged view because it removes distracting surroundings, but we hypothesize that it also removes the spatial context some questions need. Consistent with this, we find that a crop teacher on every prompt raises accuracy on questions about one target but lowers it on HR-Bench's cross-instance questions. We therefore choose the teacher's view per prompt by the student's rollout length. Length routing sends the 35% of prompts per batch with the shortest mean rollout to the crop teacher and the rest to the full-image teacher, with no extra forward passes or labels beyond the existing boxes. On Qwen3.5-2B/4B/9B, it outperforms both full-image and crop-only training on the 8-benchmark average (+2.2 / +1.5 / +1.1 over full-image) as well as the public S2VOPD and Vision-OPD checkpoints. In training, long rollouts refer more often to regions outside the crop, and the crop teacher scores these references much lower than the full-image teacher does. Rollout length thus tells, at no extra cost, where the crop teacher can be trusted, and on 4B routing by it outperforms random selection and every other selection rule we tested.",
+        "arxiv_id": "2612.07441",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.07441",
+        "COMMENT": "Matches criterion 1: it proposes a new method for improving spatial handling in high-resolution vision-language models via length-routed teacher selection between crop and full-image views.",
+        "RELEVANCE": 5,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Vision-Language Models",
+            "Spatial Reasoning",
+            "Self-Distillation",
+            "High-Resolution Vision"
+        ]
+    },
+    "2612.06481": {
+        "authors": [
+            "Balaji Darur",
+            "Divy Kala",
+            "Amanmeet Garg",
+            "Makarand Tapaswi"
+        ],
+        "title": "TimelyAD: Audio Description Generation with Spoken-Time Awareness",
+        "abstract": "arXiv:2612.06481v1 Announce Type: new  Abstract: Audio descriptions (ADs) let blind and low vision audiences follow a film by narrating what is on screen in the pauses between dialogue. A good AD is not only accurate, but is also well placed. It is heard close to the moment it describes, and ends before the next dialogue line begins. Until recently, most methods assumed knowledge of when each AD is spoken and saw only a few seconds of video around it. Instead, professional describers decide when each description is spoken, and what is described with a sense of how long it takes to say. We present TimelyAD, a model that writes all the ADs of a few minute video in a single sequence while keeping the full video, its timestamped dialogue, and the earlier ADs in context. Thus, it jointly decides what to describe, when to speak, and how to say it in the available time. TimelyAD achieves time awareness by predicting special time budget tokens that estimate the time to next dialogue before every AD word. While other methods trade off talking over dialogue against speaking less, TimelyAD strikes the best balance between the two. The time constraint also improves AD content for both segment and video level evaluation and TimelyAD sets a new state of the art on CMD AD and REFRAMED, achieves the best zero shot results on MAD Eval, and is competitive with proprietary frontier models on MTG AD.",
+        "arxiv_id": "2612.06481",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.06481",
+        "COMMENT": "Matches criterion 4 very closely: a vision-language application for audio description generation with a strong temporal-awareness twist, but it is not primarily a new VLLM/MLLM architecture.",
+        "RELEVANCE": 5,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Video-Language Generation",
+            "Temporal Reasoning",
+            "Accessibility AI"
+        ]
+    },
+    "2612.07604": {
+        "authors": [
+            "Michelle Stegeman",
+            "Fr\\'ed\\'erique Meeuwsen",
+            "Enrico Munari",
+            "Giuseppe Bogina",
+            "Mieke van Bockstal",
+            "Esther H. Lips",
+            "Jeroen van der Laak",
+            "Francesco Ciompi"
+        ],
+        "title": "Language-driven quantification of tumor-infiltrating lymphocytes in breast cancer whole-slide images",
+        "abstract": "arXiv:2612.07604v1 Announce Type: new  Abstract: Vision-language models enable image analysis through natural language prompts. Here, we developed a framework that converts digital pathology image-text similarity from a pretrained vision-language model into a continuous biomarker score using a small annotated development dataset to select natural language prompts and similarity thresholds, without fine-tuning the model or training a downstream predictor. We evaluated the framework using tumor-infiltrating lymphocyte (TIL) quantification in breast cancer across 1,140 whole-slide images from triple-negative breast cancer (TNBC) and human epidermal growth factor receptor 2 (HER2)-positive breast cancer, including 82 images with pathologist-assigned visual TIL scores for framework configuration and 1,058 images from external cohorts for validation. Prompt-derived TIL scores showed performance within the range of three previously reported supervised TIL quantification methods and moderate to strong correlations with pathologist visual TIL scores (Spearman $\\rho$ = 0.70-0.75). Associations with pathological complete response after neoadjuvant therapy were cohort- and subtype-dependent, with associations observed in both TNBC and HER2-positive biopsy cohorts. In 569 TNBC surgical resections, median-dichotomized prompt-derived scores stratified groups with significantly different overall survival (log-rank p = 0.012). These findings demonstrate that pretrained vision-language representations can support quantitative TIL assessment and provide a framework that could be explored for other quantitative biomarkers.",
+        "arxiv_id": "2612.07604",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.AI"
+        ],
+        "ARXIVID": "2612.07604",
+        "COMMENT": "Matches criterion 2 only indirectly: it leverages a pretrained vision-language model for pathology scoring, but does not present a new VLLM/MLLM.",
+        "RELEVANCE": 4,
+        "NOVELTY": 5,
+        "TAGS": [
             "Medical AI",
-            "Food Understanding"
+            "Vision-Language Models",
+            "Biomarker Quantification"
+        ]
+    },
+    "2612.07138": {
+        "authors": [
+            "Zhehui Wu",
+            "Yong Chen",
+            "He Huang",
+            "Yu Sheng",
+            "Wei He",
+            "Naoto Yokoya"
+        ],
+        "title": "SHARP: A Self-Improving Hyperspectral Agent for Restoration and Planning",
+        "abstract": "arXiv:2612.07138v1 Announce Type: new  Abstract: Hyperspectral images (HSIs) often suffer from diverse composite degradations during acquisition, which challenge restoration methods with fixed capabilities. Cascaded task-specific models accumulate errors, while all-in-one models suffer from interference among degradations in shared parameters. In this work, we propose SHARP, a self-improving HSI restoration agent that grows by filling its measured capability gaps. By evaluating the spatial and spectral quality of its restoration tools, SHARP locates coverage gaps where its tools perform worst and decision gaps where it overlooks suitable tools. For coverage gaps, a coding agent constructs base tools, spatial-spectral coordinators that fuse tool outputs across locations and bands, and adapters that make tool chains compatible. SHARP records new tools once they pass staged admission. To use these tools under user requirements such as spectral fidelity and efficiency, we build a shared decision model that performs pre-execution planning and post-execution assessment without clean references. The model is retrained when selection regret reveals a decision gap. Experiments on natural and remote sensing HSIs show that SHARP outperforms state-of-the-art all-in-one models and restoration agents, while demonstrating generalization and real-world applicability. Code is available at https://github.com/ZhehuiWu/SHARP.",
+        "arxiv_id": "2612.07138",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.07138",
+        "COMMENT": "Only weakly related to criterion 3 in the broader embodied/agent sense: it proposes a self-improving restoration agent, but not for embodied spatial intelligence.",
+        "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Image Restoration",
+            "Agentic Planning",
+            "Hyperspectral Imaging"
+        ]
+    },
+    "2612.07147": {
+        "authors": [
+            "Linfeng Ye",
+            "Zhixiang Chi",
+            "Wenbo Yang",
+            "Wei Zhang",
+            "Guang Li",
+            "Zhao Li",
+            "Takahiro Ogawa",
+            "Miki Haseyama",
+            "Zhou Wang",
+            "En-Hui Yang",
+            "Konstantinos N. Plataniotis"
+        ],
+        "title": "RIM-Hash: Retrievable Information Maximization Based Multiresolution Hash Encoding for Efficient Signal Fitting",
+        "abstract": "arXiv:2612.07147v1 Announce Type: new  Abstract: Multiresolution hash encodings, popularized by Instant-NGP, provide fast and compact implicit neural representations. However, their layout is data-agnostic, level resolutions follow a fixed geometric schedule, and every spatial location accesses the hash tables identically. This uniform capacity allocation is mismatched to natural signals, whose information varies sharply across space and frequency. Consequently, it wastes capacity on low-information regions while inducing hash collisions in information-dense ones. To improve the efficiency of the multiresolution hash encoding, we recast its layout design as a Retrievable Information Maximization (RIM) problem. Specifically, for a given hash-table size, RIM selects the layout that maximizes the information that remains retrievable after hash collisions. The resulting encoder, RIM-Hash, routes low-information blocks to lightweight fallback features and concentrates hash capacity where information is both present and recoverable. Across benchmarks involving 2D images and 3D signed-distance fields, RIM-Hash consistently achieves a better parameter-fidelity trade-off than strong hash-grid baselines. On Tokyo, RIM-Hash achieves fidelity comparable to the prior state-of-the-art method using only 11.43% of its parameters, while on Girl it improves PSNR by 12.43 dB at a comparable parameter scale.",
+        "arxiv_id": "2612.07147",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.GR",
+            "cs.LG"
+        ],
+        "ARXIVID": "2612.07147",
+        "COMMENT": "Matches criterion 4 loosely: it improves a neural signal representation / encoding method with clear vision applications, but it is not a vision foundation model paper.",
+        "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Neural Representation",
+            "Hash Encoding",
+            "Efficient Image Fitting"
+        ]
+    },
+    "2612.07359": {
+        "authors": [
+            "Tianrui Wang",
+            "Pei Ke",
+            "Ziyi Wang",
+            "Kerui Tao",
+            "Bing Su",
+            "Haipeng Li",
+            "Bing Zeng"
+        ],
+        "title": "CABLE: Calibrating Cascaded Binary Verification for Zero-Shot Image Classification",
+        "abstract": "arXiv:2612.07359v1 Announce Type: new  Abstract: Zero-shot image classification aims to recognize the category label of images without task-specific labeled data. Most of the existing methods directly select the correct category from a large label space, which remains challenging particularly when candidate categories are semantically similar. Even strong vision-language models (VLMs) are prone to inter-class confusion. While some recent methods tend to decompose multi-category classification into per-candidate binary verification, the YES/NO logits elicited by independent queries do not share a common probability space across categories, hindering reliable score aggregation and final classification. To address this challenge, we introduce CABLE, a simple yet effective framework that utilizes calibrated cascaded binary verification without additional model training. This framework first adopts CLIP to narrow the candidate categories, and then queries a VLM to verify each candidate in a cascaded manner, yielding YES and NO probabilities for every category-specific binary decision. Then, CABLE fits category-wise calibration curves to the cascade outputs and adjusts verification probabilities relative to category-specific baselines, thereby aligning scores across binary classification tasks. The calibrated scores are subsequently fused with CLIP matching probabilities to determine the final classification result. Experiments across multiple datasets demonstrate that CABLE achieves higher mean classification accuracy than the compared zero-shot methods and generalizes across visual domains and model combinations.",
+        "arxiv_id": "2612.07359",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.07359",
+        "COMMENT": "Weak match to criterion 2 only in the sense that it uses a VLM for zero-shot classification, but it is not introducing a new VLLM/MLLM.",
+        "RELEVANCE": 4,
+        "NOVELTY": 4,
+        "TAGS": [
+            "Vision-Language Models",
+            "Zero-Shot Classification",
+            "Calibration"
+        ]
+    },
+    "2612.06945": {
+        "authors": [
+            "Jasper Burns",
+            "Batu El",
+            "Mete Erdogan",
+            "Fan Nie",
+            "Mykel J. Kochenderfer",
+            "James Zou",
+            "Aneesh Pappu"
+        ],
+        "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+        "abstract": "arXiv:2612.06945v1 Announce Type: new  Abstract: AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them. Across 3,509 conversations and 14 models, we first show that different models make different privacy-utility tradeoffs: when users state no privacy preference, some find fewer than half of the opportunities, while others irrelevantly disclose up to 21% of the facts they hold. Surprisingly, newer model releases do not meaningfully improve these tradeoffs, whereas larger models within the same generation do. Second, models are much more responsive to prompts steering them toward privacy than toward utility: the median model cuts 75% of its irrelevant disclosure when its user prefers privacy, but finds only 22% of the opportunities it missed when its user prefers utility. Which models are Pareto-optimal depends on the user's privacy preference: Muse Spark 1.3 is Pareto-optimal under a preference for privacy but not for utility, and GPT-6 Luna the reverse. Finally, multi-agent privacy is relational: in all models tested, an agent discloses more irrelevant facts when its partner's user prefers utility, even if its own user prefers privacy. Our results suggest that privacy-utility tradeoffs will depend less on newer model releases than on the model providers and model sizes that people choose, the privacy preferences they give their agents, and the privacy behavior of the agents they meet.",
+        "arxiv_id": "2612.06945",
+        "primary_category": "cs.AI",
+        "categories": [
+            "cs.AI",
+            "cs.MA"
+        ],
+        "ARXIVID": "2612.06945",
+        "COMMENT": "Matches criterion 3 only loosely: it is a benchmark for multi-agent privacy/utility tradeoffs, but not an embodied AI or simulator-related benchmark.",
+        "RELEVANCE": 3,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Multi-Agent Benchmark",
+            "Privacy-Utility Tradeoff",
+            "LLM Agents"
         ]
     }
 }
