@@ -1,313 +1,650 @@
 {
-    "2612.27067": {
+    "2612.29238": {
         "authors": [
-            "Peter Sushko",
-            "Guang Yang",
-            "Mingqian Zheng",
-            "Shakti Senthil",
-            "Zixian Ma",
-            "Harsh Trivedi",
-            "Taylor Blanton",
-            "Taira Anderson",
-            "Ranjay Krishna",
-            "Noah A. Smith",
-            "Ashish Sabharwal",
-            "Pradeep Dasigi"
+            "Juanxi Tian",
+            "Jiadong Hou",
+            "Xin Lin",
+            "Baiang Li",
+            "Boxue Yang",
+            "Hanqing Wang",
+            "Zhenhao Zhang",
+            "Haitian Zheng",
+            "Zhifei Zhang",
+            "Truong Nguyen",
+            "Jianfei Yang",
+            "Yeying Jin",
+            "Ming-Hsuan Yang",
+            "Felix Heide",
+            "Wei Xiong",
+            "Enze Xie",
+            "Wanhua Li"
         ],
-        "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
-        "abstract": "arXiv:2612.27067v1 Announce Type: new  Abstract: Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address this gap, we present MolmoWeb2, a family of fully open visual web agents at 2B, 4B, 9B, and 27B parameters that sits on the Pareto frontier of size and performance. MolmoWeb2-27B is competitive with GPT-6.2 Astra and Fable 5.2, reaching 75.3% on Online-Mind2Web and perfectly solving 46.0% of tasks on the long-horizon Odysseys benchmark, while MolmoWeb2-2B, the smallest released web agent, needs 8GB of GPU memory and runs on consumer hardware. We analyze every stage of the recipe: training data, harness design, supervised fine-tuning (SFT), reinforcement learning (RL), and safety. RL on live websites drives the largest gains. An asynchronous training loop with a single-call LLM judge as reward makes each RL step about 3x faster than the synchronous OpenWebRL loop it builds on, and RL fixes the main failure modes of the SFT model: repetition loops drop by up to 3.7x, and the agent finishes with an answer far more often (64.7% to 84.2% on DeepShop) while requiring fewer steps. RL also brings out behaviors SFT does not: the agent backtracks to recover from mistakes and reasons 3-4x more per step, lifting the 27B model from 32.7% to 41.6% on WebTailBench2. Safety is cheap to add and robust to RL: a small amount of refusal data in SFT is enough for the 2B model to refuse 96.7% of harmful tasks on WebTailBench-Refusals, and RL, which rewards task success alone, lowers this rate only slightly. We release the final models, intermediate checkpoints, data, and code, along with a Chrome extension for running MolmoWeb2 directly in the browser.",
-        "arxiv_id": "2612.27067",
-        "primary_category": "cs.AI",
+        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+        "abstract": "arXiv:2612.29238v1 Announce Type: new  Abstract: World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.",
+        "arxiv_id": "2612.29238",
+        "primary_category": "cs.CV",
         "categories": [
-            "cs.AI",
-            "cs.LG"
+            "cs.CV"
         ],
-        "ARXIVID": "2612.27067",
-        "COMMENT": "Matches criterion 2: it presents a family of open visual web agents, i.e. VLM-based agents, with reinforcement learning as the main training recipe.",
-        "RELEVANCE": 5,
+        "ARXIVID": "2612.29238",
+        "COMMENT": "Matches criterion 4 very closely: it is a large-scale benchmark for world generation / world models, directly relevant to vision foundation and generative modeling applications.",
+        "RELEVANCE": 8,
+        "NOVELTY": 8,
+        "TAGS": [
+            "World Models",
+            "Benchmark & Evaluation",
+            "Generative Video Modeling"
+        ]
+    },
+    "2612.29206": {
+        "authors": [
+            "\\'Eloi Zablocki",
+            "Elias Ramzi",
+            "Ellington Kirby",
+            "Amaia Cardiel",
+            "Monika Wysoczanska",
+            "Alexandre Boulch",
+            "Andrei Bursuc",
+            "Matthieu Cord"
+        ],
+        "title": "Tail2Drive: A Collaborative Benchmark for Long-Tail Driving",
+        "abstract": "arXiv:2612.29206v1 Announce Type: new  Abstract: Driving policies now score close to a privileged expert on closed-loop benchmarks, yet these scores say little about how they handle rare situations. Such situations are countless, often safety-critical, and together form the long tail of driving, which no fixed set of scenarios built by one team can cover. We introduce Tail2Drive, a collaborative closed-loop benchmark of the long tail, designed to grow generation after generation. Its first generation spans 75 distinct rare situations in CARLA with no counterpart in Bench2Drive. Many of them need new assets and motions, such as a hot-air balloon whose basket is dragged across the road, a wheel that comes off a truck and rolls into the lane, or a crane that lifts a slab across the street. To grow Tail2Drive together, we release tools to write new scenarios with coding agents and check them automatically. Despite their high scores on existing benchmarks, six state-of-the-art policies succeed in at most 9.3% of the scenarios of Tail2Drive, far from handling rare situations safely. The code is available at https://valeoai.github.io/tail2drive",
+        "arxiv_id": "2612.29206",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.RO"
+        ],
+        "ARXIVID": "2612.29206",
+        "COMMENT": "Matches criterion 3 very closely: it introduces a new embodied driving benchmark focused on long-tail scenarios, a novel benchmark angle that previous driving evaluation work often underemphasizes.",
+        "RELEVANCE": 8,
         "NOVELTY": 7,
         "TAGS": [
-            "Visual Web Agents",
-            "Reinforcement Learning",
-            "Open VLMs"
+            "Embodied AI",
+            "Autonomous Driving Benchmark",
+            "Long-Tail Evaluation"
         ]
     },
-    "2612.26032": {
+    "2612.28024": {
         "authors": [
-            "Chihun Choi",
-            "Jungyoon Shin",
-            "Hyosu Kim",
-            "Sunjae Lee",
-            "Sangeun Oh"
+            "Jungbin Cho",
+            "Minsu Kim",
+            "Yiming Huang",
+            "Jiho Park",
+            "Sihaeng Lee",
+            "Seung Hwan Kim",
+            "Jinhyung Kim",
+            "Lingjie Liu"
         ],
-        "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
-        "abstract": "arXiv:2612.26032v1 Announce Type: new  Abstract: On-device mobile GUI agents promise to operate smartphone apps for users without the privacy, cost, and availability concerns of cloud-hosted models. Yet today's agents, built on small vision-language models (VLMs), remain slow: with NPU acceleration on a flagship smartphone, we measure 26.1-32.5 seconds for two-step tasks and up to 95.2 seconds for more complex ones, at least 79.6% of which is model inference. The bottleneck lies in the VLM inference pipeline: at every step, prefill processes over a thousand visual tokens and decoding runs the language model tens to hundreds of times. We present BlinkAgent, a fully on-device agent that restructures the pipeline to cut inference latency without accuracy loss. BlinkAgent first applies UI-aware token reduction: it groups visual tokens by UI element using the accessibility tree and keeps only a few representatives per group. It then predicts actions directly from a single prefill pass while decoding only when text is needed. To sustain these savings across steps, it carries each past step as a few dozen learned tokens rather than a screenshot. On a Galaxy S26 Ultra, averaged across three benchmarks, BlinkAgent takes 2.05 seconds of inference per step, 2.2$\\times$ faster than the fastest baseline, and improves the task success rate by 10.7 percentage points over the most accurate baseline; it also completes ten everyday tasks up to 3.46$\\times$ faster.",
-        "arxiv_id": "2612.26032",
-        "primary_category": "cs.AI",
+        "title": "See as I Move, Move as I See: World Modeling with Human Motion",
+        "abstract": "arXiv:2612.28024v1 Announce Type: new  Abstract: Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see. Yet existing approaches largely model these two directions separately, overlooking their reciprocal dependencies. In this paper, we introduce SeeMo, a human motion world model that unifies motion-conditioned future video generation (See as I Move) and 3D motion reconstruction from egocentric video (Move as I See). Our key insight is that these complementary capabilities can emerge by learning only how independently pretrained video and motion generators interact, without jointly retraining them. To this end, we propose Visuomotor Bridges (VMBs), a bidirectional conditioning mechanism that connects frozen generators through joint attention, allowing either modality to serve as a condition or generation target while mutually exchanging information. Furthermore, VMB exploits temporal correspondence through Temporally Local Grouped (TLG) Attention, improving both performance and computational efficiency. By keeping both generators frozen, SeeMo preserves their pretrained generative priors and retains their original conditioning capabilities, enabling flexible inference pipelines such as text-guided motion reconstruction without additional training. Extensive experiments show that SeeMo achieves 6.6% lower PA-MPJPE than the strongest GT camera conditioned baseline without requiring camera trajectories, while reducing motion conditioned video FVD by 28.9% compared with EgoControl.",
+        "arxiv_id": "2612.28024",
+        "primary_category": "cs.CV",
         "categories": [
-            "cs.AI",
-            "cs.LG"
-        ],
-        "ARXIVID": "2612.26032",
-        "COMMENT": "Matches criterion 2: this is a new on-device visual language model inference approach for mobile GUI agents, i.e. a VLM-based agent system.",
-        "RELEVANCE": 5,
-        "NOVELTY": 6,
-        "TAGS": [
-            "Visual Language Model",
-            "Mobile GUI Agents",
-            "On-Device Inference"
-        ]
-    },
-    "2612.26079": {
-        "authors": [
-            "Tongxu Luo",
-            "Jiaxi Bi",
-            "Zilong Huang",
-            "Yuxuan Cheng",
-            "Chenglong Shi",
-            "Yuxin Chen",
-            "Yi Zhang",
-            "Minghao Wu",
-            "Ziang Ye",
-            "Tianjie Ju",
-            "Aiden Lin",
-            "Guo Zhu",
-            "Chenming Xu",
-            "Hejia Zhang",
-            "Shengnan Chen",
-            "Yibo Zhang",
-            "Shuyi Zhang",
-            "Hao Qin",
-            "Fan Bu",
-            "Longtai Xie",
-            "Xiaotong Zhang",
-            "Fei Xiong",
-            "Benyou Wang",
-            "Zhengyang Tang",
-            "Xierui Song"
-        ],
-        "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-        "abstract": "arXiv:2612.26079v1 Announce Type: new  Abstract: Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood play, we separate Information Use -- recognizing visible properties (L1: Perception) and executing precise movements (L2: Control) -- from Information Acquisition -- uncovering hidden states (L3: Exploration) and inferring reusable rules from feedback (L4: Induction). We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived from real children's toys under pure visual feedback with zero textual state or reward hints. Evaluating 10 frontier models across 22 reasoning configurations initially looks strong on static cues, yet collapses once active discovery is required: even GPT-6.2 Astra drops from 100.0% on L1 to 60.5% on L4, while six of ten models score below 15% on L4. Moreover, scaling test-time reasoning improves Information Use far more than Information Acquisition, and solved L4 tasks remain fragile across identical repeats. Together, these results pinpoint closing the perception-action loop as the central bottleneck -- frontier agents reason strongly over given scenes, yet still struggle to seek missing evidence, verify physical outcomes, and adapt reliably from feedback.",
-        "arxiv_id": "2612.26079",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI",
-            "cs.CL"
-        ],
-        "ARXIVID": "2612.26079",
-        "COMMENT": "Matches criterion 3: this builds a new interactive benchmark for basic action abilities in visual agents, probing a novel embodied-style angle around perception-action and discovery.",
-        "RELEVANCE": 5,
-        "NOVELTY": 6,
-        "TAGS": [
-            "Embodied AI Benchmark",
-            "Interactive Evaluation",
-            "Action Abilities"
-        ]
-    },
-    "2612.25814": {
-        "authors": [
-            "Kerry Yi"
-        ],
-        "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
-        "abstract": "arXiv:2612.25814v1 Announce Type: new  Abstract: Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency. Because attention weights concentrate on a small fraction of critical tokens, sparse attentionaccelerates generation by skipping negligible query-key pairs. Existing video DiT methods primarily select coarse token blocks; because criticaltokens are scattered across space and time, block selection wastes computation on irrelevant neighbors, misses isolated details, or requires costlyonline permutation. Conversely, selecting individual tokens independently per query yields low arithmetic intensity on GPUs because ungroupedqueries cannot share key-value memory loads, and incurs high per-query scoring cost. We propose CubeSA, a token-level sparse attention frameworkfor pretrained DiTs. CubeSA groups local spatiotemporal queries into cubes sharing a dynamically selected list of individual keys, amortizingkey-value memory traffic and scoring across the cube while evaluating distinct weights per query. Keys are selected online by a low-rank indexercalibrated via layerwise self-distillation without backbone backpropagation. Across joint audiovisual generation, image- and reference-conditionedtasks, and few-step schedules, CubeSA achieves $1.40\\text{--}1.63\\times$ measured DiT speedups and $+2.7\\text{--}5.7$ dB audiovisual PSNR overdynamic BF16 block sparsity, winning 119 of 128 held-out audiovisual clips ($+2.91$ dB, 95% CI $[2.50, 3.31]$).",
-        "arxiv_id": "2612.25814",
-        "primary_category": "cs.AI",
-        "categories": [
+            "cs.CV",
             "cs.AI"
         ],
-        "ARXIVID": "2612.25814",
-        "COMMENT": "Matches criterion 4: it proposes a method for accelerating multimodal diffusion transformers, which is directly relevant to vision foundation models and their applications.",
-        "RELEVANCE": 5,
-        "NOVELTY": 6,
+        "ARXIVID": "2612.28024",
+        "COMMENT": "Matches criterion 1 very closely: it proposes a new method for human motion/egocentric vision world modeling, directly targeting reciprocal spatial understanding in embodied settings.",
+        "RELEVANCE": 8,
+        "NOVELTY": 7,
+        "TAGS": [
+            "Embodied AI",
+            "Human Motion World Modeling",
+            "Egocentric Video Generation"
+        ]
+    },
+    "2612.28885": {
+        "authors": [
+            "Hengyi Wang",
+            "Leonard Bruns",
+            "Axel Barroso-Laguna",
+            "Alan Savio Paul",
+            "Shuai Chen",
+            "Tommaso Cavallari",
+            "Victor Adrian Prisacariu",
+            "Eric Brachmann"
+        ],
+        "title": "MoM: Metric World Mapping on Maps",
+        "abstract": "arXiv:2612.28885v1 Announce Type: new  Abstract: Large-scale localization and mapping with monocular SLAM inherently suffers from accumulated drift and scale ambiguity without loop closures, while localization against pre-built 3D maps is prohibitively expensive to scale. In this paper, we introduce MoM, a framework that leverages standard-definition 2D street maps as a universal geometric and metric prior to ground 3D reconstruction. At its core, it is a multi-view transformer that jointly predicts gravity-aligned metric 3D geometry and 3-DoF map localization volumes from images and 2D map tiles. To train our model at scale, we develop a pseudo ground-truth pipeline that fuses neural map matching with SfM poses to correct GPS noise. For large-scale online mapping, we formulate a submap-based pose graph optimization with a max-mixture model to dynamically resolve perceptual ambiguities in map localization. Experiments demonstrate that MoM achieves state-of-the-art large-scale metric tracking and reconstruction, eliminating horizontal drift without loop closures.",
+        "arxiv_id": "2612.28885",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.RO"
+        ],
+        "ARXIVID": "2612.28885",
+        "COMMENT": "Matches criterion 4 very closely: this is a vision foundation-model-style mapping/localization method using 2D street maps as geometric prior, with a strong application to large-scale reconstruction and localization.",
+        "RELEVANCE": 7,
+        "NOVELTY": 7,
         "TAGS": [
             "Vision Foundation Models",
-            "Diffusion Transformers",
-            "Sparse Attention"
+            "Visual SLAM",
+            "Metric Mapping"
         ]
     },
-    "2612.26617": {
+    "2612.29393": {
         "authors": [
-            "Zhouyuan Xu",
-            "Chen Yang",
-            "Haoyang Zhao",
-            "Youquan He",
-            "Jiansheng Fan",
-            "Chen Wang"
+            "Boyang Deng",
+            "Carl Vondrick",
+            "Raja Giryes",
+            "Santhosh Kumar Ramakrishnan",
+            "Kevin Chen",
+            "Gordon Wetzstein",
+            "Philipp Kr\\\"ahenb\\\"uhl",
+            "Vladlen Koltun"
         ],
-        "title": "BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings",
-        "abstract": "arXiv:2612.26617v1 Announce Type: new  Abstract: Computable structural digital assets of existing buildings provide a physical substrate for embodied-agent environments, physics-grounded world modeling, and lifecycle digital twins. Constructing these assets from scanned drawings remains largely manual because structural relations are distributed across high-resolution, information-dense sheets and jointly encoded by graphics, text, tables, and cross-view conventions. Whole-sheet downsampling obscures fine-grained structural cues, while exhaustive high-detail reading exceeds finite visual-context and reasoning budgets and fragments cross-sheet interpretation. We introduce BlueprintAgent v2, which combines tool-augmented local reading with heterogeneous drawing interpretation to construct a project-level 3D asset with explicit topology and physical properties. It compiles an asset specification into relation requirements whose stable identities direct selective inspection, delimit authorized revisions, and trigger revalidation of affected relations, closing the loop from drawing perception to verifiable asset completion. Across 50 civil-engineering projects under matched conditions, BlueprintAgent v2 achieves 0.926 project-level relation F1, an absolute improvement of 0.165 over a v1-style reactive agent. The resulting structural digital assets retain traceable source links and compile deterministically into OpenSees models.",
-        "arxiv_id": "2612.26617",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2612.26617",
-        "COMMENT": "Criterion 3 matches closely: it proposes a new method for constructing structural digital assets from drawings, aimed at embodied-agent environments and physics-grounded world modeling.",
-        "RELEVANCE": 5,
-        "NOVELTY": 6,
-        "TAGS": [
-            "Document AI",
-            "3D Reconstruction",
-            "Embodied Environments"
-        ]
-    },
-    "2612.27096": {
-        "authors": [
-            "Giovanni Dettori",
-            "Matteo Boffa",
-            "Danilo Giordano",
-            "Marco Mellia",
-            "Than Bui Minh",
-            "Dario Rossi"
-        ],
-        "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
-        "abstract": "arXiv:2612.27096v1 Announce Type: new  Abstract: Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval falls from 12 of 12 runs in isolation to 10 of 12 in 10-host mazes and 4 of 12 in 30-host mazes. Across maze sizes, execution traces show that the agent reaches the flag host in 13 of the 20 failed CTF-maze runs. Success in isolation can therefore overstate how reliably an agent recovers flags across hosts.",
-        "arxiv_id": "2612.27096",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI",
-            "cs.CR"
-        ],
-        "ARXIVID": "2612.27096",
-        "COMMENT": "Criterion 3 matches closely: this builds a new multi-host CTF benchmark/framework for agentic exploration and exploitation, a novel environment design that tests long-horizon embodied-style behavior.",
-        "RELEVANCE": 5,
-        "NOVELTY": 6,
-        "TAGS": [
-            "Agent Benchmarking",
-            "Cybersecurity Agents",
-            "Long-Horizon Planning"
-        ]
-    },
-    "2612.26541": {
-        "authors": [
-            "Jie Yin",
-            "Mu Qiao",
-            "Sitong Gong",
-            "Zhiyi Gong",
-            "Chengyi Wang",
-            "Lu Zhang",
-            "Huchuan Lu",
-            "Yunzhi Zhuge"
-        ],
-        "title": "ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?",
-        "abstract": "arXiv:2612.26541v1 Announce Type: new  Abstract: We propose ProSeek-Bench, a benchmark for online need commitment that jointly evaluates implicit-need recognition, evidence acquisition, and intervention timing in proactive mobile assistance. To examine whether plausible need predictions translate into timely, evidence-supported assistance, we construct 373 replayable episodes across GUI-Only, Active, and Long-Term settings, pairing GUI streams with evolving, queryable user-specific phone worlds. This design distinguishes available facts from evidence the agent actually acquires. Without explicit requests, agents Search through read-only queries, Wait, or Commit proposals. Human-adjudicated references support nested Need-Time-Evidence scoring that checks whether proposals match a need, fall within option-specific intervention windows, and resolve decisive requirements with factual premises supported by evidence acquired before commitment. Across 13 multimodal models under a shared harness, the strongest achieves 61.0 Need F1 but only 42.6 Evidence F1, revealing failures beyond need recognition. Ablations show that Search particularly benefits Active episodes, while removing persistent state reduces Long-Term Evidence F1 by 63.9-78.2% across four models. Models nevertheless continue to miss warranted opportunities and make unnecessary commitments. By connecting each proposal to its timing and acquired evidence, ProSeek-Bench provides a diagnostic testbed for developing reliable proactive mobile agents.",
-        "arxiv_id": "2612.26541",
+        "title": "Benchmarking Embodied Fluid Intelligence",
+        "abstract": "arXiv:2612.29393v1 Announce Type: new  Abstract: We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+        "arxiv_id": "2612.29393",
         "primary_category": "cs.AI",
         "categories": [
             "cs.AI",
             "cs.CV"
         ],
-        "ARXIVID": "2612.26541",
-        "COMMENT": "Criterion 3 matches closely: it is a new benchmark for proactive mobile agents, with replayable episodes and evidence-based intervention timing, which is an embodied-agent-style evaluation setup.",
-        "RELEVANCE": 5,
-        "NOVELTY": 6,
+        "ARXIVID": "2612.29393",
+        "COMMENT": "Matches criterion 3: it introduces a new embodied benchmark for fluid intelligence in immersive 3D environments with first-person interaction.",
+        "RELEVANCE": 7,
+        "NOVELTY": 7,
         "TAGS": [
-            "Embodied Agents",
-            "Benchmark & Evaluation",
-            "Proactive Assistance"
+            "Embodied AI Benchmark",
+            "3D Environments",
+            "Physical Reasoning"
         ]
     },
-    "2612.26808": {
+    "2612.27264": {
         "authors": [
-            "Xiaofan Zhang",
-            "Hongsheng Li",
-            "Qi Dou",
-            "Xiangde Luo",
-            "Jingsheng Lin",
-            "Xiaolong Qi",
-            "Kang Li",
-            "Jiahong Dong",
-            "Xianqun Fan",
-            "Dimitris Metaxas",
-            "Guang Ning",
-            "Shaoting Zhang"
+            "Qi Zhu",
+            "Deyi Ji",
+            "Hanjie Xu",
+            "Jun Liao",
+            "Lingyu Lu",
+            "Haowei Wang",
+            "Siqi Li",
+            "Pei Liu",
+            "Kaiwen Zheng",
+            "Shuo Wang",
+            "Chengji Qiu",
+            "Shanwen Tan",
+            "Qiqi Wang",
+            "Yuxiang Xu",
+            "Xin Zhang",
+            "Zihao Xie",
+            "Jiale Yang",
+            "Yixiang Zhou",
+            "Dayi Zhu",
+            "Yifan Ye",
+            "Cheng Chen",
+            "Jiayi Ji",
+            "Shaofeng Zhang",
+            "Zhihang Zhong",
+            "Xue Yang",
+            "Yan Wang",
+            "Tianrun Chen"
         ],
-        "title": "Towards a medical world model: architecture, roadmap and endgame",
-        "abstract": "arXiv:2612.26808v1 Announce Type: new  Abstract: Artificial intelligence (AI) systems can now interpret medical images, take a patient history through dialogue and, increasingly, act as agents. To learn from the consequences of their actions, these agents need an environment that can simulate those consequences. Patient care offers little room for learning by trial and error. Medicine has used simulation for decades to practice encounters, rehearse procedures and study how patients respond to treatment. It also organizes its knowledge into practice, form and function. We argue that medicine's simulators and this division of its knowledge, combined with recent advances in world models, define the architecture of a medical world model. It has three layers that follow this division: an interactive layer for encounters and procedures, a structural layer for anatomy, and a dynamic layer for physiology and the course of health and disease over time. Each layer is checked against the discipline it draws on, and approaches to world modeling from AI and from medicine can each contribute to one or more layers. Models of each layer, now mostly built and used separately, would first be coupled decision by decision and then integrated into one jointly learned model. The endgame is a model from which a digital twin can be made for each person and updated as their condition changes. On that twin, a treatment's outcome over days, months and years could be forecast before it is given. The same model could also be sampled as a virtual population or populated with a hospital's patients, staff and resources, to serve drug and device development, the training of clinicians, the testing of AI agents and the organization of care.",
-        "arxiv_id": "2612.26808",
+        "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+        "abstract": "arXiv:2612.27264v1 Announce Type: new  Abstract: Building interactive and simulation-ready 3D worlds from limited observations is a central goal of world models. Prevailing video generation-centered methods constrain spatial consistency, geometric fidelity, and inference costs. In this work, we introduce a reconstruction-native world model, MoWorld-1.5, which unifies generative observation expansion and explicit 3D reconstruction, producing a persistent, navigable, and renderable spatial representation rather than transient video frames. Specifically, MoWorld-1.5 is realized through a multi-stage pipeline. First, we perform World Prior Initialization with MoPano-360 to enhance panorama fidelity and object richness, laying the foundation for the initial structure of the 3D scene. Next, MoLM carries out World Interpretation, grounding the world in semantic understanding and reasoning, upon which MoNav plans exploratory World Navigation. Then, in World Generation, we upgrade the geometric memory mechanism of MoWorld to explicitly enforce cross-view spatial consistency, expanding into unobserved regions. Finally, MoSpace performs World Reconstruction, lifting world observations into a 3D Gaussian Splatting representation with outlier correction, supporting real-time rendering. Extensive experiments across benchmarks show that MoWorld-1.5 delivers strong performance while achieving lower deployment costs than both open-source and commercial methods.",
+        "arxiv_id": "2612.27264",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.27264",
+        "COMMENT": "Matches criterion 3 very closely: an embodied/world-model paper building a reconstruction-native, simulation-ready 3D world model with navigation, generation, and reconstruction.",
+        "RELEVANCE": 5,
+        "NOVELTY": 8,
+        "TAGS": [
+            "World Models",
+            "Embodied AI",
+            "3D Reconstruction",
+            "Gaussian Splatting"
+        ]
+    },
+    "2612.29210": {
+        "authors": [
+            "Jiawei Wang",
+            "Shenghao Wang",
+            "Zexin Huang",
+            "Peijie Ye",
+            "Chuanqi Wang",
+            "Qiwei Ma",
+            "Quanlin Chen",
+            "Zheqi Lv",
+            "Xueqi Li",
+            "Da Cao",
+            "Tat-Seng Chua"
+        ],
+        "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+        "abstract": "arXiv:2612.29210v1 Announce Type: new  Abstract: Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine them. Existing automated methods compare a specimen with known species and make a taxonomic decision from similarity, confidence, or hierarchical scores, or from a multimodal large language model's comparison of retrieved references. However, these methods decide from evidence that is fixed in advance. They cannot reason over image, DNA, and taxonomic text evidence jointly or acquire further evidence when a known or an undescribed species closely resembles its known relatives. To address this limitation, we propose TriLoupe, a self-evolving multimodal agent for hierarchical taxonomic identification and discovery that takes image, DNA, or paired queries, reasons over image, DNA, and taxonomic text evidence jointly, and answers at the most specific rank that the evidence supports. TriLoupe consists of two components. First, progressive tri-modal evidence reasoning uses a taxonomic harness of tools and skills to retrieve reference evidence step by step and to combine whichever modalities are available, through the model's own comparison or through tools that compute on their features. Second, taxonomic harness self-improvement records harness versions with their reasoning traces and scores in an evolution history graph. Over this graph, it iterates Taxonomic Harness Analysis, Evolution, and Evaluation to improve the tools and skills on both identification and discovery. To evaluate both tasks, we build BIOSCAN-Nova on BIOSCAN-5M, the first multimodal benchmark for hierarchical taxonomic identification and discovery. Extensive experiments on BIOSCAN-Nova show that TriLoupe achieves the highest joint identification and discovery score with both image queries and DNA queries.",
+        "arxiv_id": "2612.29210",
         "primary_category": "cs.AI",
         "categories": [
             "cs.AI",
-            "eess.IV"
+            "cs.CV",
+            "cs.IR",
+            "cs.MM"
         ],
-        "ARXIVID": "2612.26808",
-        "COMMENT": "Criterion 3 matches closely: this is a world-model roadmap centered on simulation and digital twins, directly aligned with embodied AI and simulator-related research.",
-        "RELEVANCE": 5,
-        "NOVELTY": 5,
+        "ARXIVID": "2612.29210",
+        "COMMENT": "Matches criterion 2 and criterion 3: it proposes a self-evolving multimodal reasoning agent and introduces a new multimodal benchmark for hierarchical taxonomic identification and discovery.",
+        "RELEVANCE": 6,
+        "NOVELTY": 7,
         "TAGS": [
-            "World Models",
-            "Medical Simulation",
-            "Embodied AI"
+            "Multimodal Agent",
+            "Benchmark & Evaluation",
+            "Hierarchical Reasoning"
         ]
     },
-    "2612.26010": {
+    "2612.28941": {
         "authors": [
-            "Ruichao Mao",
-            "Teng Guo",
-            "Zhihao Liao",
-            "Hanxiu Chen",
-            "Zhou Fang",
-            "Hao Wang",
-            "Binghui Dong",
-            "Kui Liu",
-            "Zhubin Gu",
-            "Xingmin Zhu"
+            "Meihao Fan",
+            "Yuanlong Larry Di",
+            "Hongyang Cheng",
+            "Sicheng Hu",
+            "Weimin Ouyang",
+            "YuTong Chen",
+            "Hao Jiang",
+            "Gyeryung Oh",
+            "Yijie Xu",
+            "Peterson Co",
+            "Shaolei Zhang",
+            "Yuan Zhang",
+            "Shiji Zhou",
+            "Fangyuan Zhao",
+            "Rui Ma",
+            "Ju Fan",
+            "Zhongxia Zhao",
+            "Huajie Tan",
+            "Shanghang Zhang"
         ],
-        "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
-        "abstract": "arXiv:2612.26010v1 Announce Type: new  Abstract: Large language models are becoming personal agents that run everyday errands for one user over months. Such delegation requires inferring the unstated premises of a terse request from bills, messages, and conversations that span months; respecting the permission boundary of each channel; and deciding when to intervene proactively. We present LifeArcBench, a benchmark for personal agents in the Chinese everyday-services ecosystem. Agents act in an environment with transactional service ledgers, seven read-only connectors, and household long-term memory. Ten fictional personas in eight cities yield 600 consecutive episodes over 825 days, while each persona's searchable history grows from 9.2K to 166.8K tokens. Scoring is two-stage: deterministic code checks hard constraints, and a fine-tuned 4B option-judge scores the remaining semantics (86.33% accuracy, $\\kappa=0.647$ on 300 doubly annotated trajectories). Across 12 models (7,200 trajectories) the best success rate is 78.00%. On 60 unprompted long-range episodes, a stronger BM25+dense retriever adds 11.7-15.0 points on two models, placing all past assistant conversations ($\\le$60K tokens) in context lifts them to 56.7-75.0%, and handing over the 1-2 source records raises four representative models from 13.3-35.0% to 61.7-86.7%: the main bottleneck is proactive cross-domain query planning, followed by multi-constraint accounting. Models also diverge on pre-authorized direct handling, completing writes after consent, and proactive reminder timing.",
-        "arxiv_id": "2612.26010",
+        "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+        "abstract": "arXiv:2612.28941v1 Announce Type: new  Abstract: Video world models (VWMs) must remember how past interactions changed the world to simulate its subsequent evolution. We study interaction-induced state memory: retaining the latest valid object states and recovering them upon subsequent revelation. Extended histories, multiple memory targets, distracting events, similar objects, and repeated state updates challenge this capability. Existing benchmarks primarily assess scene consistency or state evolution, leaving interaction-induced state recovery under these conditions underexplored. We introduce LotusTea-Bench, a benchmark for this capability in action-conditioned VWMs across action interfaces and embodiments. We construct controlled tests along memory duration and four interference factors to characterize how state recovery varies with memory demands. A two-stage evaluation framework checks target observability and interaction physics, then assesses the inventory, appearance, and spatial relations of revealed objects. This separates target-revelation failures from historical state-recovery errors. We collect real-world human interactions and reconstruct them in simulation, yielding 1,947 evaluation instances across 53 task categories supporting Text Control, Direct Action, and Visual Signals. Evaluation across 15 VWM settings reveals failures in both interaction execution and state recovery, with the highest Memory Score below 55 points.",
+        "arxiv_id": "2612.28941",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.28941",
+        "COMMENT": "Matches criterion 3 very closely: an embodied AI benchmark focused on interaction-induced state memory in video world models, which is a novel evaluation angle.",
+        "RELEVANCE": 5,
+        "NOVELTY": 7,
+        "TAGS": [
+            "Benchmark & Evaluation",
+            "Embodied AI",
+            "Video World Models",
+            "State Memory"
+        ]
+    },
+    "2612.28590": {
+        "authors": [
+            "Runjia Qian",
+            "Yunhan Zhou",
+            "Fan Wu",
+            "Jiaxing Li",
+            "Fan Xie",
+            "Zile Wang",
+            "Guanjie Chen",
+            "Kai Zou",
+            "Yaokun Li",
+            "Zidong Wang",
+            "Jihai Zhang",
+            "Yunyi Li",
+            "Xingyu Lai",
+            "Bolun Wang",
+            "Zexiang Liu",
+            "Yuzhong Wu",
+            "Fei Kang",
+            "Mengyin An",
+            "Hua Xue",
+            "Boyi Jiang",
+            "Yaohui Wang",
+            "Yang Liu",
+            "Yangguang Li"
+        ],
+        "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+        "abstract": "arXiv:2612.28590v1 Announce Type: new  Abstract: Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses. We train a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token on 7,227 hours of videos. To enable efficient streaming generation, we combine block-causal training with consistency distillation, and further optimize the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. We evaluate video prediction across human and robot interactions and measure action controllability on an egocentric human video benchmark. Across 99 held-out cases spanning human and robot interactions, our distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR. On our benchmark for egocentric human video generation, RoboForcing outperforms Cosmos3 Nano and Super, reducing the median hand keypoint error by 67.4% and 69.4%, respectively.",
+        "arxiv_id": "2612.28590",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.28590",
+        "COMMENT": "Matches criterion 3: action-conditioned world models for embodied AI, with cross-embodiment training and controllable streaming generation.",
+        "RELEVANCE": 5,
+        "NOVELTY": 7,
+        "TAGS": [
+            "Embodied AI",
+            "World Models",
+            "Video Diffusion",
+            "Action Conditioning"
+        ]
+    },
+    "2612.29446": {
+        "authors": [
+            "Ritesh Thawkar",
+            "Sara Ghaboura",
+            "Omkar Thawakar",
+            "Salman Khan",
+            "Fahad Shahbaz Khan",
+            "Jorma Laaksonen",
+            "Rao Muhammad Anwer"
+        ],
+        "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+        "abstract": "arXiv:2612.29446v1 Announce Type: new  Abstract: In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B's average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.",
+        "arxiv_id": "2612.29446",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.29446",
+        "COMMENT": "Matches criterion 2: it improves self-evolving large multimodal models with a grounded curriculum based on visual evidence and supported answer sets.",
+        "RELEVANCE": 6,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Large Multimodal Models",
+            "Grounded Learning",
+            "Self-Improvement"
+        ]
+    },
+    "2612.28582": {
+        "authors": [
+            "Jiahua Ma",
+            "Qibin Hu",
+            "Yiran Qin",
+            "Xuyang Li",
+            "Wangxin Liu",
+            "Yulan Guo",
+            "Ruimao Zhang"
+        ],
+        "title": "Decoupled Latent Dynamics for Reconstruction-Free World Models",
+        "abstract": "arXiv:2612.28582v1 Announce Type: new  Abstract: JEPA-based latent world models enable efficient planning by predicting compact future representations without pixel-level reconstruction. However, existing approaches typically apply a uniform next-latent-state prediction mechanism to predictive factors with different temporal properties. This tends to favor globally predictive features at the expense of fine-grained spatial information, producing rollouts that remain globally coherent but are inaccurate in local geometry and spatial configuration. We propose DeWM (Decoupled Latent World Model), a reconstruction-free world model designed to organize the predictive factors into functionally distinct latent components and separately model their transitions according to their respective temporal properties. Specifically, DeWM functionally decomposes the predictive latent state into a task-state component and a spatial-detail component. The former captures smooth macroscopic task progression, whereas the latter preserves local geometric relations and event-sensitive spatial changes. Subsequently, DeWM introduces a component-specialized predictor comprising two separate latent velocity-field branches. The Task-State Evolution Branch places greater emphasis on velocity matching to capture smooth task evolution, whereas the Spatial-Detail Transition Branch prioritizes the accuracy of the integrated next state to preserve fine-grained spatial transitions. During deployment, this functional decomposition further enables configurable Event--Evolution Planning Modes, through which we can manually specify task-dependent preferences between fine-grained spatial fidelity and coherent task evolution without retraining. Experiments across navigation, manipulation, and continuous-control benchmarks show that DeWM improves spatially sensitive planning while maintaining competitive performance on general dynamics tasks.",
+        "arxiv_id": "2612.28582",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.28582",
+        "COMMENT": "Matches criterion 1: it introduces a reconstruction-free world model with decoupled latent dynamics to improve spatial detail and planning for embodied agents.",
+        "RELEVANCE": 6,
+        "NOVELTY": 6,
+        "TAGS": [
+            "World Models",
+            "Embodied AI",
+            "Spatial Dynamics"
+        ]
+    },
+    "2612.28565": {
+        "authors": [
+            "Qingtao Xia",
+            "Siyao Cheng",
+            "Jiahua Bao",
+            "Yuanjun Jiang",
+            "Jie Liu"
+        ],
+        "title": "SightLine: What a Vision-Language Model Reads From an Image Is Not What It Answers From",
+        "abstract": "arXiv:2612.28565v1 Announce Type: new  Abstract: Information about an image can often be read from a vision-language model's internal states. It is natural to conclude that the model answers from this information. We show that the language model overwrites a perfectly readable label and answers through a different pathway. SightLine tests this by changing a value inside the model, verifying the new value with an independent probe, and checking whether the answer follows. In a legend-lookup task, a symbol's pixels stay identical when its assigned label changes. A probe still reads the assigned label from the symbol's visual tokens with perfect accuracy: the vision encoder wrote it there from the surrounding legend. On both Qwen models, the language model overwrites a different label installed at these tokens by its middle layers and keeps its original answer. Re-imposing it at every layer still fails to redirect the answer. The answer follows the printed label through eight attention heads, and this separation and pathway replicate in three model families. A row identity at the symbol's tokens can redirect which legend entry is read. On Qwen2.5-VL-7B, injecting it without training switches the answer to the predicted label on 68% and 88% of evaluation pairs in two layouts, and reversing it switches the answer back. The injection steers the same eight heads to a different printed label. On real charts, the answer also follows the printed label. On natural benchmarks, an image-quality feature is readable in four model families and generalizes across degradations, yet does not predict which items the model gets wrong. Overwriting, not reading, is the test of use. More experiments and code are provided in the appendix and https://anonymous.4open.science/r/sightline-supplement/.",
+        "arxiv_id": "2612.28565",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.CL"
+        ],
+        "ARXIVID": "2612.28565",
+        "COMMENT": "Matches criterion 2: it studies vision-language model internals and shows a surprising answer-pathway mismatch between what a VLM reads and what it uses to answer.",
+        "RELEVANCE": 6,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Vision-Language Models",
+            "Interpretability",
+            "Mechanistic Analysis"
+        ]
+    },
+    "2612.29443": {
+        "authors": [
+            "Jameel Hassan",
+            "Vishal M. Patel"
+        ],
+        "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+        "abstract": "arXiv:2612.29443v1 Announce Type: new  Abstract: Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from internet photo collections, with a sampling strategy that constructs source--target view sets using bidirectional covisibility, joint target coverage, and viewpoint diversity. The benchmark provides scene-level splits and fixed evaluation protocols across multiple source-view counts. We also propose Wild-NVS, a feed-forward model that synthesizes target views from latent representations. It combines bottlenecked appearance conditioning with a learned transient prediction head that guides source-feature suppression before decoding. Experiments on Wild-NVS and PhotoTourism demonstrate consistent improvements over existing deterministic feed-forward methods for in-the-wild NVS, with improved appearance modeling and reduced transient artifacts. Our models and dataset will be made public.",
+        "arxiv_id": "2612.29443",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.29443",
+        "COMMENT": "Matches criterion 4: a vision foundation-model-style feed-forward novel view synthesis method with a new benchmark for in-the-wild images.",
+        "RELEVANCE": 5,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Novel View Synthesis",
+            "Vision Foundation Models",
+            "Benchmark & Evaluation",
+            "3D Vision"
+        ]
+    },
+    "2612.28456": {
+        "authors": [
+            "Zihang Yu",
+            "Ruitong Liu",
+            "Siyuan Li",
+            "Junyu Lin",
+            "Yuxuan Tian",
+            "Xiaocen Liu",
+            "Lai Wei"
+        ],
+        "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+        "abstract": "arXiv:2612.28456v1 Announce Type: new  Abstract: Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization across asymmetric token lengths and target alignment with executed actions. First, sequence-level token pooling weights observations over actions by their length ratio. When action cross-entropy stays unsaturated, inflated near-orthogonal observation gradients can crowd out action updates through AdamW's shared second moments. Second, independently of scalar weights, misaligned or high-surprisal observation targets degrade execution or action legality even after action fitting saturates. In development experiments across ScienceWorld, ALFWorld, and InterCode-SQL, we find that decoupling action and observation averages restores long-observation control and avoids severe reinforcement-learning drift and malformed syntax. Across 1,509 pre-registered sealed tasks, we confirm two key empirical predictions. Pooled loss lowers three-seed ScienceWorld success by 14.05 percentage points, while aligned targets beat same-database mismatches on unseen SQL databases by 4.48 percentage points; three remaining contrasts are non-significant. Our findings suggest that effective joint supervision should pair decoupled token averages with causally aligned observation targets.",
+        "arxiv_id": "2612.28456",
         "primary_category": "cs.AI",
         "categories": [
             "cs.AI",
             "cs.CL"
         ],
-        "ARXIVID": "2612.26010",
-        "COMMENT": "Criterion 3 matches moderately: this is a new benchmark for long-horizon personal agents with proactive delegation, but it is less directly about embodied spatial intelligence than other matches.",
-        "RELEVANCE": 4,
+        "ARXIVID": "2612.28456",
+        "COMMENT": "Matches criterion 1 moderately: it studies how joint observation prediction affects embodied/interactive control, giving an empirical insight about training multi-turn agents, though it is not a vision-centric spatial understanding paper.",
+        "RELEVANCE": 5,
         "NOVELTY": 6,
         "TAGS": [
-            "Personal Agents",
-            "Benchmark & Evaluation",
-            "Long-Horizon Reasoning"
+            "Embodied AI",
+            "Agent Training",
+            "Loss Normalization"
         ]
     },
-    "2612.25827": {
+    "2612.27557": {
         "authors": [
-            "Nuowei Liu",
-            "Lu Wang",
-            "Hang Dong",
-            "Bo Qiao",
-            "Chaoyun Zhang",
-            "Fangkai Yang",
-            "Pu Zhao",
-            "Si Qin",
-            "Mingzheng Li",
-            "Zhengxin Zeng",
-            "Ruiheng Chang",
-            "Weihao Han",
-            "Yuefeng Zhan",
-            "Hao Sun",
-            "Weiwei Deng",
-            "Yuanbin Wu",
-            "Qingwei Lin",
-            "Saravan Rajmohan",
-            "Qi Zhang"
+            "Eyal Weiss",
+            "Yulun Zhang",
+            "Philip Huang",
+            "He Jiang",
+            "Jiaoyang Li"
         ],
-        "title": "Recovering Tool Caches from Mutable Contexts via Projection Steering",
-        "abstract": "arXiv:2612.25827v1 Announce Type: new  Abstract: Long-horizon agents solve complex tasks through multi-turn tool calling, where tool responses dominate the trajectory tokens and incur substantial prefill costs. Under periodic context compaction, identical tool responses frequently reappear after a different prefix and at different positions, yet they still have to be re-prefilled. Existing Key-Value (KV) cache reuse techniques either require identical prefixes or rely on caches precomputed offline, and thus cannot effectively reuse tool responses produced on the fly. The key challenge is that a cached tool response already encodes the influence of its original prefix, which must be removed and replaced by that of the new prefix at a lower cost than full recomputation, especially for hybrid models whose recurrent states compress the prefix and the response jointly. To this end, we propose Reprise, which steers the cached hidden states of tool responses along the mean representation directions of the original and new prefixes, rebuilding both the KV caches and the recurrent states with only a few recomputed tokens. On SWE-Bench Pro and BrowseComp-Plus, Reprise stays within 1.66% of full recomputation in mean accuracy across Pi and Codex. Meanwhile, it outperforms the state-of-the-art baseline by up to 8.00% and reduces its agent timeout rate by up to 47.17%, while recontextualizing long tool responses 1.46x faster.",
-        "arxiv_id": "2612.25827",
+        "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+        "abstract": "arXiv:2612.27557v1 Announce Type: new  Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit, which automates this adaptation: given an implementation of a MAPF algorithm with one decision function left open and code that models the agents, a large language model (LLM) writes that function inside a fixed evolutionary loop. Refit can in principle build on any MAPF algorithm whose decisions are made by such a function and on any agent model and fleet that the code describes, and the functions it writes can exploit properties of the agents, such as their sizes, that the original algorithm ignores. We applied Refit to several MAPF algorithms and warehouse agent models, one of them held out during development. In every setting, the best planner it produced matches or outperforms the strongest planners available for these agents in success rate, published or adapted by hand; only our tuned hand adaptation of MAPF-LNS2 is stronger, on small fleets. An LLM from a second model family achieves similar success rates per run on average, though lower ones after Refit picks among its runs. Still, these planners leave room for progress: Refit's loop is deliberately constrained and costs tens of dollars per adaptation, and a less restricted search with more time, computation and tokens may go further.",
+        "arxiv_id": "2612.27557",
+        "primary_category": "cs.AI",
+        "categories": [
+            "cs.AI",
+            "cs.MA",
+            "cs.RO"
+        ],
+        "ARXIVID": "2612.27557",
+        "COMMENT": "Matches criterion 3: it automates adaptation of MAPF algorithms to new agent models, which is a new embodied/navigation method for a novel agent-setting angle.",
+        "RELEVANCE": 5,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Multi-Agent Path Finding",
+            "Embodied Planning",
+            "LLM-Assisted Algorithm Adaptation"
+        ]
+    },
+    "2612.27925": {
+        "authors": [
+            "Prakrut Patel",
+            "Ryan Krasinski",
+            "Haoze Li",
+            "Katie Sugg",
+            "Shikha Vyas",
+            "Shreya Ravi",
+            "Mengnan Wang",
+            "Miao Song",
+            "Roni Sengupta"
+        ],
+        "title": "TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls",
+        "abstract": "arXiv:2612.27925v1 Announce Type: new  Abstract: Every major teleconferencing platform offers real-time background replacement, yet these systems still fail in common situations -- they cut off objects that the speaker is holding, miss fingers during gestures, and treat people in the background as part of the call. These systems employ real-time, auxiliary-free video matting techniques that learn which objects belong to the foreground from their training data. However, existing datasets rarely contain a variety of scenarios that we often encounter in practice -- object interactions, pose variations, challenging lighting, and complex backgrounds. We argue that the drawbacks of existing video matting are a data problem rather than a modeling one, and present TeleMatte, a video matting dataset and generation pipeline for teleconferencing. TeleMatte generates videos from an attribute grid covering scene, lighting, subject appearance, framing, pose, as well as held and worn objects, labels them with SAM~3 and the guided matting model VideoMaMa, and checks each video and its matte with a hybrid human-VLM quality judge. Across six auxiliary-free models, RVM with ResNet and MobileNet, BiRefNet, VideoMaMa guided with automatic segmentation from GFM, SAM2-UNet and SAM3-UNet, when finetuned on TeleMatte reduces MAD by $60\\%$ and MSE by $70\\%$ on real-world captures with chroma-keyed ground truth.",
+        "arxiv_id": "2612.27925",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.27925",
+        "COMMENT": "Matches criterion 4: it builds a new data pipeline and dataset for video matting, with applications to background replacement in teleconferencing and VLM-based quality judging.",
+        "RELEVANCE": 5,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Vision Foundation Models",
+            "Video Matting",
+            "Synthetic Data Generation"
+        ]
+    },
+    "2612.28260": {
+        "authors": [
+            "Zhihan Gao",
+            "Jiaqing Hu",
+            "Yaowu Hu",
+            "Peng Chen",
+            "Zhenyu Gao",
+            "Hongjia Wu",
+            "Hongxin Zhang"
+        ],
+        "title": "Rollout Endpoint Supervision for Image and Video Generation with Flow Matching",
+        "abstract": "arXiv:2612.28260v1 Announce Type: new  Abstract: During sampling, an error in the predicted velocity changes the latent used for the next prediction. We fine-tune flow-matching models with an endpoint loss alongside the standard pointwise velocity loss. During training, we select one interval of a base sampling schedule and split it near its midpoint in noise strength. The model takes two Euler substeps within that interval, using the first update to predict the velocity for the second. We compare the resulting endpoint with the analytical endpoint from the same clean sample and noise realization. We recompute the first prediction during backpropagation. At inference, we use the original sampler and keep the number of velocity evaluations fixed for each step budget. We vary dimension-wise dispersion weighting independently. Across four image models evaluated at 8, 12, 16, and 20 Euler steps on 200 training-set prompts, rollout training lowers Clean-FID in all 16 model-budget pairs with either reduction. The gain averages 6.03 points across the two error-reduction schemes. Averaged over pointwise and rollout training, dispersion weighting lowers Clean-FID in 12 of 16 pairs, by 0.53 points on average across all 16. We evaluate two video models on 100 fixed prompt and first-frame pairs. On Wan2.2-TI2V-5B, both rollout configurations improve consistency, smoothness, and aesthetics relative to standard flow matching at every budget while reducing motion intensity. On LTX-2, dispersion-weighted rollout improves background consistency at every budget while reducing motion smoothness. With one training seed per configuration, these comparisons leave open how much timestep sampling, intermediate-state exposure, endpoint supervision, and training computation each contribute to the gains.",
+        "arxiv_id": "2612.28260",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.28260",
+        "COMMENT": "No close match to the listed criteria; it is mainly a generative modeling/training trick for image and video flow matching.",
+        "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Flow Matching",
+            "Video Generation",
+            "Sampling/Training Tricks"
+        ]
+    },
+    "2612.28061": {
+        "authors": [
+            "Shuyao Shang",
+            "Qiushi Yang",
+            "Zihao Wang",
+            "Xiaoyuan Zhang",
+            "Lin Song",
+            "Haoyang Huang",
+            "Lue Fan",
+            "Zhaoxiang Zhang"
+        ],
+        "title": "GenLoop: Adaptive Looped Diffusion Transformer for Video Generation",
+        "abstract": "arXiv:2612.28061v1 Announce Type: new  Abstract: Denoising difficulty in video generation varies substantially across steps, yet existing methods typically rely on uniform per-step computation or rigid stage-wise switching, limiting the flexibility of computation allocation. To address this limitation, we propose GenLoop, a Looped Video DiT framework that dynamically allocates computational depth according to the evolving generation state. We first construct a multi-exit Looped Video DiT and train it with Progressive Multi-Exit Distillation (PMD) to enable reliable denoising at different loop depths. We then formulate loop-depth allocation as a sequential decision-making problem and introduce an autoregressive routing policy conditioned on the current generation state and denoising history. To optimize this policy, we define a trajectory-level utility that balances generation quality and computational cost, and develop a two-stage optimization strategy consisting of offline Utility-Weighted Regression (UWR) followed by online Utility-Guided Policy Optimization (UGPO). Extensive experiments on VBench and VBench 2.0 demonstrate that GenLoop outperforms larger video generation models while substantially reducing latency compared with full-depth looping at comparable generation quality.",
+        "arxiv_id": "2612.28061",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.28061",
+        "COMMENT": "No close match to criteria 1-4; it is a video generation efficiency method, relevant to generative modeling but not specifically a VLLM/MLLM or embodied/spatial understanding paper.",
+        "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Video Generation",
+            "Diffusion Transformers",
+            "Adaptive Computation"
+        ]
+    },
+    "2612.29081": {
+        "authors": [
+            "Hao Zhou (Charlie)",
+            "Yan Xin (Charlie)",
+            "Mandar Kulkarni (Charlie)",
+            "William Xia (Charlie)",
+            "Eyong Kim (Charlie)",
+            "Jianzhong (Charlie)",
+            "Zhang"
+        ],
+        "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+        "abstract": "arXiv:2612.29081v1 Announce Type: new  Abstract: Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approximate memory value through relevance or novelty, while generative selectors and learned memory policies can require additional training and interaction. A practical observation is that many real-world agents operate repeatedly within bounded workflow domains, naturally accumulating execution histories over time. Motivated by this setting, we take a decision-centric view and define memory value by its query-conditioned contribution to downstream task utility. Based on this definition, we propose a practical trajectory-grounded Value-aware Memory (VAM) estimator, which directly induces a low-overhead Top-K memory selection method without additional learned selectors and rollouts. First, when does the estimated value meaningfully reflect downstream memory contribution? Second, how much trajectory evidence is enough to make the valuation reliable? We answer the first through an average marginal-contribution interpretation, and the second by deriving a Valuation Reliability Assessment (VRA) method to quantify how strongly the available trajectory evidence supports the reliability of the resulting valuation. Experiments on HotpotQA, ALFWorld, and ToolBench demonstrate a favorable performance-cost trade-off across tool use, multi-hop question answering, and interactive decision making. Cross-task evaluation on ALFWorld further shows that values estimated solely from training-task trajectories support effective memory selection for structurally matched, unseen test tasks, without using test-task trajectories for valuation. Additional analyses show that VRA characterizes trajectory-evidence sufficiency for reliable valuation and that VAM progressively improves downstream utility as execution history accumulates.",
+        "arxiv_id": "2612.29081",
         "primary_category": "cs.AI",
         "categories": [
             "cs.AI"
         ],
-        "ARXIVID": "2612.25827",
-        "COMMENT": "No direct match to criteria 1-4; it is a systems paper on tool-cache reuse for long-horizon agents, not a new embodied benchmark or VLM/MLLM method.",
+        "ARXIVID": "2612.29081",
+        "COMMENT": "No close match to criteria 1-4; this is about memory selection for LLM agents, which is adjacent to agents but not specifically embodied spatial intelligence, VLLMs/MLLMs, or vision foundation models.",
         "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "LLM Agents",
+            "Memory Selection",
+            "Trajectory Utility"
+        ]
+    },
+    "2612.28313": {
+        "authors": [
+            "Jiusong Ge",
+            "Qidong Liu",
+            "Mingzhao He",
+            "Ke Wang",
+            "Di Zhang",
+            "Chunze Yang",
+            "Lei Wu",
+            "Junbo Lu",
+            "Ye Li",
+            "Huazhu Fu",
+            "Chen Li",
+            "Zeyu Gao"
+        ],
+        "title": "Beyond Pixels: Hierarchical Prototype Reasoning for Efficient Few-Shot Whole-Slide Segmentation",
+        "abstract": "arXiv:2612.28313v1 Announce Type: new  Abstract: Accurate tissue segmentation in whole-slide images (WSIs) is essential for quantitative pathological analysis, but obtaining dense annotations for gigapixel slides is prohibitively expensive. Few-shot segmentation can alleviate this burden, yet applying existing pixel-level methods to WSIs requires expensive sliding-window inference and provides limited modeling of slide-wide tissue organization. To address these challenges, we propose Patho-HPR^2, an efficient few-shot segmentation framework for complete WSIs. It replaces dense pixel-level inference with Hierarchical Prototype Reasoning and lightweight boundary Refinement. Unlike conventional pixel-level segmentation approaches, Patho-HPR^2 reformulates WSI segmentation as a patch-level reasoning problem and achieves fine-grained prediction through subsequent boundary refinement. The framework introduces two complementary reasoning levels: patch-level prototype reasoning and adaptive region-level prototype reasoning, which capture fine-grained morphological information and spatially coherent tissue structures, respectively. The two levels are integrated through hierarchical fusion to generate complete WSI-level predictions, while an image-guided boundary refinement strategy is employed to reduce boundary errors caused by patch reconstruction. Extensive experiments across 11 tissue segmentation tasks on five datasets demonstrate that Patho-HPR^2 achieves state-of-the-art segmentation performance while substantially reducing inference time, establishing a new paradigm for efficient few-shot WSI segmentation.",
+        "arxiv_id": "2612.28313",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV"
+        ],
+        "ARXIVID": "2612.28313",
+        "COMMENT": "Matches criterion 1: it proposes a new method for spatial understanding in dense visual data via hierarchical prototype reasoning and spatially coherent region reasoning.",
+        "RELEVANCE": 5,
         "NOVELTY": 4,
         "TAGS": [
-            "Agent Systems",
-            "KV Cache",
-            "Long-Horizon Tool Use"
+            "Spatial Reasoning",
+            "Few-Shot Segmentation",
+            "Computational Pathology"
+        ]
+    },
+    "2612.28671": {
+        "authors": [
+            "Yusen Qiu",
+            "Long Chen",
+            "Jiangrong Shen",
+            "Hongming Xu",
+            "Shuo Yu",
+            "Qi Xu",
+            "Hongwei Ge"
+        ],
+        "title": "SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision",
+        "abstract": "arXiv:2612.28671v1 Announce Type: new  Abstract: Spiking neural networks (SNNs) offer an energy-efficient backbone for event-based vision, where accurate recognition requires both spatial modeling of scene structure and temporal modeling of how events unfold. Spiking Transformers capture global spatial dependencies through self-attention, yet the dense pairwise query-key interactions of self-attention scale quadratically with the number of spatial tokens, ignore spike sparsity, and leave temporal information to the implicit dynamics of spiking neurons. This calls for a spike-compatible framework that couples efficient global spatial aggregation with explicit temporal modeling. To this end, we propose SpikeRWKV, which performs joint spatiotemporal modeling through weighted key-value (WKV) recurrence over binary spikes. Spatially, bidirectional WKV scans along two orthogonal axes aggregate global context with linear complexity. Along time, the Temporal WKV SCAN with learnable decay carries historical spike activity across timesteps in a recurrent state. Selective Spike Gating then introduces channel competition within each head, so that the aggregated responses are selectively transmitted as binary spikes. Experiments show that SpikeRWKV achieves the best accuracy on CIFAR10-DVS and N-Caltech101, matches or exceeds the strongest baselines on CIFAR-10, CIFAR-100, DVS-Gesture and N-CARS, and reaches the best ImageNet-1K accuracy at its $\\sim$16.6M-parameter budget.",
+        "arxiv_id": "2612.28671",
+        "primary_category": "cs.CV",
+        "categories": [
+            "cs.CV",
+            "cs.AI"
+        ],
+        "ARXIVID": "2612.28671",
+        "COMMENT": "No close match to criteria 1-4; this is a spiking vision efficiency paper rather than embodied spatial intelligence, VLLMs/MLLMs, or a new benchmark.",
+        "RELEVANCE": 3,
+        "NOVELTY": 5,
+        "TAGS": [
+            "Spiking Vision",
+            "Efficient Representation Learning",
+            "Event-Based Vision"
         ]
     }
 }
