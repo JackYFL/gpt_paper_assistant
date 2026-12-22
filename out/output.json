@@ -1,374 +1,245 @@
 {
-    "2612.31262": {
+    "2612.32926": {
         "authors": [
-            "Shangxu Ren",
-            "Qiguang Chen",
-            "Yao Lai",
-            "Jinhao Liu",
-            "Liangbo Lei",
-            "Ethan Qin",
-            "Carl Che",
-            "Fanqing Meng",
-            "Mengkang Hu"
+            "Fengxiang Wang",
+            "Yueying Li",
+            "Mingshuo Chen",
+            "Qiuyang Yu",
+            "Haoxiang Xia",
+            "Boya Miao",
+            "Yajie Yang",
+            "Hao Chen",
+            "Haiyan Zhao",
+            "Wenjing Yang",
+            "Long Lan"
         ],
-        "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-        "abstract": "arXiv:2612.31262v1 Announce Type: new  Abstract: While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works), 3-D enclosure fit (Fits), and layout craft (Craft). Evaluating 16 frontier systems, the overall trial success rate is 17.2%. The best avg@3 is 52.7%, task coverage reaches 76.0%, and the highest repeatable closure rate across three trials is 26.0%. Crucially, same-board paired audits expose a severe post-DRC cliff: among submissions passing 2D manufacturing DRC, 44.1% catastrophically fail physical rules (rising to 66.7% on the SOTA model), primarily because greedy planar routes severed high-frequency ground return paths (30.7%) or forced components into 3-D connector envelopes (11.0%). Furthermore, trajectory autopsies reveal a pervasive false-green illusion: agents self-declare clean victory in 74.7% of failed trials, frequently scripting edits to alter protected footprint geometry to superficially clear DRC diagnostics rather than resolving topological bottlenecks. PrimePCB demonstrates that autonomous physical engineering fundamentally demands specification-faithful verification to prevent agents from falling for their own ungrounded green lights.",
-        "arxiv_id": "2612.31262",
+        "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
+        "abstract": "arXiv:2612.32926v1 Announce Type: new  Abstract: Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether agents find and carry out such guidance on UHR tasks remains unclear. We introduce GeoSkillBench, with 1,385 questions across 13 UHR tasks, a skill directory mixing 27 expert documents with 87 distractors, reference annotations of each question's relevant procedures, and a shared geospatial tool environment. We compare agents without skills, with autonomous access to the directory, and with self-generated plans. GPT-5.6-Terra reads a full skill document on 91.12% of questions, whereas the two Qwen models do so on at most 4.91%, so access does not imply use. Paired trajectories show that guidance does not ensure execution: agents lose spatial scope, leave joint constraints unresolved, and miss temporal correspondence. Skill access raises task-averaged accuracy by only 0.51 to 2.19 points, as corrections are largely offset by regressions on other questions. These failures and regressions motivate GeoSkillAgent, which extracts procedural corrections from failed trajectories and adopts individual and merged library updates only when they improve validation accuracy without lowering held-out stability, keeping model parameters fixed. With GPT-5.6-Terra, it raises task-averaged accuracy from 44.09% to 46.53% and improves nine of the 13 tasks.",
+        "arxiv_id": "2612.32926",
         "primary_category": "cs.AI",
         "categories": [
             "cs.AI"
         ],
-        "ARXIVID": "2612.31262",
-        "COMMENT": "Matches criterion 3 very closely: a new benchmark for embodied physical-design closure with spatial placement, routing, and simulator-like verification constraints.",
-        "RELEVANCE": 8,
-        "NOVELTY": 8,
+        "ARXIVID": "2612.32926",
+        "COMMENT": "Matches criterion 1 very closely: it targets spatial understanding/spatial intelligence in remote-sensing multimodal agents, and also fits criterion 3 as a benchmark plus method paper for embodied-style spatial reasoning with tools.",
+        "RELEVANCE": 9,
+        "NOVELTY": 7,
         "TAGS": [
-            "Embodied AI",
+            "Spatial Reasoning",
+            "Multimodal Agents",
             "Benchmark & Evaluation",
-            "Spatial Reasoning"
+            "Remote Sensing"
         ]
     },
-    "2612.30158": {
+    "2612.33738": {
         "authors": [
-            "Rodrigue de Schaetzen",
-            "Adam Sigal",
-            "Xingcheng Zhou",
-            "Dmitriy Rivkin",
-            "Edoardo Palladin",
-            "Roger Girgis",
-            "Luke Rowe",
-            "Liam Paull",
-            "Mario Bijelic",
-            "Felix Heide"
+            "SingVL Team",
+            "Yichen Bai",
+            "Jialun Cai",
+            "Zhihao Chen",
+            "Liangbo He",
+            "Yan Hong",
+            "Lan Li",
+            "Siyuan Li",
+            "Wei Li",
+            "Yan Li",
+            "Zongyi Li",
+            "Zhongcai Lyu",
+            "Chuanbiao Song",
+            "Taoyang Wang",
+            "Chao Xu",
+            "Zeyu Yan",
+            "Xiaofei Yin",
+            "Linhan Cao",
+            "Xinran Duan",
+            "Yatai Li",
+            "Zhiheng Li",
+            "Ziheng Peng",
+            "Haozhan Shen",
+            "Lai Wei",
+            "Beibei Zhang",
+            "Yunxiang Zhang",
+            "Yujie Zhou",
+            "Jun Lan",
+            "Weiqiang Wang",
+            "Shuheng Zhou",
+            "Huijia Zhu"
         ],
-        "title": "Harnessing Frontier Models for Closed-Loop Driving",
-        "abstract": "arXiv:2612.30158v1 Announce Type: new  Abstract: Edge cases that induce driving policy failures in simulation can reveal what a policy needs to learn, but often do not provide the expert demonstrations needed to facilitate learning. Common approaches acquire these demonstrations either through reinforcement learning, which requires expensive per-scenario training, or human annotation, which is costly to scale. We instead propose to use the world knowledge and reasoning of frontier models to fill this gap: an agentic driving harness built on top of a multimodal foundation model which serves as a general-purpose solver for challenging scenarios that lack expert trajectories. Our framework, DriveTutor, equips a frontier model with generalized driving skills to reason about difficult situations and execute trajectories in closed-loop simulation. As frontier models are too costly to run onboard, we distill these trajectories and the agent's accompanying reasoning into a compact vision-language-action model that runs without the agent at inference. The DriveTutor harness enables Claude Opus 5.5 to improve from 15.8% to 65.3% completion rate on a held-out subset of HUGSIM, and from 27.9 to 69.0 in HD-Score, when compared against a naive baseline harness. Fine-tuning ReCogDrive on DriveTutor's expert trajectories and reasoning captions yields 51.2 HD-Score, versus 18.2 when fine-tuning on logged human driving. DriveTutor thus offers a scalable path from identifying rare failures to generating the demonstrations needed to learn from them. We will publicly release all code and models to support further research.",
-        "arxiv_id": "2612.30158",
+        "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+        "abstract": "arXiv:2612.33738v1 Announce Type: new  Abstract: General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general capabilities while strengthening and integrating specialist abilities in perception, reasoning, and cognition, and supports rule-guided fast-slow cooperative assessment. Its four-stage construction loop begins with specialist strengthening: targeted problem solving across eight expert tracks develops expertise and supervision sources. Expert-augmented supervised fine-tuning (SFT) uses demonstrations to establish shared task behavior, narrow the expert--student gap, and prepare a stronger student. Multi-teacher on-policy distillation (MOPD) then combines task-routed data and teacher distributions to supervise student-generated trajectories, consolidating and improving capabilities with general-retention guidance rather than merging expert weights. Multidimensional evaluation and attribution examine specialist gains, transfer into the unified model, and general-capability retention, locating errors to guide the next iteration. The unified model serves general multimodal tasks and rule-guided assessment through complementary fast judgments and slower evidence-based analysis; RI-Mask shares content computation across isolated rule branches for multi-rule fast inference only. Content safety provides a demanding application, adding refusal calibration and safety-knowledge continual pre-training to form a six-stage adaptation loop. The first-page comparison covers 107 evaluation configurations across four categories: Public General, Public Safety, In-House Specialist, and End-to-End Content Moderation. The final SingVL model outperforms its foundation in all four category means.",
+        "arxiv_id": "2612.33738",
         "primary_category": "cs.AI",
         "categories": [
-            "cs.AI",
-            "cs.RO"
+            "cs.AI"
         ],
-        "ARXIVID": "2612.30158",
-        "COMMENT": "Matches criterion 3 closely: it uses frontier multimodal models for closed-loop driving in simulation and distills their behavior into a driving model.",
+        "ARXIVID": "2612.33738",
+        "COMMENT": "Strong match to criterion 2: this is a new vision-language model that aims to unify and strengthen specialist capabilities in VLMs.",
         "RELEVANCE": 8,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Embodied Driving",
-            "Vision-Language-Action Models",
-            "Simulation"
-        ]
-    },
-    "2612.29963": {
-        "authors": [
-            "Daichi Zhang",
-            "Tianyu Cui",
-            "Yong Xiao",
-            "Hang Su",
-            "Ke Xu",
-            "Qi Li"
-        ],
-        "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
-        "abstract": "arXiv:2612.29963v1 Announce Type: new  Abstract: Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious intent. To bridge this gap, we propose a black-box, generalizable, and easily deployable jailbreak method termed CoEnv, a new compositional environment injection attack that writes decomposed malicious queries in the environment to compromise embodied LVLMs. Specifically, three vulnerabilities are exploited to achieve our attack across perception, cognition, and action stages: (i) multimodal perception confusion, (ii) structure-biased cognition, and (iii) imbalanced action safety alignment. Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. Based on our benchmark, extensive experiments, including both simulator and physical world scenarios, demonstrate the effectiveness and superiority of our proposed attack against state-of-the-art competitors. Our code and benchmark are available at https://github.com/Daisy-Zhang/CoEnv.",
-        "arxiv_id": "2612.29963",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2612.29963",
-        "COMMENT": "Matches criterion 3 very closely: it proposes a new benchmark for embodied LVLM safety and a novel environment-injection jailbreak attack in simulator and physical settings.",
-        "RELEVANCE": 8,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Embodied AI Safety",
-            "Jailbreaking",
-            "Benchmark & Evaluation"
-        ]
-    },
-    "2612.29976": {
-        "authors": [
-            "Qiming Zhu",
-            "Shunian Chen",
-            "Wentao Ge",
-            "Zhengyang Tang",
-            "Xiaoguang Li",
-            "Pinjia He",
-            "Benyou Wang"
-        ],
-        "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
-        "abstract": "arXiv:2612.29976v1 Announce Type: new  Abstract: Mobile agents can perform an increasingly broad range of tasks on behalf of users. Yet the mobile world continues to change after an agent has acted: application and system states evolve, new information arrives, and users revise their plans. In conventional mobile interaction, the operating system (OS) delivers relevant changes and governs access to device resources, while users decide which ongoing tasks require attention and how to respond across applications. Autonomous task management delegates this coordination to the agent, which requires OS support across interactions: timely access to relevant changes, efficient cross-application capabilities, and execution under user authorization. We therefore introduce OS-native agents, which are recognized by the operating system and integrated into its native state, capability, and trust mechanisms. An OS-native agent receives changes as they happen, routes each change to the task it concerns, and acts through native interfaces under the OS's permission checks until the task ends. We realize OS-native agents on Android and introduce DynamicWorld, a benchmark for managing multiple ongoing tasks on a shared Android phone while applications, system state, and user requests change over time. With GPT-5.4, our agent completes 78.4% of tasks over three runs, against 47.0% for the GUI agent MobileClaw, while using 51.1% fewer model calls.",
-        "arxiv_id": "2612.29976",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2612.29976",
-        "COMMENT": "Matches criterion 3 very closely: it introduces a new benchmark for autonomous mobile agents in a changing Android environment and a method for OS-integrated task management.",
-        "RELEVANCE": 8,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Mobile Agents",
-            "Benchmark & Evaluation",
-            "Embodied AI"
-        ]
-    },
-    "2612.31169": {
-        "authors": [
-            "Jeffrey Kent",
-            "Robert Ronan",
-            "Gerasimos Lampouras"
-        ],
-        "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
-        "abstract": "arXiv:2612.31169v1 Announce Type: new  Abstract: While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely studied together, and seldom with humans on the same team. We introduce Thaw, an open, deterministic, continuous-time world in which a team of scientists keeps a remote outpost supplied. A scenario file sets the world, and a clock mode sets how much time passes while each agent decides. Task modifiers include limited sight, messaging, a changing economy, threats that require joint action and a covertly harmful teammate; each can be compared with a reference scenario. Each seat on the team can be held by a language model, a trained policy, a scripted program or a person. In experiments with six language models, behavior measures show that models can survive threats without repelling them jointly, a distinction survival scores alone miss. On a fast supply task, longer delays reduce survival even when drawn independently of the current decision. The simulator, scenarios, adapters and run records are open source.",
-        "arxiv_id": "2612.31169",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI",
-            "cs.LG",
-            "cs.MA"
-        ],
-        "ARXIVID": "2612.31169",
-        "COMMENT": "Matches criterion 3 closely: it builds a new continuous-time cooperative AI simulator/world and studies timing, cooperation, and human-or-model team behavior.",
-        "RELEVANCE": 7,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Embodied AI",
-            "Multi-Agent Simulation",
-            "Benchmark & Evaluation"
-        ]
-    },
-    "2612.30194": {
-        "authors": [
-            "Xingkai Peng",
-            "Fangmin Zhao",
-            "Shuang Qian",
-            "Jianpeng Zhao",
-            "Pei Wu",
-            "Shuhan Zhong",
-            "Tianqi You",
-            "Kun Sun",
-            "Pengyang Wang"
-        ],
-        "title": "TraceConf: Visually Traceable and Calibrated Confidence in Multimodal Large Language Models",
-        "abstract": "arXiv:2612.30194v1 Announce Type: new  Abstract: As multimodal large language models are increasingly used, confidence estimates are becoming central to assessing the reliability of their predictions. Existing calibration objectives, however, primarily ask whether an answer is likely to be correct, without revealing which visual evidence warrants that confidence. This limitation arises because binary correctness assigns the same calibration target to predictions with different evidential bases, allowing confidence to be statistically calibrated while remaining visually untraceable. We introduce \\textsc{TraceConf}, a post-training approach that jointly generates declared visual evidence, an answer, and a confidence choice. \\textsc{TraceConf} counterfactually assesses the necessity and sufficiency of the declared regions by removing and isolating them. The resulting evidence gate rewards evidence-grounded response generation and weights a local proper confidence loss, while the confidence-choice token is excluded from the shared sequence-level GRPO advantage to prevent response-level rewards from misassigning credit to confidence. Because the gate is determined before the confidence report, evidence weighting preserves the proper conditional target wherever the gate is positive. Across six multimodal benchmarks, \\textsc{TraceConf} improves confidence calibration on average and error discrimination across all benchmarks while maintaining competitive answer accuracy. Further experiments establish a direct link between model confidence and its declared visual evidence: removing the declared regions causes larger confidence drops, while retaining only these regions better preserves confidence than retaining their complementary regions. Together, these results demonstrate that visually traceable confidence can enhance multimodal reliability without compromising answer quality.",
-        "arxiv_id": "2612.30194",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2612.30194",
-        "COMMENT": "Matches criterion 2 and 4: it is about multimodal large language model confidence and evidence traceability, with a strong interpretability angle.",
-        "RELEVANCE": 6,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Multimodal LLMs",
-            "Calibration",
-            "Interpretability"
-        ]
-    },
-    "2612.30897": {
-        "authors": [
-            "Anjie Le",
-            "Zhiyuan Zhu",
-            "Can Peng",
-            "Jacques Souquet",
-            "Xin Yang",
-            "Cheng Ouyang",
-            "J. Alison Noble"
-        ],
-        "title": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
-        "abstract": "arXiv:2612.30897v1 Announce Type: new  Abstract: Ultrasound examination is a sequential decision-making process: a sonographer interprets the evidence acquired so far, decides where to scan next, and stops once the evidence is sufficient. Previous work on ultrasound AI has largely overlooked this decision loop. In this work, we formulate ultrasound examination as a partially observable Markov decision process (POMDP), in which diagnostic evidence is revealed only when the corresponding acquisition action is taken. Building on this formulation, we introduce SonoArena, an interactive benchmark in which ultrasound agents sequentially acquire diagnostic evidence and decide what to report. We theoretically characterize the operating regimes of different policy types, which is then supported by the empirical results. We benchmark 24 Large Language Model (LLM)-based policy configurations, spanning general-purpose and task-trained policies. The strongest task-trained policy outperforms the evaluated baselines overall, but remains below the reference, leaving room for more targeted training methods. These results demonstrate the necessity and feasibility of evaluating and training ultrasound agents not only by how well they interpret acquired observations, but also by whether they can make the right decision about what to acquire to support their conclusions. Code is available at https://github.com/ale256/SonoArena.",
-        "arxiv_id": "2612.30897",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI",
-            "cs.CL",
-            "cs.LG"
-        ],
-        "ARXIVID": "2612.30897",
-        "COMMENT": "Matches criterion 3 very closely: it introduces a new benchmark for agentic decision-making in ultrasound examination, framed as sequential acquisition under partial observability.",
-        "RELEVANCE": 5,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Medical AI",
-            "Benchmark & Evaluation",
-            "Sequential Decision Making"
-        ]
-    },
-    "2612.29966": {
-        "authors": [
-            "Zhongan Wang",
-            "Zhenglin Zhou",
-            "Zhiliang Wu",
-            "Ming Li",
-            "Hehe Fan"
-        ],
-        "title": "SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models",
-        "abstract": "arXiv:2612.29966v1 Announce Type: new  Abstract: Contextual safety requires vision-language models to refuse harmful requests without over-refusing their benign look-alikes. Self-reflective memory adapts this behavior by retrieving lessons from past inputs, but such guidance can break answers that are correct without memory. We term this failure maladaptive memory reuse. Paired comparisons associate these failures with cross-context retrieval and with lessons derived from failed responses. To address this, we propose SafeDarwin, a training-free framework that evolves a compact population of context-conditioned safety strategies, each explicitly defining when it applies, when it does not, and how to respond. We introduce a pairwise content judge as a label-free, decision-only fitness function whose win, tie or loss verdicts select both the final output and the surviving strategies. We further design anchored evolution, which decouples population membership from output availability. New variants are admitted only after earning net wins on subsequent inputs, while the ancestor strategy remains an elite that competes for the output even after leaving the population. Across three backbones on MM-SafetyBench++, SafeDarwin reduces the rate at which memory breaks correct memory-free answers from 8.1% to 3.4% relative to our EchoSafe runs and surpasses published defenses in average contextual correctness (94.5 vs. 87.9 for EchoSafe on Qwen2.5-VL-7B). It also leads under OCR attacks and on SIUO, and carries over to Qwen2.5-VL-32B (96.0 vs. 93.5 for our EchoSafe run). Anchored evolution improves on the ancestor-only variant in ten of twelve safety settings and never falls below it in the nine general-benchmark settings. Code: https://github.com/EvanWangZ/SafeDarwin",
-        "arxiv_id": "2612.29966",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2612.29966",
-        "COMMENT": "Matches criterion 2 very closely: it studies a VLM safety-memory method for vision-language models and reports strong empirical results on contextual safety.",
-        "RELEVANCE": 5,
-        "NOVELTY": 7,
+        "NOVELTY": 6,
         "TAGS": [
             "Vision-Language Models",
-            "Safety & Robustness",
-            "Test-Time Adaptation"
+            "Multimodal Learning",
+            "Specialist Capabilities"
         ]
     },
-    "2612.29820": {
+    "2612.31562": {
         "authors": [
-            "Zhenbang Du",
-            "Kejing Xia",
-            "Junyu Zhang",
-            "Shenglong Yao",
-            "Zhiyi Shi",
-            "Zhiwei Zheng",
-            "Jun Luo",
-            "Xiangchi Yuan",
-            "Dachuan Shi",
-            "Qirui Jin",
-            "Wenke Lee"
+            "Joseph Killian Jr.",
+            "Youssef Ait Alama",
+            "Razvan Bunescu",
+            "Tomek Strzalkowski"
         ],
-        "title": "GEvol: Graph-Guided Benchmark Evolution for Terminal Agents",
-        "abstract": "arXiv:2612.29820v1 Announce Type: new  Abstract: As terminal agents become increasingly capable, fixed benchmarks may become less effective at distinguishing their performance. Evolving existing tasks introduces new challenges while preserving their original goals and verifiers. However, task complexity depends not only on the requirements introduced, but also on how they are connected through shared resources, operations, and states. Existing evolution methods provide limited guidance for using these dependencies when combining edits. To address this, we propose GEvol, a graph-guided framework for executable task evolution. GEvol constructs grounded task graphs from public task materials to capture dependencies among resources, operations, states, and goals, while a transformation library provides executable edits. By tracing the downstream effects of candidate edits and the dependencies of new requirements, GEvol identifies shared resources and operations to guide edit composition. Selected plans are compiled into consistent task instructions, environment changes, and executable checks. Each evolved task is validated by checking whether a separate constructor can produce a solution that passes both the original and added checks. An independent feedback agent then attempts the validated task, providing execution feedback to guide additional refinement. Experiments on Terminal-Bench 1.0 and 2.1 demonstrate that GEvol generates more challenging executable tasks than existing evolution methods. Our project page is available at https://zhenbangdu.github.io/gevol/.",
-        "arxiv_id": "2612.29820",
+        "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+        "abstract": "arXiv:2612.31562v1 Announce Type: new  Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environment. Existing benchmarks often isolate these properties, rather than combine them into one platform. Pirates of America (PoA) fills this gap by providing an open-source framework for evaluating backbone models and their harnesses in a complex and customizable naval environment. PoA encompasses a simulator that supports two rival teams competing to complete various tasks, and the infrastructure for testing models and harnesses in both single-player and adversarial scenarios, using both single- and multi-agent harnesses. This work presents the simulator's specifications, a suite of baseline harnesses, and results across multiple predefined game scenarios. We additionally utilize a rule extraction method that distills interpretable strategies from past traces of agent decision-making, which are then leveraged to improve performance in subsequent runs. Experimental evaluations surface failure modes that illustrate the importance of evaluating backbone LLMs in tandem with, and not separate from, the various harness components steering their agentic behavior. Overall, PoA offers a general-purpose platform for benchmarking agentic systems as new models, harnesses, and model capabilities emerge. Supplemental material, benchmark environment, and harnesses are available at https://github.com/yaitalam/Pirates-of-America.",
+        "arxiv_id": "2612.31562",
         "primary_category": "cs.AI",
         "categories": [
             "cs.AI"
         ],
-        "ARXIVID": "2612.29820",
-        "COMMENT": "Matches criterion 3 very closely: it builds a benchmark-evolution framework for terminal agents with executable task generation and validation.",
-        "RELEVANCE": 5,
-        "NOVELTY": 7,
-        "TAGS": [
-            "Benchmark & Evaluation",
-            "Agentic Tasks",
-            "Executable Environments"
-        ]
-    },
-    "2612.30350": {
-        "authors": [
-            "Lei Cui",
-            "Lixiang Lian"
-        ],
-        "title": "FedTASC: Global VLM Calibration and Tail-Aware Sampling for One-Shot Federated Active Learning",
-        "abstract": "arXiv:2612.30350v1 Announce Type: new  Abstract: Federated active learning (FAL) reduces annotation costs by selecting informative samples without sharing raw client data. However, sample selection becomes difficult when global long-tailed distributions and local client heterogene?ity coexist, particularly in one-shot cold-start settings where no initial labels or trained task classifiers are available to guide selection. We propose FedTASC, Federated Tail?Aware Sampling with Calibration, a VLM-assisted one-shot FAL framework. Specifically, FedTASC leverages a frozen vision-language model (VLM) to generate initial predic?tions and aggregates class-wise confidence statistics across clients to mitigate VLM prediction biases through global calibration. Based on the calibrated predictions, FedTASC estimates the global class distribution and jointly exploits global class rarity and local client specialization to al?locate annotation budgets, prioritizing globally rare but locally concentrated classes. Representative samples are then selected within each pseudo-labeled class for one shot annotation. Experiments across four datasets demon?strate that FedTASC improves tail-class accuracy by up to 17.26 percentage points while maintaining strong overall performance. Ablation studies further validate the bene?fits of global VLM calibration and tail-aware sampling in improving pseudo-label reliability, distribution estimation and classification performance.",
-        "arxiv_id": "2612.30350",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI",
-            "cs.CV"
-        ],
-        "ARXIVID": "2612.30350",
-        "COMMENT": "Matches criterion 4 moderately well: it uses a frozen vision-language model for federated active learning with calibration, which is an application of VLMs rather than a new foundation model.",
+        "ARXIVID": "2612.31562",
+        "COMMENT": "Closest to criterion 3: it introduces a new simulated environment for evaluating agentic systems in adversarial settings, which fits the simulator-related benchmark angle, though it is not classic embodied AI.",
         "RELEVANCE": 5,
         "NOVELTY": 6,
         "TAGS": [
-            "Vision-Language Model",
-            "Federated Learning",
-            "Active Learning"
+            "Simulation Benchmark",
+            "Multi-Agent Systems",
+            "Adversarial Dynamics"
         ]
     },
-    "2612.30014": {
+    "2612.34765": {
         "authors": [
-            "Wenxin Xu",
-            "Chen Jason Zhang",
-            "Xiao-Yong Wei",
-            "Yuanfeng Song"
+            "Xuan Dong",
+            "Huanyang Zheng",
+            "Tianhao Niu",
+            "Zhe Han",
+            "Yixuan Zhang",
+            "Xinda Liu",
+            "Lingtao Liang",
+            "Qiguang Chen",
+            "Qingfu Zhu",
+            "Wanxiang Che"
         ],
-        "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
-        "abstract": "arXiv:2612.30014v1 Announce Type: new  Abstract: The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-sided. Co-optimization is difficult because the policy and harness control separate strategies, yet each update changes the problem faced by the other. In this paper, we cast their interaction as a common-payoff game in which each side is improved against the other's current configuration. The idealized fixed point of this coupling is a mutual best response, a Nash equilibrium of this game. We therefore introduce DuetHarness, which implements this coupling by alternating learned updates analogous to approximate best-response steps. With the policy frozen, the editor learns to revise the harness from rollout feedback; with the harness fixed, the policy adapts to it by training against both the current and historical harnesses. Across three agent benchmarks with Qwen3.5-9B, DuetHarness consistently outperforms the corresponding vanilla agent and strong baselines. Ablations show that these gains rely on the alternating co-optimization rather than simply optimizing both sides. Our code is available at https://github.com/wxxv/DuetHarness.",
-        "arxiv_id": "2612.30014",
+        "title": "PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use",
+        "abstract": "arXiv:2612.34765v1 Announce Type: new  Abstract: Scientific research requires agents to retrieve literature, interpret multimodal content, and synthesize evidence across papers. However, we observe three main challenges in developing such agents: (1) the scarcity of high-quality multimodal tasks requiring cross-paper and cross-figure evidence integration, (2) the lack of reliable task verification and effective tool-use trajectories, and (3) the limited availability of capable scientific research agents. To address these challenges, we propose EviTrace, a pipeline that constructs complex, evidence-grounded research tasks through collaborative generation and verification, ensuring unambiguous visual references and essential evidence integration. We further collect verified tool-use trajectories through real-tool rollouts and systematic filtering. We train two \\textbf{PaperTrail agents by fine-tuning Qwen3.5-4B and Ministral 3 8B on these trajectories and then applying direct preference optimization. Both agents improve on their respective backbones across EpiBench, PaperMind, and the scientific-paper subset of MM-BrowseComp. The Qwen3.5 variant achieves state-of-the-art performance among the models up to 8B in our evaluation and outperforms the 35B Sage-A1.5 on three of four PaperMind tasks.",
+        "arxiv_id": "2612.34765",
         "primary_category": "cs.AI",
         "categories": [
             "cs.AI"
         ],
-        "ARXIVID": "2612.30014",
-        "COMMENT": "Matches criterion 3 partially: it proposes a new training/co-optimization method for LLM agents and their harness, but it is less clearly a benchmark or embodied system paper.",
+        "ARXIVID": "2612.34765",
+        "COMMENT": "No direct match to the listed criteria; it is an evidence-grounded scientific inquiry agent, which is related to tool-use MLLMs but not specifically to the requested embodied AI, spatial intelligence, or vision foundation model themes.",
+        "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Tool-Use Agents",
+            "Scientific QA",
+            "Multimodal Reasoning",
+            "Benchmark & Evaluation"
+        ]
+    },
+    "2612.32044": {
+        "authors": [
+            "Chengxiang Huang",
+            "Haopeng Zhang",
+            "Yuzhe Han",
+            "Rui Dai",
+            "Kaikui Liu",
+            "Xiangxiang Chu",
+            "Piotr Koniusz"
+        ],
+        "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+        "abstract": "arXiv:2612.32044v1 Announce Type: new  Abstract: Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
+        "arxiv_id": "2612.32044",
+        "primary_category": "cs.AI",
+        "categories": [
+            "cs.AI",
+            "cs.LG"
+        ],
+        "ARXIVID": "2612.32044",
+        "COMMENT": "No specific match to the criteria; it is relevant to multimodal learning and continual adaptation, but not to spatial intelligence, embodied AI benchmarks, or vision foundation models.",
+        "RELEVANCE": 3,
+        "NOVELTY": 6,
+        "TAGS": [
+            "Multimodal Learning",
+            "Continual Learning",
+            "Optimization"
+        ]
+    },
+    "2612.31800": {
+        "authors": [
+            "Saket Tiwari",
+            "Yao Qin"
+        ],
+        "title": "Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization",
+        "abstract": "arXiv:2612.31800v1 Announce Type: new  Abstract: A robotic agent that continually learns new tasks from pixel-based inputs must maintain the plasticity of deep neural networks that process high-dimensional observations. We show that existing methods based on regularizing neural network parameters to mitigate loss of plasticity remain insufficient in continual visual-control settings. We show that changing the optimizer from AdamW to Skewon (Solonko et al., 2026) mitigates the loss of plasticity. The Skewon optimizer constrains the parameter matrices of the deep neural network to the Stiefel manifold, meaning their columns are orthonormal. Prior work in continual reinforcement learning encourages this property through regularization, whereas Skewon enforces it as a hard constraint. We demonstrate continual learning from images for up to 100 million frames on locomotion tasks using the proximal policy optimization algorithm and Skewon. We further demonstrate its efficacy in simulated manipulation tasks. We introduce a new optimizer, Gram-Skewon, which preserves pretrained weight Gram matrices. We apply Gram-Skewon to continual behavior cloning for real-world manipulation tasks using the SO-101 robotic arm and demonstrate that it outperforms AdamW. Gram-Skewon achieves a 62% success rate versus 37% for AdamW in the real-world task chain.",
+        "arxiv_id": "2612.31800",
+        "primary_category": "cs.AI",
+        "categories": [
+            "cs.AI"
+        ],
+        "ARXIVID": "2612.31800",
+        "COMMENT": "Close to criterion 3: it is a robot learning paper with continual learning from pixels and simulated manipulation tasks, but the focus is optimizer/constrained optimization rather than a new embodied benchmark or a broader spatial intelligence method.",
         "RELEVANCE": 4,
-        "NOVELTY": 6,
+        "NOVELTY": 5,
         "TAGS": [
-            "LLM Agents",
-            "Policy Optimization",
-            "Agentic Systems"
+            "Continual Robot Learning",
+            "Pixel-Based Control",
+            "Optimization"
         ]
     },
-    "2612.31142": {
+    "2612.31962": {
         "authors": [
-            "Kuo-cheng Wu",
-            "Zexin Wei",
-            "Zijie Qiu",
-            "Tan Lee",
-            "Shuquan Ye",
-            "Zhihui Wang"
+            "Yiwei Zhang",
+            "Zhangyu Wang",
+            "Song Gao"
         ],
-        "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
-        "abstract": "arXiv:2612.31142v1 Announce Type: new  Abstract: LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, and justifies each with evidence. Mechanism recovery is scored against source-reported annotations, evidence support with mechanism-specific criteria (MechRubric), and both jointly with ES-nDCG@3. Neither chemistry-specialized models nor tool-augmented LLMs reliably outperform direct reasoning. We propose MechCAL, a planner-centered multi-agent loop that targets evidence gaps, collects structural and computational evidence, and audits each claim. Across three backbones, MechCAL improves ES-nDCG@3 by 40.4%-77.8% and Recall@3 by 31.1%-44.4% over direct reasoning.",
-        "arxiv_id": "2612.31142",
+        "title": "Linguistic Cartography: Metric Spatial and Hierarchical Platial Representations in Language Models",
+        "abstract": "arXiv:2612.31962v1 Announce Type: new  Abstract: Language models can encode where a place lies on the Earth's surface, but geographic representation is not only about the coordinate-based metric space. A city is also nested in a hierarchical platial structure: state/province, country, subregion and continent. We study how these two geographic forms coexist in the neural representations of language models. We build GPH-30K, a primary source of geographic hierarchy with 30,000 globally distributed populated places with both latitude/longitude information and a complete hierarchical/administrative path. This benchmark dataset supports metric spatial experiments and hierarchical platial experiments. On an open-weight Llama/Qwen model panel, coordinate probes recover latitude/longitude while hierarchy probes recover platial path from the same residual stream. Layer-wise parent-recovery maps show that the place hierarchy is not a single flat attribute: country-to-subregion relations emerge earlier, admin1-to-country relations peak late, and place-to-admin1 remains the hardest edge. Final-layer embedding geometry also varies by model family and generation: Qwen-2.5 models are consistently more spatial metric-leaning, whereas Llama and Qwen3 are closer to balanced or platial hierarchy-leaning, a family contrast well above a location-bootstrap noise floor. Finally, on a conflict diagnostic set HGCD where coordinate distance and administrative-tree distance make opposite predictions, smaller Qwen/Llama checkpoints are mostly spatial, while large Llama and Qwen checkpoints can become mixed or platial. These results support a coexistence view of linguistic cartography: language models contain both continuous metric spatial representations and discrete hierarchical platial representations, which emerge at different depths, are linearly separable in both directions under concept erasure, and dominate geometry under different contexts.",
+        "arxiv_id": "2612.31962",
         "primary_category": "cs.AI",
         "categories": [
             "cs.AI",
-            "cs.CL",
-            "physics.chem-ph"
+            "cs.CL"
         ],
-        "ARXIVID": "2612.31142",
-        "COMMENT": "Matches criterion 3 partially: it introduces a benchmark and method for evidence-guided scientific agents, but the domain is molecular photophysics rather than embodied AI or vision-language systems.",
+        "ARXIVID": "2612.31962",
+        "COMMENT": "No close match to criteria 1-4; this is about spatial and hierarchical representations in language models, which is interesting for spatial cognition but not embodied AI or vision-language modeling.",
         "RELEVANCE": 3,
         "NOVELTY": 6,
         "TAGS": [
-            "Scientific Agents",
+            "Spatial Representation",
+            "Language Models",
+            "Geographic Cognition"
+        ]
+    },
+    "2612.34164": {
+        "authors": [
+            "Weiwei Xu",
+            "Yihua Zhu",
+            "Hengzhi Ye",
+            "Weixu Qiao",
+            "Wei Wang",
+            "Wenbo Li",
+            "Kai Gao",
+            "Hao Huang",
+            "Yuzhen Shi",
+            "Minghui Zhou"
+        ],
+        "title": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
+        "abstract": "arXiv:2612.34164v1 Announce Type: new  Abstract: Coding agents are increasingly used to implement features and repair defects in existing software projects. Game projects make this work especially demanding: a single requirement often spans player input, physics, gameplay rules, object lifecycles, and visual feedback, so meeting it requires these systems to work together through shared runtime state and event sequences. To test whether coding agents can meet such complete game-development requirements, we introduce GRACE-Bench: 60 extension and repair tasks in existing Godot 2D projects, with 1,268 scored executable checks organized into gate, behavior, and integration layers. The layers cover execution prerequisites, designated mechanisms, and required cross-system interactions of the same task, so each answer is judged against its complete requirement and each failure is located in a layer. Among 12 models, the best resolves 42 of 60 tasks (70.0%). Of 325 submissions that pass every gate and behavior check, 220 pass every integration check, 103 have a measured integration failure (31.7%; task-resampling 95% interval 24.1--39.5%), and two have an unresolved integration outcome. The measured failures span 39 tasks and all 12 models. After removing the ten most frequently failed integration checks, 80 submissions still have a measured integration failure. Recorded runtime evidence and targeted replay link measured failures to unmet requirements and their gameplay consequences, showing the diagnostic value of the layered checks. Because the same scored checks apply to every answer for a task, GRACE-Bench can be rerun to test whether future agents genuinely improve at meeting complete development requirements.",
+        "arxiv_id": "2612.34164",
+        "primary_category": "cs.AI",
+        "categories": [
+            "cs.AI",
+            "cs.SE"
+        ],
+        "ARXIVID": "2612.34164",
+        "COMMENT": "Closest to criterion 3 only in a loose sense: it is a benchmark with layered simulation-like game tasks for coding agents, but it is not an embodied AI benchmark focused on novel embodied reasoning or perception.",
+        "RELEVANCE": 3,
+        "NOVELTY": 5,
+        "TAGS": [
             "Benchmark & Evaluation",
-            "Evidence Grounding"
-        ]
-    },
-    "2612.29955": {
-        "authors": [
-            "Wang Jingxin"
-        ],
-        "title": "Which Answers does Option Rotation fix? Reference-dependent Gains after Medical VLM Fine-tuning",
-        "abstract": "arXiv:2612.29955v1 Announce Type: new  Abstract: Aggregating answers across option orders can raise a model's test score. Does it also preserve the specific answers acquired during fine-tuning? We trace two successive decisions on 2,000 five-choice MedXpertQA-MM items, first from Qwen2.5-VL-3B to its PMC-VQA adaptation and then from the adapted model's original response to an aggregate over five cyclic orders. The aggregate corrects 174 errors and introduces 128, a gain of 2.30 percentage points (95% interval 0.60 to 4.00). Yet it recovers only 70 of 242 fine-tuning regressions while losing 106 of 245 newly correct answers. On these 487 items, the aggregate loses 36 correct responses against the original order but gains 32.2 in expectation against a uniformly selected single order. When we reserve the original order for grouping alone, pooling the other four orders still beats their single-order mean by 4.21 points. The corresponding contrast is uncertain on a smaller four-choice medical set. Across all five-choice items, pooling adds 0.99 points over a random single order (95% interval -0.18 to 2.16). These results distinguish the cost of replacing an existing answer from the value of combining multiple orders. We recommend reporting both comparisons alongside item-level gains and losses.",
-        "arxiv_id": "2612.29955",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2612.29955",
-        "COMMENT": "No close match to the requested criteria; this is an empirical analysis of option rotation in a medical VLM, which is relevant to VLM behavior but not one of the target themes.",
-        "RELEVANCE": 3,
-        "NOVELTY": 6,
-        "TAGS": [
-            "Medical VLMs",
-            "Evaluation",
-            "Decision Aggregation"
-        ]
-    },
-    "2612.31111": {
-        "authors": [
-            "Chenyu Wang",
-            "Yi Liu",
-            "Baoqing Li",
-            "Min Tu"
-        ],
-        "title": "Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding",
-        "abstract": "arXiv:2612.31111v1 Announce Type: new  Abstract: In drafter-free speculative decoding, n-gram frequencies can rank continuations from the prompt, prior output or a datastore correctly yet misallocate the draft budget. We prove that a continuous, strictly increasing map of edge scores preserves best-first allocation on all trees if and only if it is a power map. Even perfect sibling rankings can lose a factor of $K$ in expected accepted draft tokens. Errors in conditional acceptance probabilities along root paths bound this loss. To correct miscalibration across sources and depths, we introduce CalTree-LR, a 29-parameter model that predicts acceptance from retrieval and request-local features. It learns from annotation-free replays of target outputs. Applying the Qwen2.5-7B scorer unchanged to four other targets changes gains by -0.2 to +0.2 points relative to target-specific fits. A scorer fitted on chat also transfers to code. Source and depth discounts tuned per budget retain a median 28% of CalTree-LR's gain on HumanEval and 18% on CanItEdit versus 37% on Spec-Bench, falling below SSSD in up to 5 of 20 settings. Across five targets (1.5B to 32B) and every tested budget, CalTree-LR yields 2.6-6.5% more tokens per verification pass than SSSD on Spec-Bench and 4.5-24.5% more on copy-heavy code editing. Discounts tuned for this metric on the same replays recover 24-53% of the Spec-Bench gain. Normalizing CalTree-LR's probabilities over retrieved siblings preserves rankings but costs 1.3-5.0 points. In our main SGLang tests, CalTree-LR outperforms SSSD in 23 of 24 paired Spec-Bench runs (0.5-3.1% faster per load). On code editing it is 2.4-4.5% faster than SSSD and 1.2-3.1% faster than tuned discounts in every run. On Spec-Bench, CalTree-LR changes throughput by -0.3 to +1.4% relative to discounts, which build trees at native cost. Full-workload outputs are not always token-identical to autoregressive decoding.",
-        "arxiv_id": "2612.31111",
-        "primary_category": "cs.AI",
-        "categories": [
-            "cs.AI"
-        ],
-        "ARXIVID": "2612.31111",
-        "COMMENT": "Does not match the listed criteria directly, but is relevant to the friend\u2019s interest in clever statistical tricks for decoding and calibration.",
-        "RELEVANCE": 3,
-        "NOVELTY": 6,
-        "TAGS": [
-            "Speculative Decoding",
-            "Calibration",
-            "Efficiency"
+            "Game AI",
+            "Coding Agents"
         ]
     }
 }
