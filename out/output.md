@@ -661,7 +661,7 @@ details:not([open]) > .topic-heading::before {
 <main class="daily-arxiv">
   <section class="hero">
     <div>
-      <p class="eyebrow">Daily ArXiv / December 22, 2026</p>
+      <p class="eyebrow">Daily ArXiv / December 25, 2026</p>
       <h1>Personalized paper radar</h1>
       <p class="hero-copy">
         A focused reading queue selected from today's ArXiv feed, ranked by topic fit,
@@ -672,19 +672,19 @@ details:not([open]) > .topic-heading::before {
 
     <div class="metric">
       <span>Relevant papers</span>
-      <strong>8</strong>
+      <strong>9</strong>
     </div>
 
 
     <div class="metric">
       <span>Top score</span>
-      <strong>16</strong>
+      <strong>12</strong>
     </div>
 
 
     <div class="metric">
       <span>Average score</span>
-      <strong>10.6</strong>
+      <strong>8.9</strong>
     </div>
 
 
@@ -701,11 +701,11 @@ details:not([open]) > .topic-heading::before {
   <div class="cloud-grid">
     <article class="cloud-card">
       <h3>Today</h3>
-      <div class="word-cloud"><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">access</span><span class="cloud-word" style="font-size:2.77rem;opacity:1.0;color:color-mix(in srgb, var(--accent-2) 100%, var(--accent))" title="14 mentions">agent</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">backbone</span><span class="cloud-word" style="font-size:1.31rem;opacity:0.63;color:color-mix(in srgb, var(--accent-2) 25%, var(--accent))" title="5 mentions">behavior</span><span class="cloud-word" style="font-size:1.52rem;opacity:0.68;color:color-mix(in srgb, var(--accent-2) 36%, var(--accent))" title="6 mentions">check</span><span class="cloud-word" style="font-size:1.31rem;opacity:0.63;color:color-mix(in srgb, var(--accent-2) 25%, var(--accent))" title="5 mentions">complete</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">constraint</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">content</span><span class="cloud-word" style="font-size:1.71rem;opacity:0.73;color:color-mix(in srgb, var(--accent-2) 45%, var(--accent))" title="7 mentions">continual</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">digpro</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">emerge</span><span class="cloud-word" style="font-size:1.31rem;opacity:0.63;color:color-mix(in srgb, var(--accent-2) 25%, var(--accent))" title="5 mentions">environment</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">evidence</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">expert</span><span class="cloud-word" style="font-size:1.71rem;opacity:0.73;color:color-mix(in srgb, var(--accent-2) 45%, var(--accent))" title="7 mentions">failure</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">forgetting</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">four</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">gradient</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">guidance</span><span class="cloud-word" style="font-size:1.88rem;opacity:0.77;color:color-mix(in srgb, var(--accent-2) 55%, var(--accent))" title="8 mentions">harness</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">hierarchical</span><span class="cloud-word" style="font-size:1.88rem;opacity:0.77;color:color-mix(in srgb, var(--accent-2) 55%, var(--accent))" title="8 mentions">integration</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">language</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">llama</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">measured</span><span class="cloud-word" style="font-size:1.71rem;opacity:0.73;color:color-mix(in srgb, var(--accent-2) 45%, var(--accent))" title="7 mentions">multimodal</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">neural</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">optimizer</span><span class="cloud-word" style="font-size:1.52rem;opacity:0.68;color:color-mix(in srgb, var(--accent-2) 36%, var(--accent))" title="6 mentions">platial</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">project</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">question</span><span class="cloud-word" style="font-size:1.88rem;opacity:0.77;color:color-mix(in srgb, var(--accent-2) 55%, var(--accent))" title="8 mentions">qwen</span><span class="cloud-word" style="font-size:1.31rem;opacity:0.63;color:color-mix(in srgb, var(--accent-2) 25%, var(--accent))" title="5 mentions">requirement</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">research</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">rule</span><span class="cloud-word" style="font-size:1.31rem;opacity:0.63;color:color-mix(in srgb, var(--accent-2) 25%, var(--accent))" title="5 mentions">shared</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">skewon</span><span class="cloud-word" style="font-size:1.31rem;opacity:0.63;color:color-mix(in srgb, var(--accent-2) 25%, var(--accent))" title="5 mentions">skill</span><span class="cloud-word" style="font-size:1.52rem;opacity:0.68;color:color-mix(in srgb, var(--accent-2) 36%, var(--accent))" title="6 mentions">spatial</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">specialist</span><span class="cloud-word" style="font-size:1.08rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 13%, var(--accent))" title="4 mentions">support</span><span class="cloud-word" style="font-size:1.52rem;opacity:0.68;color:color-mix(in srgb, var(--accent-2) 36%, var(--accent))" title="6 mentions">trajectory</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">unified</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">visual</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">wherea</span></div>
+      <div class="word-cloud"><span class="cloud-word" style="font-size:1.23rem;opacity:0.61;color:color-mix(in srgb, var(--accent-2) 21%, var(--accent))" title="5 mentions">action</span><span class="cloud-word" style="font-size:2.77rem;opacity:1.0;color:color-mix(in srgb, var(--accent-2) 100%, var(--accent))" title="17 mentions">agent</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">arithmetic</span><span class="cloud-word" style="font-size:1.23rem;opacity:0.61;color:color-mix(in srgb, var(--accent-2) 21%, var(--accent))" title="5 mentions">chunk</span><span class="cloud-word" style="font-size:1.57rem;opacity:0.69;color:color-mix(in srgb, var(--accent-2) 38%, var(--accent))" title="7 mentions">clinical</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">control</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">cost</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">environment</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">example</span><span class="cloud-word" style="font-size:1.41rem;opacity:0.65;color:color-mix(in srgb, var(--accent-2) 30%, var(--accent))" title="6 mentions">experience</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">form</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">foundation</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">four</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">gemini</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">harness</span><span class="cloud-word" style="font-size:1.23rem;opacity:0.61;color:color-mix(in srgb, var(--accent-2) 21%, var(--accent))" title="5 mentions">interaction</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">intermediate</span><span class="cloud-word" style="font-size:1.23rem;opacity:0.61;color:color-mix(in srgb, var(--accent-2) 21%, var(--accent))" title="5 mentions">language</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">lookup</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">looped</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">matched</span><span class="cloud-word" style="font-size:1.23rem;opacity:0.61;color:color-mix(in srgb, var(--accent-2) 21%, var(--accent))" title="5 mentions">metaenv</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">must</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">operation</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">optimization</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">original</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">pass</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">people</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">platform</span><span class="cloud-word" style="font-size:1.71rem;opacity:0.73;color:color-mix(in srgb, var(--accent-2) 46%, var(--accent))" title="8 mentions">policy</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">program</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">real</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">reasoning</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">reply</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">same</span><span class="cloud-word" style="font-size:1.57rem;opacity:0.69;color:color-mix(in srgb, var(--accent-2) 38%, var(--accent))" title="7 mentions">skill</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">soim</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">spanning</span><span class="cloud-word" style="font-size:1.71rem;opacity:0.73;color:color-mix(in srgb, var(--accent-2) 46%, var(--accent))" title="8 mentions">step</span><span class="cloud-word" style="font-size:1.57rem;opacity:0.69;color:color-mix(in srgb, var(--accent-2) 38%, var(--accent))" title="7 mentions">success</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">trace</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">transformer</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">working</span><span class="cloud-word" style="font-size:1.04rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="4 mentions">world</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="3 mentions">zero</span></div>
     </article>
     <article class="cloud-card">
       <h3>Past month</h3>
-      <div class="word-cloud"><span class="cloud-word" style="font-size:1.74rem;opacity:0.74;color:color-mix(in srgb, var(--accent-2) 47%, var(--accent))" title="77 mentions">action</span><span class="cloud-word" style="font-size:2.77rem;opacity:1.0;color:color-mix(in srgb, var(--accent-2) 100%, var(--accent))" title="156 mentions">agent</span><span class="cloud-word" style="font-size:1.16rem;opacity:0.59;color:color-mix(in srgb, var(--accent-2) 18%, var(--accent))" title="45 mentions">answer</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 3%, var(--accent))" title="32 mentions">budget</span><span class="cloud-word" style="font-size:1.10rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 14%, var(--accent))" title="42 mentions">camera</span><span class="cloud-word" style="font-size:1.16rem;opacity:0.59;color:color-mix(in srgb, var(--accent-2) 18%, var(--accent))" title="45 mentions">change</span><span class="cloud-word" style="font-size:1.06rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 12%, var(--accent))" title="40 mentions">control</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 3%, var(--accent))" title="32 mentions">decision</span><span class="cloud-word" style="font-size:0.99rem;opacity:0.54;color:color-mix(in srgb, var(--accent-2) 9%, var(--accent))" title="37 mentions">dynamic</span><span class="cloud-word" style="font-size:1.14rem;opacity:0.58;color:color-mix(in srgb, var(--accent-2) 16%, var(--accent))" title="44 mentions">environment</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 3%, var(--accent))" title="32 mentions">error</span><span class="cloud-word" style="font-size:1.85rem;opacity:0.76;color:color-mix(in srgb, var(--accent-2) 53%, var(--accent))" title="84 mentions">evidence</span><span class="cloud-word" style="font-size:0.92rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 5%, var(--accent))" title="34 mentions">failure</span><span class="cloud-word" style="font-size:0.92rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 5%, var(--accent))" title="34 mentions">fixed</span><span class="cloud-word" style="font-size:0.92rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 5%, var(--accent))" title="34 mentions">four</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="30 mentions">frame</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="30 mentions">frozen</span><span class="cloud-word" style="font-size:0.85rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 1%, var(--accent))" title="31 mentions">future</span><span class="cloud-word" style="font-size:1.43rem;opacity:0.66;color:color-mix(in srgb, var(--accent-2) 31%, var(--accent))" title="59 mentions">generation</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="30 mentions">geometric</span><span class="cloud-word" style="font-size:0.99rem;opacity:0.54;color:color-mix(in srgb, var(--accent-2) 9%, var(--accent))" title="37 mentions">geometry</span><span class="cloud-word" style="font-size:0.89rem;opacity:0.52;color:color-mix(in srgb, var(--accent-2) 4%, var(--accent))" title="33 mentions">harness</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 3%, var(--accent))" title="32 mentions">inference</span><span class="cloud-word" style="font-size:1.20rem;opacity:0.6;color:color-mix(in srgb, var(--accent-2) 20%, var(--accent))" title="47 mentions">interaction</span><span class="cloud-word" style="font-size:0.94rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 6%, var(--accent))" title="35 mentions">joint</span><span class="cloud-word" style="font-size:0.89rem;opacity:0.52;color:color-mix(in srgb, var(--accent-2) 4%, var(--accent))" title="33 mentions">jointly</span><span class="cloud-word" style="font-size:0.89rem;opacity:0.52;color:color-mix(in srgb, var(--accent-2) 4%, var(--accent))" title="33 mentions">label</span><span class="cloud-word" style="font-size:1.61rem;opacity:0.7;color:color-mix(in srgb, var(--accent-2) 40%, var(--accent))" title="69 mentions">language</span><span class="cloud-word" style="font-size:1.61rem;opacity:0.7;color:color-mix(in srgb, var(--accent-2) 40%, var(--accent))" title="69 mentions">memory</span><span class="cloud-word" style="font-size:0.94rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 6%, var(--accent))" title="35 mentions">mllm</span><span class="cloud-word" style="font-size:1.10rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 14%, var(--accent))" title="42 mentions">motion</span><span class="cloud-word" style="font-size:1.30rem;opacity:0.62;color:color-mix(in srgb, var(--accent-2) 25%, var(--accent))" title="52 mentions">multimodal</span><span class="cloud-word" style="font-size:1.64rem;opacity:0.71;color:color-mix(in srgb, var(--accent-2) 42%, var(--accent))" title="71 mentions">object</span><span class="cloud-word" style="font-size:1.32rem;opacity:0.63;color:color-mix(in srgb, var(--accent-2) 26%, var(--accent))" title="53 mentions">observation</span><span class="cloud-word" style="font-size:1.03rem;opacity:0.55;color:color-mix(in srgb, var(--accent-2) 11%, var(--accent))" title="39 mentions">physical</span><span class="cloud-word" style="font-size:1.40rem;opacity:0.65;color:color-mix(in srgb, var(--accent-2) 30%, var(--accent))" title="57 mentions">point</span><span class="cloud-word" style="font-size:1.26rem;opacity:0.61;color:color-mix(in srgb, var(--accent-2) 23%, var(--accent))" title="50 mentions">policy</span><span class="cloud-word" style="font-size:1.16rem;opacity:0.59;color:color-mix(in srgb, var(--accent-2) 18%, var(--accent))" title="45 mentions">query</span><span class="cloud-word" style="font-size:1.20rem;opacity:0.6;color:color-mix(in srgb, var(--accent-2) 20%, var(--accent))" title="47 mentions">question</span><span class="cloud-word" style="font-size:0.85rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 1%, var(--accent))" title="31 mentions">qwen</span><span class="cloud-word" style="font-size:1.83rem;opacity:0.76;color:color-mix(in srgb, var(--accent-2) 52%, var(--accent))" title="83 mentions">reasoning</span><span class="cloud-word" style="font-size:0.99rem;opacity:0.54;color:color-mix(in srgb, var(--accent-2) 9%, var(--accent))" title="37 mentions">reconstruction</span><span class="cloud-word" style="font-size:0.85rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 1%, var(--accent))" title="31 mentions">reduce</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="30 mentions">reference</span><span class="cloud-word" style="font-size:1.18rem;opacity:0.59;color:color-mix(in srgb, var(--accent-2) 19%, var(--accent))" title="46 mentions">same</span><span class="cloud-word" style="font-size:0.85rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 1%, var(--accent))" title="31 mentions">scene</span><span class="cloud-word" style="font-size:1.14rem;opacity:0.58;color:color-mix(in srgb, var(--accent-2) 16%, var(--accent))" title="44 mentions">shared</span><span class="cloud-word" style="font-size:1.52rem;opacity:0.68;color:color-mix(in srgb, var(--accent-2) 36%, var(--accent))" title="64 mentions">spatial</span><span class="cloud-word" style="font-size:0.97rem;opacity:0.54;color:color-mix(in srgb, var(--accent-2) 7%, var(--accent))" title="36 mentions">step</span><span class="cloud-word" style="font-size:0.97rem;opacity:0.54;color:color-mix(in srgb, var(--accent-2) 7%, var(--accent))" title="36 mentions">supervision</span><span class="cloud-word" style="font-size:0.97rem;opacity:0.54;color:color-mix(in srgb, var(--accent-2) 7%, var(--accent))" title="36 mentions">support</span><span class="cloud-word" style="font-size:1.22rem;opacity:0.6;color:color-mix(in srgb, var(--accent-2) 21%, var(--accent))" title="48 mentions">target</span><span class="cloud-word" style="font-size:0.92rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 5%, var(--accent))" title="34 mentions">temporal</span><span class="cloud-word" style="font-size:1.78rem;opacity:0.75;color:color-mix(in srgb, var(--accent-2) 49%, var(--accent))" title="80 mentions">token</span><span class="cloud-word" style="font-size:1.18rem;opacity:0.59;color:color-mix(in srgb, var(--accent-2) 19%, var(--accent))" title="46 mentions">trajectory</span><span class="cloud-word" style="font-size:2.55rem;opacity:0.94;color:color-mix(in srgb, var(--accent-2) 89%, var(--accent))" title="137 mentions">video</span><span class="cloud-word" style="font-size:1.18rem;opacity:0.59;color:color-mix(in srgb, var(--accent-2) 19%, var(--accent))" title="46 mentions">view</span><span class="cloud-word" style="font-size:1.06rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 12%, var(--accent))" title="40 mentions">vision-language</span><span class="cloud-word" style="font-size:2.27rem;opacity:0.87;color:color-mix(in srgb, var(--accent-2) 74%, var(--accent))" title="114 mentions">visual</span><span class="cloud-word" style="font-size:1.75rem;opacity:0.74;color:color-mix(in srgb, var(--accent-2) 48%, var(--accent))" title="78 mentions">world</span></div>
+      <div class="word-cloud"><span class="cloud-word" style="font-size:1.72rem;opacity:0.73;color:color-mix(in srgb, var(--accent-2) 46%, var(--accent))" title="82 mentions">action</span><span class="cloud-word" style="font-size:2.77rem;opacity:1.0;color:color-mix(in srgb, var(--accent-2) 100%, var(--accent))" title="173 mentions">agent</span><span class="cloud-word" style="font-size:1.13rem;opacity:0.58;color:color-mix(in srgb, var(--accent-2) 16%, var(--accent))" title="46 mentions">answer</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 2%, var(--accent))" title="33 mentions">budget</span><span class="cloud-word" style="font-size:1.05rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 12%, var(--accent))" title="42 mentions">camera</span><span class="cloud-word" style="font-size:1.11rem;opacity:0.58;color:color-mix(in srgb, var(--accent-2) 15%, var(--accent))" title="45 mentions">change</span><span class="cloud-word" style="font-size:1.09rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 14%, var(--accent))" title="44 mentions">control</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="31 mentions">cost</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 2%, var(--accent))" title="33 mentions">decision</span><span class="cloud-word" style="font-size:0.95rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 7%, var(--accent))" title="37 mentions">dynamic</span><span class="cloud-word" style="font-size:1.17rem;opacity:0.59;color:color-mix(in srgb, var(--accent-2) 18%, var(--accent))" title="48 mentions">environment</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 2%, var(--accent))" title="33 mentions">error</span><span class="cloud-word" style="font-size:1.76rem;opacity:0.74;color:color-mix(in srgb, var(--accent-2) 48%, var(--accent))" title="85 mentions">evidence</span><span class="cloud-word" style="font-size:0.89rem;opacity:0.52;color:color-mix(in srgb, var(--accent-2) 3%, var(--accent))" title="34 mentions">failure</span><span class="cloud-word" style="font-size:0.84rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 1%, var(--accent))" title="32 mentions">fine-tuning</span><span class="cloud-word" style="font-size:0.93rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 6%, var(--accent))" title="36 mentions">fixed</span><span class="cloud-word" style="font-size:0.95rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 7%, var(--accent))" title="37 mentions">four</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="31 mentions">frozen</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="31 mentions">future</span><span class="cloud-word" style="font-size:1.36rem;opacity:0.64;color:color-mix(in srgb, var(--accent-2) 28%, var(--accent))" title="59 mentions">generation</span><span class="cloud-word" style="font-size:0.95rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 7%, var(--accent))" title="37 mentions">geometry</span><span class="cloud-word" style="font-size:0.95rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 7%, var(--accent))" title="37 mentions">harness</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 2%, var(--accent))" title="33 mentions">inference</span><span class="cloud-word" style="font-size:1.24rem;opacity:0.61;color:color-mix(in srgb, var(--accent-2) 22%, var(--accent))" title="52 mentions">interaction</span><span class="cloud-word" style="font-size:0.93rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 6%, var(--accent))" title="36 mentions">joint</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 2%, var(--accent))" title="33 mentions">jointly</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 2%, var(--accent))" title="33 mentions">label</span><span class="cloud-word" style="font-size:1.60rem;opacity:0.7;color:color-mix(in srgb, var(--accent-2) 40%, var(--accent))" title="74 mentions">language</span><span class="cloud-word" style="font-size:1.55rem;opacity:0.69;color:color-mix(in srgb, var(--accent-2) 38%, var(--accent))" title="71 mentions">memory</span><span class="cloud-word" style="font-size:0.91rem;opacity:0.52;color:color-mix(in srgb, var(--accent-2) 5%, var(--accent))" title="35 mentions">mllm</span><span class="cloud-word" style="font-size:1.05rem;opacity:0.56;color:color-mix(in srgb, var(--accent-2) 12%, var(--accent))" title="42 mentions">motion</span><span class="cloud-word" style="font-size:1.28rem;opacity:0.62;color:color-mix(in srgb, var(--accent-2) 23%, var(--accent))" title="54 mentions">multimodal</span><span class="cloud-word" style="font-size:1.55rem;opacity:0.69;color:color-mix(in srgb, var(--accent-2) 38%, var(--accent))" title="71 mentions">object</span><span class="cloud-word" style="font-size:1.30rem;opacity:0.62;color:color-mix(in srgb, var(--accent-2) 24%, var(--accent))" title="55 mentions">observation</span><span class="cloud-word" style="font-size:0.99rem;opacity:0.54;color:color-mix(in srgb, var(--accent-2) 9%, var(--accent))" title="39 mentions">physical</span><span class="cloud-word" style="font-size:1.35rem;opacity:0.64;color:color-mix(in srgb, var(--accent-2) 27%, var(--accent))" title="58 mentions">point</span><span class="cloud-word" style="font-size:1.35rem;opacity:0.64;color:color-mix(in srgb, var(--accent-2) 27%, var(--accent))" title="58 mentions">policy</span><span class="cloud-word" style="font-size:1.15rem;opacity:0.58;color:color-mix(in srgb, var(--accent-2) 17%, var(--accent))" title="47 mentions">query</span><span class="cloud-word" style="font-size:1.19rem;opacity:0.59;color:color-mix(in srgb, var(--accent-2) 19%, var(--accent))" title="49 mentions">question</span><span class="cloud-word" style="font-size:0.87rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 2%, var(--accent))" title="33 mentions">qwen</span><span class="cloud-word" style="font-size:1.79rem;opacity:0.75;color:color-mix(in srgb, var(--accent-2) 50%, var(--accent))" title="87 mentions">reasoning</span><span class="cloud-word" style="font-size:0.95rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 7%, var(--accent))" title="37 mentions">reconstruction</span><span class="cloud-word" style="font-size:0.84rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 1%, var(--accent))" title="32 mentions">reduce</span><span class="cloud-word" style="font-size:1.19rem;opacity:0.59;color:color-mix(in srgb, var(--accent-2) 19%, var(--accent))" title="49 mentions">same</span><span class="cloud-word" style="font-size:0.82rem;opacity:0.5;color:color-mix(in srgb, var(--accent-2) 0%, var(--accent))" title="31 mentions">scene</span><span class="cloud-word" style="font-size:1.11rem;opacity:0.58;color:color-mix(in srgb, var(--accent-2) 15%, var(--accent))" title="45 mentions">shared</span><span class="cloud-word" style="font-size:1.45rem;opacity:0.66;color:color-mix(in srgb, var(--accent-2) 32%, var(--accent))" title="64 mentions">spatial</span><span class="cloud-word" style="font-size:1.09rem;opacity:0.57;color:color-mix(in srgb, var(--accent-2) 14%, var(--accent))" title="44 mentions">step</span><span class="cloud-word" style="font-size:0.84rem;opacity:0.51;color:color-mix(in srgb, var(--accent-2) 1%, var(--accent))" title="32 mentions">success</span><span class="cloud-word" style="font-size:0.93rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 6%, var(--accent))" title="36 mentions">supervision</span><span class="cloud-word" style="font-size:0.95rem;opacity:0.53;color:color-mix(in srgb, var(--accent-2) 7%, var(--accent))" title="37 mentions">support</span><span class="cloud-word" style="font-size:1.22rem;opacity:0.6;color:color-mix(in srgb, var(--accent-2) 21%, var(--accent))" title="51 mentions">target</span><span class="cloud-word" style="font-size:0.89rem;opacity:0.52;color:color-mix(in srgb, var(--accent-2) 3%, var(--accent))" title="34 mentions">temporal</span><span class="cloud-word" style="font-size:1.72rem;opacity:0.73;color:color-mix(in srgb, var(--accent-2) 46%, var(--accent))" title="82 mentions">token</span><span class="cloud-word" style="font-size:1.15rem;opacity:0.58;color:color-mix(in srgb, var(--accent-2) 17%, var(--accent))" title="47 mentions">trajectory</span><span class="cloud-word" style="font-size:2.43rem;opacity:0.91;color:color-mix(in srgb, var(--accent-2) 83%, var(--accent))" title="140 mentions">video</span><span class="cloud-word" style="font-size:1.13rem;opacity:0.58;color:color-mix(in srgb, var(--accent-2) 16%, var(--accent))" title="46 mentions">view</span><span class="cloud-word" style="font-size:1.01rem;opacity:0.55;color:color-mix(in srgb, var(--accent-2) 10%, var(--accent))" title="40 mentions">vision-language</span><span class="cloud-word" style="font-size:2.13rem;opacity:0.84;color:color-mix(in srgb, var(--accent-2) 67%, var(--accent))" title="114 mentions">visual</span><span class="cloud-word" style="font-size:1.72rem;opacity:0.73;color:color-mix(in srgb, var(--accent-2) 46%, var(--accent))" title="82 mentions">world</span></div>
     </article>
   </div>
 
@@ -716,120 +716,71 @@ details:not([open]) > .topic-heading::before {
     <details class="category-section" open>
       <summary class="category-heading">
         <h3>cs.AI</h3>
-        <span>8 papers</span>
+        <span>9 papers</span>
       </summary>
 
     <details class="topic-section" open>
-      <summary class="topic-heading">Spatial Reasoning</summary>
+      <summary class="topic-heading">Embodied AI</summary>
       <div class="queue">
 
     <details class="paper-row" id="link0">
       <summary class="paper-row-summary">
         <span class="queue-index">1</span>
         <span class="paper-row-copy">
-          <strong>GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents</strong>
-          <small>Fengxiang Wang, Yueying Li, Mingshuo Chen, Qiuyang Yu, Haoxiang Xia, Boya Miao, Yajie Yang, Hao Chen, Haiyan Zhao, Wenjing Yang, Long Lan</small>
+          <strong>Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work</strong>
+          <small>Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang</small>
 
     <div class="topic-tags" aria-label="fine-grained topic tags">
-      <span class="topic-tag">Spatial Reasoning</span>
-<span class="topic-tag">Multimodal Agents</span>
+      <span class="topic-tag">Embodied AI</span>
 <span class="topic-tag">Benchmark &amp; Evaluation</span>
-<span class="topic-tag">Remote Sensing</span>
+<span class="topic-tag">Agent Behavior</span>
+<span class="topic-tag">Simulation</span>
     </div>
 
 
     <div class="category-tags" aria-label="arXiv categories">
       <span class="category-tag">cs.AI</span>
+<span class="category-tag">cs.CL</span>
+<span class="category-tag">cs.CY</span>
     </div>
 
         </span>
-        <span class="score-pill score-high">16</span>
+        <span class="score-pill score-mid">12</span>
       </summary>
       <div class="paper-row-detail">
         <div class="paper-row-meta">
-          <span>Paper 1 / arXiv:2612.32926</span>
-          <a class="paper-action" href="https://arxiv.org/abs/2612.32926">Open arXiv</a>
+          <span>Paper 1 / arXiv:2612.39769</span>
+          <a class="paper-action" href="https://arxiv.org/abs/2612.39769">Open arXiv</a>
         </div>
 
         <div class="paper-scores" aria-label="model scores">
-          <span>Relevance <strong>9</strong></span>
-          <span>Novelty <strong>7</strong></span>
+          <span>Relevance <strong>6</strong></span>
+          <span>Novelty <strong>6</strong></span>
         </div>
 
-        <p class="comment"><strong>Why selected:</strong> Matches criterion 1 very closely: it targets spatial understanding/spatial intelligence in remote-sensing multimodal agents, and also fits criterion 3 as a benchmark plus method paper for embodied-style spatial reasoning with tools.</p>
-        <p class="abstract">Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether agents find and carry out such guidance on UHR tasks remains unclear. We introduce GeoSkillBench, with 1,385 questions across 13 UHR tasks, a skill directory mixing 27 expert documents with 87 distractors, reference annotations of each question&#x27;s relevant procedures, and a shared geospatial tool environment. We compare agents without skills, with autonomous access to the directory, and with self-generated plans. GPT-5.6-Terra reads a full skill document on 91.12% of questions, whereas the two Qwen models do so on at most 4.91%, so access does not imply use. Paired trajectories show that guidance does not ensure execution: agents lose spatial scope, leave joint constraints unresolved, and miss temporal correspondence. Skill access raises task-averaged accuracy by only 0.51 to 2.19 points, as corrections are largely offset by regressions on other questions. These failures and regressions motivate GeoSkillAgent, which extracts procedural corrections from failed trajectories and adopts individual and merged library updates only when they improve validation accuracy without lowering held-out stability, keeping model parameters fixed. With GPT-5.6-Terra, it raises task-averaged accuracy from 44.09% to 46.53% and improves nine of the 13 tasks.</p>
+        <p class="comment"><strong>Why selected:</strong> Matches criterion 3 closely: it builds a simulated work/platform environment to test embodied-agent behavior in-context, with a new evaluation setup for psychology-style experiments on agents.</p>
+        <p class="abstract">Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct answer is uncertain, and brings out new ones: several agents help less in a hurry, as people do. Unlike people, they put a written rule before a human authority, and they rarely follow a majority that is clearly wrong. These results suggest that psychology experiments on agents should be disguised as unfamiliar tasks and embedded in ordinary work, and that agents may be more human-like than we think.</p>
       </div>
     </details>
 
-      </div>
-    </details>
-
-
-    <details class="topic-section" open>
-      <summary class="topic-heading">Vision-Language Models</summary>
-      <div class="queue">
 
     <details class="paper-row" id="link1">
       <summary class="paper-row-summary">
         <span class="queue-index">2</span>
         <span class="paper-row-copy">
-          <strong>SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models</strong>
-          <small>SingVL Team, Yichen Bai, Jialun Cai, Zhihao Chen, Liangbo He, Yan Hong, Lan Li, Siyuan Li, Wei Li, Yan Li, Zongyi Li, Zhongcai Lyu, Chuanbiao Song, Taoyang Wang, Chao Xu, Zeyu Yan, Xiaofei Yin, Linhan Cao, Xinran Duan, Yatai Li, Zhiheng Li, Ziheng Peng, Haozhan Shen, Lai Wei, Beibei Zhang, Yunxiang Zhang, Yujie Zhou, Jun Lan, Weiqiang Wang, Shuheng Zhou, Huijia Zhu</small>
+          <strong>The Harness: One Agent Harness for Anything that Acts</strong>
+          <small>Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, Weiyang Jin, Yuwei Niu, Ye Li, Jiechen Zhang, Yinpei Dai, Yunhao Luo, Wenhao Chai, Xuweiyi Chen, Ziwei Liu, Stella X. Yu</small>
 
     <div class="topic-tags" aria-label="fine-grained topic tags">
-      <span class="topic-tag">Vision-Language Models</span>
-<span class="topic-tag">Multimodal Learning</span>
-<span class="topic-tag">Specialist Capabilities</span>
+      <span class="topic-tag">Embodied AI</span>
+<span class="topic-tag">Agent Architecture</span>
+<span class="topic-tag">Benchmark &amp; Evaluation</span>
     </div>
 
 
     <div class="category-tags" aria-label="arXiv categories">
       <span class="category-tag">cs.AI</span>
-    </div>
-
-        </span>
-        <span class="score-pill score-high">14</span>
-      </summary>
-      <div class="paper-row-detail">
-        <div class="paper-row-meta">
-          <span>Paper 2 / arXiv:2612.33738</span>
-          <a class="paper-action" href="https://arxiv.org/abs/2612.33738">Open arXiv</a>
-        </div>
-
-        <div class="paper-scores" aria-label="model scores">
-          <span>Relevance <strong>8</strong></span>
-          <span>Novelty <strong>6</strong></span>
-        </div>
-
-        <p class="comment"><strong>Why selected:</strong> Strong match to criterion 2: this is a new vision-language model that aims to unify and strengthen specialist capabilities in VLMs.</p>
-        <p class="abstract">General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general capabilities while strengthening and integrating specialist abilities in perception, reasoning, and cognition, and supports rule-guided fast-slow cooperative assessment. Its four-stage construction loop begins with specialist strengthening: targeted problem solving across eight expert tracks develops expertise and supervision sources. Expert-augmented supervised fine-tuning (SFT) uses demonstrations to establish shared task behavior, narrow the expert--student gap, and prepare a stronger student. Multi-teacher on-policy distillation (MOPD) then combines task-routed data and teacher distributions to supervise student-generated trajectories, consolidating and improving capabilities with general-retention guidance rather than merging expert weights. Multidimensional evaluation and attribution examine specialist gains, transfer into the unified model, and general-capability retention, locating errors to guide the next iteration. The unified model serves general multimodal tasks and rule-guided assessment through complementary fast judgments and slower evidence-based analysis; RI-Mask shares content computation across isolated rule branches for multi-rule fast inference only. Content safety provides a demanding application, adding refusal calibration and safety-knowledge continual pre-training to form a six-stage adaptation loop. The first-page comparison covers 107 evaluation configurations across four categories: Public General, Public Safety, In-House Specialist, and End-to-End Content Moderation. The final SingVL model outperforms its foundation in all four category means.</p>
-      </div>
-    </details>
-
-      </div>
-    </details>
-
-
-    <details class="topic-section" open>
-      <summary class="topic-heading">Simulation Benchmark</summary>
-      <div class="queue">
-
-    <details class="paper-row" id="link2">
-      <summary class="paper-row-summary">
-        <span class="queue-index">3</span>
-        <span class="paper-row-copy">
-          <strong>Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios</strong>
-          <small>Joseph Killian Jr., Youssef Ait Alama, Razvan Bunescu, Tomek Strzalkowski</small>
-
-    <div class="topic-tags" aria-label="fine-grained topic tags">
-      <span class="topic-tag">Simulation Benchmark</span>
-<span class="topic-tag">Multi-Agent Systems</span>
-<span class="topic-tag">Adversarial Dynamics</span>
-    </div>
-
-
-    <div class="category-tags" aria-label="arXiv categories">
-      <span class="category-tag">cs.AI</span>
+<span class="category-tag">cs.CV</span>
     </div>
 
         </span>
@@ -837,40 +788,32 @@ details:not([open]) > .topic-heading::before {
       </summary>
       <div class="paper-row-detail">
         <div class="paper-row-meta">
-          <span>Paper 3 / arXiv:2612.31562</span>
-          <a class="paper-action" href="https://arxiv.org/abs/2612.31562">Open arXiv</a>
+          <span>Paper 2 / arXiv:2612.39739</span>
+          <a class="paper-action" href="https://arxiv.org/abs/2612.39739">Open arXiv</a>
         </div>
 
         <div class="paper-scores" aria-label="model scores">
-          <span>Relevance <strong>5</strong></span>
-          <span>Novelty <strong>6</strong></span>
+          <span>Relevance <strong>6</strong></span>
+          <span>Novelty <strong>5</strong></span>
         </div>
 
-        <p class="comment"><strong>Why selected:</strong> Closest to criterion 3: it introduces a new simulated environment for evaluating agentic systems in adversarial settings, which fits the simulator-related benchmark angle, though it is not classic embodied AI.</p>
-        <p class="abstract">Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environment. Existing benchmarks often isolate these properties, rather than combine them into one platform. Pirates of America (PoA) fills this gap by providing an open-source framework for evaluating backbone models and their harnesses in a complex and customizable naval environment. PoA encompasses a simulator that supports two rival teams competing to complete various tasks, and the infrastructure for testing models and harnesses in both single-player and adversarial scenarios, using both single- and multi-agent harnesses. This work presents the simulator&#x27;s specifications, a suite of baseline harnesses, and results across multiple predefined game scenarios. We additionally utilize a rule extraction method that distills interpretable strategies from past traces of agent decision-making, which are then leveraged to improve performance in subsequent runs. Experimental evaluations surface failure modes that illustrate the importance of evaluating backbone LLMs in tandem with, and not separate from, the various harness components steering their agentic behavior. Overall, PoA offers a general-purpose platform for benchmarking agentic systems as new models, harnesses, and model capabilities emerge. Supplemental material, benchmark environment, and harnesses are available at https://github.com/yaitalam/Pirates-of-America.</p>
+        <p class="comment"><strong>Why selected:</strong> Matches criterion 3 very closely: an embodied agent platform/harness for acting in pixels across robots, GUI, and Minecraft, with new control architecture and benchmark results.</p>
+        <p class="abstract">Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodiment. Every decision is ordered code, then learned policy, then language model: the model writes programs that perceive, act, and check their own results; programs call learned action models as bounded skills; agent-written guards react at every step without querying the model; and a fixed shield checks every command. Models, skills, tools, embodiments, and benchmarks enter through configuration. In its Max setting, The Harness reaches 72.12 Score (64.58% SR) across all 34 non-Open RoboDojo tasks in four dimensions using compiled skill programs with SAM 3 perception and joint control, and achieves 59.4% success on OSWorld (+13.0 pp over 46.4% for the GUI policy alone). In Minecraft, starting from an empty inventory on an unseen seed with zero game commands, The Harness defeats the Ender Dragon in a single run in 46 min 02 s with zero deaths, with its reflex tree responding in 0.001 s median against 2.25 s for a median model reply.</p>
       </div>
     </details>
 
-      </div>
-    </details>
 
-
-    <details class="topic-section" open>
-      <summary class="topic-heading">Tool-Use Agents</summary>
-      <div class="queue">
-
-    <details class="paper-row" id="link3">
+    <details class="paper-row" id="link4">
       <summary class="paper-row-summary">
-        <span class="queue-index">4</span>
+        <span class="queue-index">5</span>
         <span class="paper-row-copy">
-          <strong>PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use</strong>
-          <small>Xuan Dong, Huanyang Zheng, Tianhao Niu, Zhe Han, Yixuan Zhang, Xinda Liu, Lingtao Liang, Qiguang Chen, Qingfu Zhu, Wanxiang Che</small>
+          <strong>MetaEnv: Learning to Build an Agent-Native World</strong>
+          <small>Zihao Li, Sirui Chen, Xuying Ning, Tianxin Wei, Xiyuan Yang, Jingrui He</small>
 
     <div class="topic-tags" aria-label="fine-grained topic tags">
-      <span class="topic-tag">Tool-Use Agents</span>
-<span class="topic-tag">Scientific QA</span>
-<span class="topic-tag">Multimodal Reasoning</span>
-<span class="topic-tag">Benchmark &amp; Evaluation</span>
+      <span class="topic-tag">Embodied AI</span>
+<span class="topic-tag">Environment Adaptation</span>
+<span class="topic-tag">Agent Frameworks</span>
     </div>
 
 
@@ -883,17 +826,17 @@ details:not([open]) > .topic-heading::before {
       </summary>
       <div class="paper-row-detail">
         <div class="paper-row-meta">
-          <span>Paper 4 / arXiv:2612.34765</span>
-          <a class="paper-action" href="https://arxiv.org/abs/2612.34765">Open arXiv</a>
+          <span>Paper 5 / arXiv:2612.39189</span>
+          <a class="paper-action" href="https://arxiv.org/abs/2612.39189">Open arXiv</a>
         </div>
 
         <div class="paper-scores" aria-label="model scores">
-          <span>Relevance <strong>3</strong></span>
-          <span>Novelty <strong>6</strong></span>
+          <span>Relevance <strong>4</strong></span>
+          <span>Novelty <strong>5</strong></span>
         </div>
 
-        <p class="comment"><strong>Why selected:</strong> No direct match to the listed criteria; it is an evidence-grounded scientific inquiry agent, which is related to tool-use MLLMs but not specifically to the requested embodied AI, spatial intelligence, or vision foundation model themes.</p>
-        <p class="abstract">Scientific research requires agents to retrieve literature, interpret multimodal content, and synthesize evidence across papers. However, we observe three main challenges in developing such agents: (1) the scarcity of high-quality multimodal tasks requiring cross-paper and cross-figure evidence integration, (2) the lack of reliable task verification and effective tool-use trajectories, and (3) the limited availability of capable scientific research agents. To address these challenges, we propose EviTrace, a pipeline that constructs complex, evidence-grounded research tasks through collaborative generation and verification, ensuring unambiguous visual references and essential evidence integration. We further collect verified tool-use trajectories through real-tool rollouts and systematic filtering. We train two \textbf{PaperTrail agents by fine-tuning Qwen3.5-4B and Ministral 3 8B on these trajectories and then applying direct preference optimization. Both agents improve on their respective backbones across EpiBench, PaperMind, and the scientific-paper subset of MM-BrowseComp. The Qwen3.5 variant achieves state-of-the-art performance among the models up to 8B in our evaluation and outperforms the 35B Sage-A1.5 on three of four PaperMind tasks.</p>
+        <p class="comment"><strong>Why selected:</strong> Matches criterion 3: it introduces a new agent-oriented environment adaptation framework, focusing on building environments better suited for agents.</p>
+        <p class="abstract">While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance.</p>
       </div>
     </details>
 
@@ -902,25 +845,27 @@ details:not([open]) > .topic-heading::before {
 
 
     <details class="topic-section" open>
-      <summary class="topic-heading">Multimodal Learning</summary>
+      <summary class="topic-heading">Reasoning</summary>
       <div class="queue">
 
-    <details class="paper-row" id="link4">
+    <details class="paper-row" id="link2">
       <summary class="paper-row-summary">
-        <span class="queue-index">5</span>
+        <span class="queue-index">3</span>
         <span class="paper-row-copy">
-          <strong>Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</strong>
-          <small>Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz</small>
+          <strong>Reversal Blocking: Which Steps Must Stay in a Transformer&#x27;s Chain of Thought?</strong>
+          <small>Boxuan Jiang, Lingyu Li, Yingyuan Pu, Yang Yao, Yan Teng, Xia Hu</small>
 
     <div class="topic-tags" aria-label="fine-grained topic tags">
-      <span class="topic-tag">Multimodal Learning</span>
-<span class="topic-tag">Continual Learning</span>
-<span class="topic-tag">Optimization</span>
+      <span class="topic-tag">Reasoning</span>
+<span class="topic-tag">Chain-of-Thought</span>
+<span class="topic-tag">Transformer Mechanics</span>
+<span class="topic-tag">Mechanistic Analysis</span>
     </div>
 
 
     <div class="category-tags" aria-label="arXiv categories">
       <span class="category-tag">cs.AI</span>
+<span class="category-tag">cs.CL</span>
 <span class="category-tag">cs.LG</span>
     </div>
 
@@ -929,8 +874,8 @@ details:not([open]) > .topic-heading::before {
       </summary>
       <div class="paper-row-detail">
         <div class="paper-row-meta">
-          <span>Paper 5 / arXiv:2612.32044</span>
-          <a class="paper-action" href="https://arxiv.org/abs/2612.32044">Open arXiv</a>
+          <span>Paper 3 / arXiv:2612.38583</span>
+          <a class="paper-action" href="https://arxiv.org/abs/2612.38583">Open arXiv</a>
         </div>
 
         <div class="paper-scores" aria-label="model scores">
@@ -938,8 +883,8 @@ details:not([open]) > .topic-heading::before {
           <span>Novelty <strong>6</strong></span>
         </div>
 
-        <p class="comment"><strong>Why selected:</strong> No specific match to the criteria; it is relevant to multimodal learning and continual adaptation, but not to spatial intelligence, embodied AI benchmarks, or vision foundation models.</p>
-        <p class="abstract">Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.</p>
+        <p class="comment"><strong>Why selected:</strong> No close match to the listed criteria; it studies chain-of-thought computation and reversal blocking in Transformers, which is relevant to reasoning but not specifically to the requested vision/embodied/spatial criteria.</p>
+        <p class="abstract">When must a language model write down an intermediate result to continue reasoning? We identify Reversal Blocking, a widespread asymmetry in reasoning without chain-of-thought (CoT). Along the same numerical trajectory, swapping which operation comes first (a lookup or a modular addition) drops accuracy from 76.5% to 16.0% in a looped model and 82.0% to 14.5% in a 27B non-looped model, even when a looped model chains six consecutive lookups in one forward pass. Across 31 Transformers from 13 families, every model blocks on some operation; 21 models from 10 families spanning a 250-fold parameter range stall on the same elementary arithmetic. Reversal Blocking exposes a gap between computing a result and reusing it. Internal serial composition requires intermediate results to form early enough and in a reusable representation. In the non-looped Transformers we inspect, most exact arithmetic emerges only in the final quarter of layers; in the two looped Transformers we analyze, it either completes after all loops end or fails to enter a reusable cross-pass state, so extra passes do not help. Invoking the model&#x27;s own arithmetic module early and writing its result back into the loop restores composition with zero intermediate tokens. This distinction predicts which steps can vanish from CoT. After lightweight fine-tuning, a looped model (unlike a standard LLM) omits progressively more steps as passes grow while preserving accuracy. Yet which steps vanish matters: under an identical six-token budget on matched three-step chains, replacing the retained arithmetic result with a lookup drops accuracy from 100% to 37.5%. More broadly, a model&#x27;s computational limits impose two nested structural lower bounds on CoT monitorability for accurate reasoning: some computations must leave their result on the page, while others must unfold their working across steps.</p>
       </div>
     </details>
 
@@ -948,19 +893,66 @@ details:not([open]) > .topic-heading::before {
 
 
     <details class="topic-section" open>
-      <summary class="topic-heading">Continual Robot Learning</summary>
+      <summary class="topic-heading">Multimodal LLM</summary>
+      <div class="queue">
+
+    <details class="paper-row" id="link3">
+      <summary class="paper-row-summary">
+        <span class="queue-index">4</span>
+        <span class="paper-row-copy">
+          <strong>Imagining: Text-Only Training for Streaming Omni-Modal Interaction</strong>
+          <small>Haolin He, Zheqi Dai, Yuan Feng, Kexin Huang, Yudi Shi, Qi Chen, Dongchao Yang, Ziyue Jiang, Qize Yang, Hangrui Hu, Yunfei Chu, Qiuqiang Kong</small>
+
+    <div class="topic-tags" aria-label="fine-grained topic tags">
+      <span class="topic-tag">Multimodal LLM</span>
+<span class="topic-tag">Streaming Interaction</span>
+<span class="topic-tag">Audio-Visual Learning</span>
+    </div>
+
+
+    <div class="category-tags" aria-label="arXiv categories">
+      <span class="category-tag">cs.AI</span>
+<span class="category-tag">eess.AS</span>
+<span class="category-tag">eess.IV</span>
+    </div>
+
+        </span>
+        <span class="score-pill score-low">9</span>
+      </summary>
+      <div class="paper-row-detail">
+        <div class="paper-row-meta">
+          <span>Paper 4 / arXiv:2612.38500</span>
+          <a class="paper-action" href="https://arxiv.org/abs/2612.38500">Open arXiv</a>
+        </div>
+
+        <div class="paper-scores" aria-label="model scores">
+          <span>Relevance <strong>5</strong></span>
+          <span>Novelty <strong>4</strong></span>
+        </div>
+
+        <p class="comment"><strong>Why selected:</strong> Matches criterion 2: it trains a streaming omni-modal interaction model, i.e., a new MLLM-style system for chunked audio/video/text interaction.</p>
+        <p class="abstract">A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from successive chunks of text descriptions. Each chunk is paired with a target reply or a silence marker. At inference, this instruction is removed, and real video and audio are processed by the original encoders. We convert turn-based Qwen3-Omni into a SOIM by fine-tuning its language component with Imagining on 36,000 text-only dialogues. Our model outperforms four open-source SOIMs on five of six benchmarks.</p>
+      </div>
+    </details>
+
+      </div>
+    </details>
+
+
+    <details class="topic-section" open>
+      <summary class="topic-heading">LLM Agents</summary>
       <div class="queue">
 
     <details class="paper-row" id="link5">
       <summary class="paper-row-summary">
         <span class="queue-index">6</span>
         <span class="paper-row-copy">
-          <strong>Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization</strong>
-          <small>Saket Tiwari, Yao Qin</small>
+          <strong>Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces</strong>
+          <small>QingChang Ma, Hui Ma, Fei Xing, Yang Xu, Yang Jiao</small>
 
     <div class="topic-tags" aria-label="fine-grained topic tags">
-      <span class="topic-tag">Continual Robot Learning</span>
-<span class="topic-tag">Pixel-Based Control</span>
+      <span class="topic-tag">LLM Agents</span>
+<span class="topic-tag">Skill Learning</span>
 <span class="topic-tag">Optimization</span>
     </div>
 
@@ -970,21 +962,59 @@ details:not([open]) > .topic-heading::before {
     </div>
 
         </span>
-        <span class="score-pill score-low">9</span>
+        <span class="score-pill score-low">8</span>
       </summary>
       <div class="paper-row-detail">
         <div class="paper-row-meta">
-          <span>Paper 6 / arXiv:2612.31800</span>
-          <a class="paper-action" href="https://arxiv.org/abs/2612.31800">Open arXiv</a>
+          <span>Paper 6 / arXiv:2612.38377</span>
+          <a class="paper-action" href="https://arxiv.org/abs/2612.38377">Open arXiv</a>
         </div>
 
         <div class="paper-scores" aria-label="model scores">
-          <span>Relevance <strong>4</strong></span>
+          <span>Relevance <strong>3</strong></span>
           <span>Novelty <strong>5</strong></span>
         </div>
 
-        <p class="comment"><strong>Why selected:</strong> Close to criterion 3: it is a robot learning paper with continual learning from pixels and simulated manipulation tasks, but the focus is optimizer/constrained optimization rather than a new embodied benchmark or a broader spatial intelligence method.</p>
-        <p class="abstract">A robotic agent that continually learns new tasks from pixel-based inputs must maintain the plasticity of deep neural networks that process high-dimensional observations. We show that existing methods based on regularizing neural network parameters to mitigate loss of plasticity remain insufficient in continual visual-control settings. We show that changing the optimizer from AdamW to Skewon (Solonko et al., 2026) mitigates the loss of plasticity. The Skewon optimizer constrains the parameter matrices of the deep neural network to the Stiefel manifold, meaning their columns are orthonormal. Prior work in continual reinforcement learning encourages this property through regularization, whereas Skewon enforces it as a hard constraint. We demonstrate continual learning from images for up to 100 million frames on locomotion tasks using the proximal policy optimization algorithm and Skewon. We further demonstrate its efficacy in simulated manipulation tasks. We introduce a new optimizer, Gram-Skewon, which preserves pretrained weight Gram matrices. We apply Gram-Skewon to continual behavior cloning for real-world manipulation tasks using the SO-101 robotic arm and demonstrate that it outperforms AdamW. Gram-Skewon achieves a 62% success rate versus 37% for AdamW in the real-world task chain.</p>
+        <p class="comment"><strong>Why selected:</strong> Matches criterion 3: it proposes a new method for learning reusable agent skills from execution traces, though it is not specifically embodied AI or spatial understanding.</p>
+        <p class="abstract">Large Language Model (LLM) agents are increasingly deployed in long-horizon tasks, yet static parametric knowledge limits their adaptability. Distilling reusable skills from execution traces is promising, but existing methods rely on local heuristics that poorly reflect downstream utility and decouple trace retention from skill updating without provenance control, accumulating noisy, redundant, or conflicting knowledge. To address this, we propose Trace-guided Bilevel Skill Learning (TBS), an optimization-driven framework whose upper level retains high-value, non-redundant traces guided by deployment feedback, while its lower level determines skill additions, deletions, and revisions under evidence-support and edit-compatibility constraints. Exploiting the piecewise-affine lower-level structure, we recast TBS as a response-constrained single-level problem and develop a cutting-plane algorithm with region verification, cut maintenance, and theoretical guarantees. Across diverse benchmarks and LLM backbones, TBS consistently improves task performance with broad cross-model applicability and superior optimization efficiency.</p>
+      </div>
+    </details>
+
+
+    <details class="paper-row" id="link8">
+      <summary class="paper-row-summary">
+        <span class="queue-index">9</span>
+        <span class="paper-row-copy">
+          <strong>AdaMem: Adaptive Memory Selection and Ordering for LLM Agents via Reinforcement Learning</strong>
+          <small>Xiaolong Sun, Liang Chen</small>
+
+    <div class="topic-tags" aria-label="fine-grained topic tags">
+      <span class="topic-tag">LLM Agents</span>
+<span class="topic-tag">Memory Selection</span>
+<span class="topic-tag">Reinforcement Learning</span>
+    </div>
+
+
+    <div class="category-tags" aria-label="arXiv categories">
+      <span class="category-tag">cs.AI</span>
+    </div>
+
+        </span>
+        <span class="score-pill score-low">7</span>
+      </summary>
+      <div class="paper-row-detail">
+        <div class="paper-row-meta">
+          <span>Paper 9 / arXiv:2612.38351</span>
+          <a class="paper-action" href="https://arxiv.org/abs/2612.38351">Open arXiv</a>
+        </div>
+
+        <div class="paper-scores" aria-label="model scores">
+          <span>Relevance <strong>3</strong></span>
+          <span>Novelty <strong>4</strong></span>
+        </div>
+
+        <p class="comment"><strong>Why selected:</strong> Matches criterion 3 loosely: it improves LLM-agent memory selection and ordering, which can help embodied or long-horizon agents, but it is not specifically embodied AI.</p>
+        <p class="abstract">Large language model (LLM) agents have limited space for past experience in their prompts. Similar examples may repeat information, and the order of examples can affect performance. We propose AdaMem, which retrieves candidate memories and uses a Transformer pointer policy to select and order distinct examples for a frozen LLM. We train the selector from task outcomes using Self-Verification Group Relative Policy Optimization (SV-GRPO). SV-GRPO rewards task success and diversity and gives extra credit to successful sequences that the selector was less likely to choose. It normalizes the three signals separately and adjusts their weights using smoothed within-group variation while keeping their sum fixed. With Qwen3-32B-Instruct, AdaMem leads the compared methods on seven benchmarks. Compared with Memento, it raises the success rate on ALFWorld from 53.2% to 54.6% and SARI on BREAK from 84.2 to 87.6. It also leads on AIME-25, MMLU-Pro and LiveCodeBench v5 with two additional backbones. Ablations indicate that both sequential selection and presentation order contribute to performance.</p>
       </div>
     </details>
 
@@ -993,72 +1023,25 @@ details:not([open]) > .topic-heading::before {
 
 
     <details class="topic-section" open>
-      <summary class="topic-heading">Spatial Representation</summary>
+      <summary class="topic-heading">Multimodal LLM Evaluation</summary>
       <div class="queue">
 
     <details class="paper-row" id="link6">
       <summary class="paper-row-summary">
         <span class="queue-index">7</span>
         <span class="paper-row-copy">
-          <strong>Linguistic Cartography: Metric Spatial and Hierarchical Platial Representations in Language Models</strong>
-          <small>Yiwei Zhang, Zhangyu Wang, Song Gao</small>
+          <strong>Capabilities of Gemini 4 in Medicine</strong>
+          <small>Samuel Schmidgall, Valentin Li\&#x27;{e}vin, Lin Yang, Ningren Han, Anil Palepu, Wei-Hung Weng, Debanshu Das, Feng Li, Jun Cheng, Mike Schaekermann, Jihyeon Lee, Po-Hsuan Cameron Chen, Yongshuo Zong, Ellery Wulczyn, Ines Mezerreg, Theo Guidroz, Th\&#x27;{e}o Moutakanni, Ulysse Marteau-Ferey, Charlotte Caucheteux, Antonin Dauvin, Maxime Kayser, Min Woo Sun, Alex Bijamov, Alex Castro-Ros, Flavien Prost, James Atwood, Tim Strother, Alvin Rajkomar, Andrew Marshall, Thi Avrahami, Kate Olszewska, I\~{n}aki Iturrate, Dillon Obika, Yun Liu, Cheng-Chun Lee, Beltr\&#x27;{a}n Labrador, Abbi Ward, Anca Stefanoiu, Lu Yang, Divy Thakkar, Pablo Duque, Patrick Siegler, Supriya Vijay, Jonathan Krause, Jeremy Lai, Bhawesh Kumar, Qinghan Xue, Jimmy Hu, Jonas Kemp, Pavlos Kollias, Christopher Semturs, Peggy Bui, Jay Hartford, Justin Chen, Nichole Young-Lin, Dave Steiner, Julian Acosta, Nnamdi Ezeanochie, Lily Sooklal, Nina Gonzalez, Hannah Lawrence, Xin Liu, Daniel McDuff, Samuel Jacob Margolis, Shriya G. Reddy, Bruna Gomes, Euan A. Ashley, Daniel McKinnon, Lynn Feng, Felix Richter, Jake A. Kleinmahon, Arya S. Rao, Yasha Ektefaie, Kenneth B. Hsu, Pardis C. Sabeti, Dhyey Mavani, Chaitanya Asawa, Abhinav Lal, Akhilesh Gandhi, Shashank ND, Jayanth S. Pratap, Jeffrey K. Jopling, Seth S. Martin, Aleksandra Faust, David Racz, Jacqueline Shreibati, Heather Cole-Lewis, Megan Jones Bell, Dale R. Webster, Katherine Chou, Saurabh Tiwary, Raia Hadsell, Jo\&quot;{e}lle Barral, Srini Narayanan, Avinatan Hassidim, Yossi Matias, Benoit Schillings, Heng-Tze Cheng, David Thacker, Shwetak Patel, Michael Howell, James Manyika, Pushmeet Kohli, Vivek Natarajan, Meet Shah, Tao Tu</small>
 
     <div class="topic-tags" aria-label="fine-grained topic tags">
-      <span class="topic-tag">Spatial Representation</span>
-<span class="topic-tag">Language Models</span>
-<span class="topic-tag">Geographic Cognition</span>
+      <span class="topic-tag">Multimodal LLM Evaluation</span>
+<span class="topic-tag">Medical AI</span>
+<span class="topic-tag">Agentic Reasoning</span>
     </div>
 
 
     <div class="category-tags" aria-label="arXiv categories">
       <span class="category-tag">cs.AI</span>
-<span class="category-tag">cs.CL</span>
-    </div>
-
-        </span>
-        <span class="score-pill score-low">9</span>
-      </summary>
-      <div class="paper-row-detail">
-        <div class="paper-row-meta">
-          <span>Paper 7 / arXiv:2612.31962</span>
-          <a class="paper-action" href="https://arxiv.org/abs/2612.31962">Open arXiv</a>
-        </div>
-
-        <div class="paper-scores" aria-label="model scores">
-          <span>Relevance <strong>3</strong></span>
-          <span>Novelty <strong>6</strong></span>
-        </div>
-
-        <p class="comment"><strong>Why selected:</strong> No close match to criteria 1-4; this is about spatial and hierarchical representations in language models, which is interesting for spatial cognition but not embodied AI or vision-language modeling.</p>
-        <p class="abstract">Language models can encode where a place lies on the Earth&#x27;s surface, but geographic representation is not only about the coordinate-based metric space. A city is also nested in a hierarchical platial structure: state/province, country, subregion and continent. We study how these two geographic forms coexist in the neural representations of language models. We build GPH-30K, a primary source of geographic hierarchy with 30,000 globally distributed populated places with both latitude/longitude information and a complete hierarchical/administrative path. This benchmark dataset supports metric spatial experiments and hierarchical platial experiments. On an open-weight Llama/Qwen model panel, coordinate probes recover latitude/longitude while hierarchy probes recover platial path from the same residual stream. Layer-wise parent-recovery maps show that the place hierarchy is not a single flat attribute: country-to-subregion relations emerge earlier, admin1-to-country relations peak late, and place-to-admin1 remains the hardest edge. Final-layer embedding geometry also varies by model family and generation: Qwen-2.5 models are consistently more spatial metric-leaning, whereas Llama and Qwen3 are closer to balanced or platial hierarchy-leaning, a family contrast well above a location-bootstrap noise floor. Finally, on a conflict diagnostic set HGCD where coordinate distance and administrative-tree distance make opposite predictions, smaller Qwen/Llama checkpoints are mostly spatial, while large Llama and Qwen checkpoints can become mixed or platial. These results support a coexistence view of linguistic cartography: language models contain both continuous metric spatial representations and discrete hierarchical platial representations, which emerge at different depths, are linearly separable in both directions under concept erasure, and dominate geometry under different contexts.</p>
-      </div>
-    </details>
-
-      </div>
-    </details>
-
-
-    <details class="topic-section" open>
-      <summary class="topic-heading">Benchmark &amp; Evaluation</summary>
-      <div class="queue">
-
-    <details class="paper-row" id="link7">
-      <summary class="paper-row-summary">
-        <span class="queue-index">8</span>
-        <span class="paper-row-copy">
-          <strong>GRACE-Bench: Can Coding Agents Make Game Systems Work Together?</strong>
-          <small>Weiwei Xu, Yihua Zhu, Hengzhi Ye, Weixu Qiao, Wei Wang, Wenbo Li, Kai Gao, Hao Huang, Yuzhen Shi, Minghui Zhou</small>
-
-    <div class="topic-tags" aria-label="fine-grained topic tags">
-      <span class="topic-tag">Benchmark &amp; Evaluation</span>
-<span class="topic-tag">Game AI</span>
-<span class="topic-tag">Coding Agents</span>
-    </div>
-
-
-    <div class="category-tags" aria-label="arXiv categories">
-      <span class="category-tag">cs.AI</span>
-<span class="category-tag">cs.SE</span>
     </div>
 
         </span>
@@ -1066,17 +1049,62 @@ details:not([open]) > .topic-heading::before {
       </summary>
       <div class="paper-row-detail">
         <div class="paper-row-meta">
-          <span>Paper 8 / arXiv:2612.34164</span>
-          <a class="paper-action" href="https://arxiv.org/abs/2612.34164">Open arXiv</a>
+          <span>Paper 7 / arXiv:2612.38225</span>
+          <a class="paper-action" href="https://arxiv.org/abs/2612.38225">Open arXiv</a>
+        </div>
+
+        <div class="paper-scores" aria-label="model scores">
+          <span>Relevance <strong>5</strong></span>
+          <span>Novelty <strong>3</strong></span>
+        </div>
+
+        <p class="comment"><strong>Why selected:</strong> Matches criterion 2: it evaluates frontier multimodal/visual large language models on multimodal, agentic medical tasks.</p>
+        <p class="abstract">Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operation. We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software. Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort. Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5&#x27;s accuracy at 6.1-fold lower cost. Gemini 4 sustained deep multi-turn tool use, avoided unwarranted refusals on acute emergency cases, and gained further accuracy with multi-agent verification, code execution, and medical literature. Six partner case studies spanning target discovery, clinical genomics, wet-lab drug design, hospital EHR review, outpatient prescribing, and preventive care showed both the promise and risks of frontier AI in practice: Gemini 4 accelerated research and clinical analysis while surfacing upstream data anomalies, prescribing errors, and safety contradictions, yet post-run audits identified factual and planning gaps underscoring the need for source verification and clinician oversight. Together, these findings mark a foundational step toward abundant, trustworthy medical intelligence across discovery, clinical practice, and care delivery.</p>
+      </div>
+    </details>
+
+      </div>
+    </details>
+
+
+    <details class="topic-section" open>
+      <summary class="topic-heading">Agent Memory</summary>
+      <div class="queue">
+
+    <details class="paper-row" id="link7">
+      <summary class="paper-row-summary">
+        <span class="queue-index">8</span>
+        <span class="paper-row-copy">
+          <strong>Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits</strong>
+          <small>Bofeng Cao, Ruqi Yang, Jiatong Yan, Li Lucy, Shixiao Liang, Haotian Ma</small>
+
+    <div class="topic-tags" aria-label="fine-grained topic tags">
+      <span class="topic-tag">Agent Memory</span>
+<span class="topic-tag">Graph Editing</span>
+<span class="topic-tag">Context Compression</span>
+    </div>
+
+
+    <div class="category-tags" aria-label="arXiv categories">
+      <span class="category-tag">cs.AI</span>
+    </div>
+
+        </span>
+        <span class="score-pill score-low">7</span>
+      </summary>
+      <div class="paper-row-detail">
+        <div class="paper-row-meta">
+          <span>Paper 8 / arXiv:2612.37982</span>
+          <a class="paper-action" href="https://arxiv.org/abs/2612.37982">Open arXiv</a>
         </div>
 
         <div class="paper-scores" aria-label="model scores">
           <span>Relevance <strong>3</strong></span>
-          <span>Novelty <strong>5</strong></span>
+          <span>Novelty <strong>4</strong></span>
         </div>
 
-        <p class="comment"><strong>Why selected:</strong> Closest to criterion 3 only in a loose sense: it is a benchmark with layered simulation-like game tasks for coding agents, but it is not an embodied AI benchmark focused on novel embodied reasoning or perception.</p>
-        <p class="abstract">Coding agents are increasingly used to implement features and repair defects in existing software projects. Game projects make this work especially demanding: a single requirement often spans player input, physics, gameplay rules, object lifecycles, and visual feedback, so meeting it requires these systems to work together through shared runtime state and event sequences. To test whether coding agents can meet such complete game-development requirements, we introduce GRACE-Bench: 60 extension and repair tasks in existing Godot 2D projects, with 1,268 scored executable checks organized into gate, behavior, and integration layers. The layers cover execution prerequisites, designated mechanisms, and required cross-system interactions of the same task, so each answer is judged against its complete requirement and each failure is located in a layer. Among 12 models, the best resolves 42 of 60 tasks (70.0%). Of 325 submissions that pass every gate and behavior check, 220 pass every integration check, 103 have a measured integration failure (31.7%; task-resampling 95% interval 24.1--39.5%), and two have an unresolved integration outcome. The measured failures span 39 tasks and all 12 models. After removing the ten most frequently failed integration checks, 80 submissions still have a measured integration failure. Recorded runtime evidence and targeted replay link measured failures to unmet requirements and their gameplay consequences, showing the diagnostic value of the layered checks. Because the same scored checks apply to every answer for a task, GRACE-Bench can be rerun to test whether future agents genuinely improve at meeting complete development requirements.</p>
+        <p class="comment"><strong>Why selected:</strong> Matches criterion 3 loosely: it studies agent working-memory compaction with graph edits, which is relevant to long-horizon agent systems but not a direct embodied AI benchmark or spatial method.</p>
+        <p class="abstract">Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging. This limits our ability to explain compaction outcomes and control information selection. We represent histories as graphs to control compaction and trace what different methods retain, remove, merge, or rewrite. A risk model trained on teacher-selected edits chooses which nodes to delete or merge at each step. Varying the stopping point lets us compare cost and task success across memory-retention ratios. In our pilot, summarization produced shorter working memories than observation masking. On 38 matched BFCL test questions, learned graph-editing policies used 33\%--39\% fewer cumulative executor tokens than the full-history baseline (Identity). The object-centric policy matched Identity&#x27;s 25 successes, and the state-centric policy achieved 27.</p>
       </div>
     </details>
 
@@ -1091,6 +1119,11 @@ details:not([open]) > .topic-heading::before {
   <section class="archive-block">
     <h2>Past ArXiv</h2>
     <div class="archive-links">
+
+        <a class="archive-link" href="past_arxiv/2026-12-22.html">
+          <span>December 22, 2026</span>
+        </a>
+
 
         <a class="archive-link" href="past_arxiv/2026-12-21.html">
           <span>December 21, 2026</span>
